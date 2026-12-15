@@ -1,0 +1,666 @@
+{
+  "Draven": {
+    "kickSource": "Assets/SUNTUKAN/Art/CombatV18/Chroma/Draven.png",
+    "kickSourceSha256": "530fb51621b8f408f98c1e78f75aa987ade45fe1edbf3a19bf75f71d32e25cab",
+    "alternateSource": "Assets/SUNTUKAN/Art/CombatV18/OppositeSheets/Draven.png",
+    "alternateSourceSha256": "a997a578397ef22740e7f43a1e4ea75fa76120e9593808605c4981e5f8572f3a",
+    "alternateScale": 0.32869565217391306,
+    "kickScale": 0.4108695652173913,
+    "baseline": 272,
+    "frames": [
+      {
+        "state": "Alternate",
+        "frame": 0,
+        "sourceBounds": [
+          39,
+          150,
+          662,
+          725
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Draven/Alternate_00.png",
+        "guid": "8490613b81e75a13bcf1ce02622db7d4"
+      },
+      {
+        "state": "Alternate",
+        "frame": 1,
+        "sourceBounds": [
+          689,
+          151,
+          1464,
+          725
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Draven/Alternate_01.png",
+        "guid": "512d6fdba84a576b87a02749c6d40f80"
+      },
+      {
+        "state": "Alternate",
+        "frame": 2,
+        "sourceBounds": [
+          1407,
+          149,
+          2012,
+          725
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Draven/Alternate_02.png",
+        "guid": "533104bf748150969fe72cfd54a16298"
+      },
+      {
+        "state": "Kick",
+        "frame": 0,
+        "sourceBounds": [
+          33,
+          510,
+          450,
+          973
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Draven/Kick_00.png",
+        "guid": "31eb753870085fc79c5cb975a9e5ad72"
+      },
+      {
+        "state": "Kick",
+        "frame": 1,
+        "sourceBounds": [
+          480,
+          514,
+          1046,
+          974
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Draven/Kick_01.png",
+        "guid": "c7c37715942352009a07ffcd82a89fa9"
+      },
+      {
+        "state": "Kick",
+        "frame": 2,
+        "sourceBounds": [
+          1064,
+          521,
+          1501,
+          973
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Draven/Kick_02.png",
+        "guid": "ed042706c0fc5f3793de508acb1fc329"
+      }
+    ]
+  },
+  "Shinra": {
+    "kickSource": "Assets/SUNTUKAN/Art/CombatV18/Chroma/Shinra.png",
+    "kickSourceSha256": "71c8d5a4514624af816a308bea14675bf014ab38a288cb1e186a8d740dedd871",
+    "alternateSource": "Assets/SUNTUKAN/Art/CombatV18/OppositeSheets/Shinra.png",
+    "alternateSourceSha256": "1a67086f0876ab091bb78cb2b0a45d48ad2f6a78ee29186094bf25594e3e4a55",
+    "alternateScale": 0.373134328358209,
+    "kickScale": 0.4830917874396135,
+    "baseline": 272,
+    "frames": [
+      {
+        "state": "Alternate",
+        "frame": 0,
+        "sourceBounds": [
+          29,
+          145,
+          650,
+          681
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Shinra/Alternate_00.png",
+        "guid": "f5e131deb5ca5afea48583ced144bdc4"
+      },
+      {
+        "state": "Alternate",
+        "frame": 1,
+        "sourceBounds": [
+          676,
+          142,
+          1392,
+          681
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Shinra/Alternate_01.png",
+        "guid": "0950eb3c1d8751fea5fdb3ae921b87a4"
+      },
+      {
+        "state": "Alternate",
+        "frame": 2,
+        "sourceBounds": [
+          1405,
+          145,
+          2006,
+          681
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Shinra/Alternate_02.png",
+        "guid": "ec93433c9a7b5383a98d9ca0f73fde22"
+      },
+      {
+        "state": "Kick",
+        "frame": 0,
+        "sourceBounds": [
+          20,
+          516,
+          422,
+          953
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Shinra/Kick_00.png",
+        "guid": "0a612b1830515251b6eb71cdb350e9c7"
+      },
+      {
+        "state": "Kick",
+        "frame": 1,
+        "sourceBounds": [
+          505,
+          542,
+          1068,
+          955
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Shinra/Kick_01.png",
+        "guid": "04774ed8e1ec56e8b03b1a743ccaf214"
+      },
+      {
+        "state": "Kick",
+        "frame": 2,
+        "sourceBounds": [
+          1071,
+          536,
+          1487,
+          950
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Shinra/Kick_02.png",
+        "guid": "7ab1901f997e5e49b195fee89e54b5ef"
+      }
+    ]
+  },
+  "Aegis": {
+    "kickSource": "Assets/SUNTUKAN/Art/CombatV18/Chroma/Aegis.png",
+    "kickSourceSha256": "09dab9e37313197f86e6b1f7d3c2e5c2e786d5e44fb13a006009d1197b29d462",
+    "alternateSource": "Assets/SUNTUKAN/Art/CombatV18/OppositeSheets/Aegis.png",
+    "alternateSourceSha256": "d9ef5e4f538e35659d7d4254a69c02fcdf1d36e1b918a34528fad0c23510b69d",
+    "alternateScale": 0.4305239179954442,
+    "kickScale": 0.42857142857142855,
+    "baseline": 272,
+    "frames": [
+      {
+        "state": "Alternate",
+        "frame": 0,
+        "sourceBounds": [
+          32,
+          171,
+          582,
+          604
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Aegis/Alternate_00.png",
+        "guid": "d9283c7e3c425738a1124d7f05083569"
+      },
+      {
+        "state": "Alternate",
+        "frame": 1,
+        "sourceBounds": [
+          738,
+          165,
+          1438,
+          604
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Aegis/Alternate_01.png",
+        "guid": "d64bf92f4e4c5ee5843a6a9a93639edb"
+      },
+      {
+        "state": "Alternate",
+        "frame": 2,
+        "sourceBounds": [
+          1495,
+          165,
+          2035,
+          604
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Aegis/Alternate_02.png",
+        "guid": "a74aa29a72795b0c8d59d9c561fd1cfd"
+      },
+      {
+        "state": "Kick",
+        "frame": 0,
+        "sourceBounds": [
+          22,
+          503,
+          477,
+          952
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Aegis/Kick_00.png",
+        "guid": "dc515c64f9df5ddab218423114dadfd0"
+      },
+      {
+        "state": "Kick",
+        "frame": 1,
+        "sourceBounds": [
+          535,
+          511,
+          1056,
+          952
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Aegis/Kick_01.png",
+        "guid": "5eac6bec881b5482beda5b02b3bbe014"
+      },
+      {
+        "state": "Kick",
+        "frame": 2,
+        "sourceBounds": [
+          1079,
+          522,
+          1494,
+          952
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Aegis/Kick_02.png",
+        "guid": "bf2d4ecd986951a484e0f1504dfd0559"
+      }
+    ]
+  },
+  "Jade": {
+    "kickSource": "Assets/SUNTUKAN/Art/CombatV18/Chroma/Jade.png",
+    "kickSourceSha256": "4691a350a4c29ebe6cc4acf3ba99392592e1807e14a85049a37cf227e7196fcd",
+    "alternateSource": "Assets/SUNTUKAN/Art/CombatV18/OppositeSheets/Jade.png",
+    "alternateSourceSha256": "8c57ebccdee5f7f14e5de0e54419c1dcc05939ba96adcbcdee7fcb0876da6aa7",
+    "alternateScale": 0.3647912885662432,
+    "kickScale": 0.4331896551724138,
+    "baseline": 272,
+    "frames": [
+      {
+        "state": "Alternate",
+        "frame": 0,
+        "sourceBounds": [
+          42,
+          133,
+          621,
+          688
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Jade/Alternate_00.png",
+        "guid": "62b1f95d949f5158864ab19e84ef886f"
+      },
+      {
+        "state": "Alternate",
+        "frame": 1,
+        "sourceBounds": [
+          701,
+          142,
+          1359,
+          688
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Jade/Alternate_01.png",
+        "guid": "c78943a04aa5583aa7e6f2e673216b26"
+      },
+      {
+        "state": "Alternate",
+        "frame": 2,
+        "sourceBounds": [
+          1415,
+          137,
+          1991,
+          688
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Jade/Alternate_02.png",
+        "guid": "be12429fafb659658269da252a17a8b4"
+      },
+      {
+        "state": "Kick",
+        "frame": 0,
+        "sourceBounds": [
+          26,
+          525,
+          556,
+          989
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Jade/Kick_00.png",
+        "guid": "a3761ede01e3557fb68614b9a4005769"
+      },
+      {
+        "state": "Kick",
+        "frame": 1,
+        "sourceBounds": [
+          588,
+          520,
+          916,
+          988
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Jade/Kick_01.png",
+        "guid": "ad240fdbc1a25972ba04020f171715f4"
+      },
+      {
+        "state": "Kick",
+        "frame": 2,
+        "sourceBounds": [
+          996,
+          543,
+          1511,
+          988
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Jade/Kick_02.png",
+        "guid": "695776e8d9eb56c483c6759e62421f69"
+      }
+    ]
+  },
+  "Gorath": {
+    "kickSource": "Assets/SUNTUKAN/Art/CombatV18/Chroma/Gorath.png",
+    "kickSourceSha256": "e0fbbe0ce707c45f22470e4d9bd8d6d136fbbf28c4caa6036c3d584245f069e0",
+    "alternateSource": "Assets/SUNTUKAN/Art/CombatV18/OppositeSheets/Gorath.png",
+    "alternateSourceSha256": "15ab9b2d5992ed72a5179a9fc876ece0938d197aea9aba8541d6d86dfd615a24",
+    "alternateScale": 0.33191850594227507,
+    "kickScale": 0.4504608294930876,
+    "baseline": 272,
+    "frames": [
+      {
+        "state": "Alternate",
+        "frame": 0,
+        "sourceBounds": [
+          31,
+          77,
+          572,
+          708
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Gorath/Alternate_00.png",
+        "guid": "a5875dd284c15fb795e69e05f754cf40"
+      },
+      {
+        "state": "Alternate",
+        "frame": 1,
+        "sourceBounds": [
+          641,
+          119,
+          1484,
+          708
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Gorath/Alternate_01.png",
+        "guid": "ff9067b9d82b5e7c9f693625ec2357a3"
+      },
+      {
+        "state": "Alternate",
+        "frame": 2,
+        "sourceBounds": [
+          1449,
+          208,
+          1984,
+          708
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Gorath/Alternate_02.png",
+        "guid": "ecfc7aa8586b574087a4fa860276a65c"
+      },
+      {
+        "state": "Kick",
+        "frame": 0,
+        "sourceBounds": [
+          26,
+          511,
+          443,
+          953
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Gorath/Kick_00.png",
+        "guid": "083ad7df4a01574d8f18e381c1ddb967"
+      },
+      {
+        "state": "Kick",
+        "frame": 1,
+        "sourceBounds": [
+          510,
+          518,
+          1082,
+          952
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Gorath/Kick_01.png",
+        "guid": "ba6ca2d8fdd95305aa1a9550a4d55e1f"
+      },
+      {
+        "state": "Kick",
+        "frame": 2,
+        "sourceBounds": [
+          1102,
+          526,
+          1523,
+          953
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Gorath/Kick_02.png",
+        "guid": "4a494bb340555a24838ce6915d8f4de5"
+      }
+    ]
+  },
+  "Titan": {
+    "kickSource": "Assets/SUNTUKAN/Art/CombatV18/Chroma/Titan.png",
+    "kickSourceSha256": "ab3f2e5207363328658073e3ecdac79397c01317cf6189b680963748a99c7a7d",
+    "alternateSource": "Assets/SUNTUKAN/Art/CombatV18/OppositeSheets/Titan.png",
+    "alternateSourceSha256": "0cb37fd4f008282df7b5821e5777157b7bf3485f232b829416ad704ddc725fe7",
+    "alternateScale": 0.37407407407407406,
+    "kickScale": 0.4519015659955257,
+    "baseline": 272,
+    "frames": [
+      {
+        "state": "Alternate",
+        "frame": 0,
+        "sourceBounds": [
+          73,
+          178,
+          574,
+          718
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Titan/Alternate_00.png",
+        "guid": "9ddeb71531085f43b7eb5fa8da9d9440"
+      },
+      {
+        "state": "Alternate",
+        "frame": 1,
+        "sourceBounds": [
+          727,
+          160,
+          1409,
+          718
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Titan/Alternate_01.png",
+        "guid": "3e13987577d7599abba568fb030e6546"
+      },
+      {
+        "state": "Alternate",
+        "frame": 2,
+        "sourceBounds": [
+          1439,
+          178,
+          1952,
+          718
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Titan/Alternate_02.png",
+        "guid": "4bcab71f276359dba0a89fefa98a13f3"
+      },
+      {
+        "state": "Kick",
+        "frame": 0,
+        "sourceBounds": [
+          33,
+          505,
+          451,
+          965
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Titan/Kick_00.png",
+        "guid": "899edd8eaa6359039c5b716418de87e2"
+      },
+      {
+        "state": "Kick",
+        "frame": 1,
+        "sourceBounds": [
+          483,
+          518,
+          1079,
+          965
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Titan/Kick_01.png",
+        "guid": "ccf92a4a377c5db080a4f0066d18e1ec"
+      },
+      {
+        "state": "Kick",
+        "frame": 2,
+        "sourceBounds": [
+          1127,
+          522,
+          1514,
+          958
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Titan/Kick_02.png",
+        "guid": "f320294d24245ccca96c5b01b29344dd"
+      }
+    ]
+  },
+  "Frost": {
+    "kickSource": "Assets/SUNTUKAN/Art/CombatV18/Chroma/Frost.png",
+    "kickSourceSha256": "bb5e95eee9bbded18a4854d7b89d080aa03e41b49ac9908f7273f838c26f5408",
+    "alternateSource": "Assets/SUNTUKAN/Art/CombatV18/OppositeSheets/Frost.png",
+    "alternateSourceSha256": "9fac2d3287b4fdbafc0211d4c66ddcc6859c00e4646b84db58c0873e0d1e6149",
+    "alternateScale": 0.35435992578849723,
+    "kickScale": 0.4400921658986175,
+    "baseline": 272,
+    "frames": [
+      {
+        "state": "Alternate",
+        "frame": 0,
+        "sourceBounds": [
+          23,
+          164,
+          605,
+          702
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Frost/Alternate_00.png",
+        "guid": "2e56ce2c82c25343beda525a01185fed"
+      },
+      {
+        "state": "Alternate",
+        "frame": 1,
+        "sourceBounds": [
+          671,
+          164,
+          1363,
+          703
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Frost/Alternate_01.png",
+        "guid": "e755b6781bd950b595415383404d4169"
+      },
+      {
+        "state": "Alternate",
+        "frame": 2,
+        "sourceBounds": [
+          1439,
+          164,
+          2025,
+          703
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Frost/Alternate_02.png",
+        "guid": "1d5e1fd1984c54cf9b5ff743b0cdd800"
+      },
+      {
+        "state": "Kick",
+        "frame": 0,
+        "sourceBounds": [
+          34,
+          528,
+          437,
+          962
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Frost/Kick_00.png",
+        "guid": "018eac89d3cd5eeab5eeafc440a63ee4"
+      },
+      {
+        "state": "Kick",
+        "frame": 1,
+        "sourceBounds": [
+          500,
+          528,
+          1011,
+          962
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Frost/Kick_01.png",
+        "guid": "4c016c58193950baa8603694fd08c781"
+      },
+      {
+        "state": "Kick",
+        "frame": 2,
+        "sourceBounds": [
+          1069,
+          531,
+          1470,
+          962
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Frost/Kick_02.png",
+        "guid": "13e35d18673b58fb93a5b0477f56b5e4"
+      }
+    ]
+  },
+  "Senji": {
+    "kickSource": "Assets/SUNTUKAN/Art/CombatV18/Chroma/Senji.png",
+    "kickSourceSha256": "05a56f90f8649ff8a403f9e9dcc4a1f06e8b0f90530ea91a25b72936972223bf",
+    "alternateSource": "Assets/SUNTUKAN/Art/CombatV18/OppositeSheets/Senji.png",
+    "alternateSourceSha256": "60d4537aacca04056b9dfcac869c418498283854d138754e3ab93309151bd64a",
+    "alternateScale": 0.3898989898989899,
+    "kickScale": 0.4584323040380047,
+    "baseline": 272,
+    "frames": [
+      {
+        "state": "Alternate",
+        "frame": 0,
+        "sourceBounds": [
+          55,
+          168,
+          607,
+          663
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Senji/Alternate_00.png",
+        "guid": "44c83cc7ccdd5b1786d81fffd5bdbb92"
+      },
+      {
+        "state": "Alternate",
+        "frame": 1,
+        "sourceBounds": [
+          735,
+          123,
+          1309,
+          663
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Senji/Alternate_01.png",
+        "guid": "1a28a97438c355f08d7ada3379a96fbb"
+      },
+      {
+        "state": "Alternate",
+        "frame": 2,
+        "sourceBounds": [
+          1420,
+          168,
+          1971,
+          663
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Senji/Alternate_02.png",
+        "guid": "b57d9d048e5854959e5c516b22bf9285"
+      },
+      {
+        "state": "Kick",
+        "frame": 0,
+        "sourceBounds": [
+          40,
+          510,
+          394,
+          965
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Senji/Kick_00.png",
+        "guid": "c2d018bea16c5e5a861ded8481a2777a"
+      },
+      {
+        "state": "Kick",
+        "frame": 1,
+        "sourceBounds": [
+          515,
+          544,
+          1082,
+          965
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Senji/Kick_01.png",
+        "guid": "657109b94ab15631a72ba0b7af97baaf"
+      },
+      {
+        "state": "Kick",
+        "frame": 2,
+        "sourceBounds": [
+          1117,
+          544,
+          1515,
+          964
+        ],
+        "path": "Assets/SUNTUKAN/Art/CombatV18/Senji/Kick_02.png",
+        "guid": "0e40b0da07a3572ca72ca904ecf5e60a"
+      }
+    ]
+  }
+}

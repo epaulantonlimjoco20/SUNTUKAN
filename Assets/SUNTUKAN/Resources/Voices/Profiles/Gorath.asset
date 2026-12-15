@@ -1,0 +1,1592 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2244bb84b215b264981193d63376f307, type: 3}
+  m_Name: Gorath
+  m_EditorClassIdentifier: Assembly-CSharp::Suntukan.CharacterVoiceProfile
+  identity:
+    characterId: gorath
+    displayName: Gorath
+    title: The Devourer of Worlds
+    fightingStyle: Void Beast
+    specialMove: Abyssal Roar
+    voiceId: 
+    voiceName: Nonverbal monster source pending
+    source: premade
+    description: Ancient, intelligent, ruthless and terrifying. Male-coded guttural creature; intelligible gravel and layered resonance. Candidate base requires monster-processing audition.
+    backstory: An ancient creature from the merciless Abyss. Gorath sees mortals as fragile but is fascinated by those who refuse to surrender and perplexed by companionship.
+    modelId: eleven_flash_v2_5
+    deliveryStyle: Ancient, intelligent, ruthless and terrifying. Male-coded guttural creature; intelligible gravel and layered resonance. Candidate base requires monster-processing audition.
+    approvalStatus: replacement_pending
+    configuredAt: 2026-10-25
+    notes: No spoken generation permitted. Import approved monster vocal assets only. Old speech is backed up.
+    accentHex: '#BD65E0'
+    processing: monster_layers
+    version: 2
+    defaultVolume: 1
+    combatFrequency: 0.42
+    settings:
+      stability: 0.5
+      similarity_boost: 0.75
+      speed: 0.9
+    categoryModels: []
+    pronunciationDictionaries: []
+  dialogue:
+  - id: GORATH_INTRO_01
+    characterId: gorath
+    category: Intro
+    subtitleText: ANOTHER FRAGILE SOUL...
+    spokenText: ANOTHER FRAGILE SOUL...
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_INTRO_02
+    characterId: gorath
+    category: Intro
+    subtitleText: I WILL BREAK YOU.
+    spokenText: I WILL BREAK YOU.
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_INTRO_03
+    characterId: gorath
+    category: Intro
+    subtitleText: YOUR FEAR... SMELLS FAMILIAR.
+    spokenText: YOUR FEAR... SMELLS FAMILIAR.
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_INTRO_04
+    characterId: gorath
+    category: Intro
+    subtitleText: YOUR WORLD IS SO SMALL...
+    spokenText: YOUR WORLD IS SO SMALL...
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_INTRO_05
+    characterId: gorath
+    category: Intro
+    subtitleText: PREPARE TO BE CONSUMED.
+    spokenText: PREPARE TO BE CONSUMED.
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_LIGHT_01
+    characterId: gorath
+    category: LightAttack
+    subtitleText: GRRAH!
+    spokenText: GRRAH!
+    direction: 
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_LIGHT_02
+    characterId: gorath
+    category: LightAttack
+    subtitleText: KHRA!
+    spokenText: KHRA!
+    direction: 
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_LIGHT_03
+    characterId: gorath
+    category: LightAttack
+    subtitleText: 
+    spokenText: 
+    direction: Low aggressive growl.
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: GORATH_LIGHT_04
+    characterId: gorath
+    category: LightAttack
+    subtitleText: 
+    spokenText: 
+    direction: Sharp beast grunt.
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: GORATH_LIGHT_05
+    characterId: gorath
+    category: LightAttack
+    subtitleText: 
+    spokenText: 
+    direction: Short guttural roar.
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: GORATH_LIGHT_06
+    characterId: gorath
+    category: LightAttack
+    subtitleText: 
+    spokenText: 
+    direction: Violent breath.
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: GORATH_HEAVY_01
+    characterId: gorath
+    category: HeavyAttack
+    subtitleText: CRUSH!
+    spokenText: CRUSH!
+    direction: 
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_HEAVY_02
+    characterId: gorath
+    category: HeavyAttack
+    subtitleText: BREAK!
+    spokenText: BREAK!
+    direction: 
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_HEAVY_03
+    characterId: gorath
+    category: HeavyAttack
+    subtitleText: PERISH!
+    spokenText: PERISH!
+    direction: 
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_HEAVY_04
+    characterId: gorath
+    category: HeavyAttack
+    subtitleText: 
+    spokenText: 
+    direction: Massive beast roar.
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: GORATH_HEAVY_05
+    characterId: gorath
+    category: HeavyAttack
+    subtitleText: 
+    spokenText: 
+    direction: Deep impact grunt.
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: GORATH_GRAB_01
+    characterId: gorath
+    category: Grapple
+    subtitleText: MINE!
+    spokenText: MINE!
+    direction: 
+    targetId: 
+    emotionalDelivery: Grapple
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_GRAB_02
+    characterId: gorath
+    category: Grapple
+    subtitleText: NO ESCAPE!
+    spokenText: NO ESCAPE!
+    direction: 
+    targetId: 
+    emotionalDelivery: Grapple
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_GRAB_03
+    characterId: gorath
+    category: Grapple
+    subtitleText: BREAK!
+    spokenText: BREAK!
+    direction: 
+    targetId: 
+    emotionalDelivery: Grapple
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_HURT_01
+    characterId: gorath
+    category: Hurt
+    subtitleText: RRRAAGH!
+    spokenText: RRRAAGH!
+    direction: 
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_HURT_02
+    characterId: gorath
+    category: Hurt
+    subtitleText: 
+    spokenText: 
+    direction: Deep pain growl.
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: GORATH_HURT_03
+    characterId: gorath
+    category: Hurt
+    subtitleText: YOU... DARE?!
+    spokenText: YOU... DARE?!
+    direction: 
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_HURT_04
+    characterId: gorath
+    category: Hurt
+    subtitleText: 
+    spokenText: 
+    direction: Heavy wounded roar.
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: heavy
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: GORATH_HURT_05
+    characterId: gorath
+    category: Hurt
+    subtitleText: 
+    spokenText: 
+    direction: Low rumbling growl.
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: heavy
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: GORATH_HURT_06
+    characterId: gorath
+    category: Hurt
+    subtitleText: 
+    spokenText: 
+    direction: Furious sharp exhale.
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: GORATH_LOW_01
+    characterId: gorath
+    category: LowHealth
+    subtitleText: IMPOSSIBLE!
+    spokenText: IMPOSSIBLE!
+    direction: 
+    targetId: 
+    emotionalDelivery: LowHealth
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 55
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_LOW_02
+    characterId: gorath
+    category: LowHealth
+    subtitleText: THE ABYSS... ENDURES!
+    spokenText: THE ABYSS... ENDURES!
+    direction: 
+    targetId: 
+    emotionalDelivery: LowHealth
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 55
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_LOW_03
+    characterId: gorath
+    category: LowHealth
+    subtitleText: YOU HAVE ANGERED ME!
+    spokenText: YOU HAVE ANGERED ME!
+    direction: 
+    targetId: 
+    emotionalDelivery: LowHealth
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 55
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_TAUNT_01
+    characterId: gorath
+    category: Taunt
+    subtitleText: IS THAT ALL, MORTAL?
+    spokenText: IS THAT ALL, MORTAL?
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_TAUNT_02
+    characterId: gorath
+    category: Taunt
+    subtitleText: YOUR BONES TREMBLE.
+    spokenText: YOUR BONES TREMBLE.
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_TAUNT_03
+    characterId: gorath
+    category: Taunt
+    subtitleText: YOU ARE NOTHING.
+    spokenText: YOU ARE NOTHING.
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_TAUNT_04
+    characterId: gorath
+    category: Taunt
+    subtitleText: KNEEL.
+    spokenText: KNEEL.
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_TAUNT_05
+    characterId: gorath
+    category: Taunt
+    subtitleText: I HAVE DEVOURED WORLDS.
+    spokenText: I HAVE DEVOURED WORLDS.
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_ROUND_WIN_01
+    characterId: gorath
+    category: RoundVictory
+    subtitleText: WEAK.
+    spokenText: WEAK.
+    direction: 
+    targetId: 
+    emotionalDelivery: RoundVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_ROUND_WIN_02
+    characterId: gorath
+    category: RoundVictory
+    subtitleText: PATHETIC.
+    spokenText: PATHETIC.
+    direction: 
+    targetId: 
+    emotionalDelivery: RoundVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_ROUND_WIN_03
+    characterId: gorath
+    category: RoundVictory
+    subtitleText: MORE.
+    spokenText: MORE.
+    direction: 
+    targetId: 
+    emotionalDelivery: RoundVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_KO_01
+    characterId: gorath
+    category: Knockout
+    subtitleText: THE ABYSS... NEVER... DIES...
+    spokenText: THE ABYSS... NEVER... DIES...
+    direction: 
+    targetId: 
+    emotionalDelivery: Knockout
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 100
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: GORATH_KO_02
+    characterId: gorath
+    category: Knockout
+    subtitleText: I... CANNOT... FALL...
+    spokenText: I... CANNOT... FALL...
+    direction: 
+    targetId: 
+    emotionalDelivery: Knockout
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 100
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: GORATH_KO_03
+    characterId: gorath
+    category: Knockout
+    subtitleText: THIS... IS NOT... THE END...
+    spokenText: THIS... IS NOT... THE END...
+    direction: 
+    targetId: 
+    emotionalDelivery: Knockout
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 100
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: GORATH_SPECIALACTIVATION_01
+    characterId: gorath
+    category: SpecialActivation
+    subtitleText: HEAR THE ABYSS!
+    spokenText: HEAR THE ABYSS!
+    direction: 
+    targetId: 
+    emotionalDelivery: SpecialActivation
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 80
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_SPECIALRELEASE_01
+    characterId: gorath
+    category: SpecialRelease
+    subtitleText: 
+    spokenText: 
+    direction: Deep unnatural growl.
+    targetId: 
+    emotionalDelivery: SpecialRelease
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: GORATH_SPECIALIMPACT_01
+    characterId: gorath
+    category: SpecialImpact
+    subtitleText: ABYSSAL ROAR!
+    spokenText: ABYSSAL ROAR!
+    direction: 
+    targetId: 
+    emotionalDelivery: SpecialImpact
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 85
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_SPECIALALTERNATIVE_01
+    characterId: gorath
+    category: SpecialAlternative
+    subtitleText: BE CONSUMED!
+    spokenText: BE CONSUMED!
+    direction: 
+    targetId: 
+    emotionalDelivery: SpecialAlternative
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_TAGIN_01
+    characterId: gorath
+    category: TagIn
+    subtitleText: MOVE, LITTLE ONE.
+    spokenText: MOVE, LITTLE ONE.
+    direction: 
+    targetId: 
+    emotionalDelivery: TagIn
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 55
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_TAGOUT_01
+    characterId: gorath
+    category: TagOut
+    subtitleText: DO NOT DISAPPOINT ME.
+    spokenText: DO NOT DISAPPOINT ME.
+    direction: 
+    targetId: 
+    emotionalDelivery: TagOut
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 50
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_PARTNERINJURED_01
+    characterId: gorath
+    category: PartnerInjured
+    subtitleText: WEAKNESS.
+    spokenText: WEAKNESS.
+    direction: 
+    targetId: 
+    emotionalDelivery: PartnerInjured
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_PARTNERKO_01
+    characterId: gorath
+    category: PartnerKO
+    subtitleText: THEN I SHALL CONSUME THEM ALONE.
+    spokenText: THEN I SHALL CONSUME THEM ALONE.
+    direction: 
+    targetId: 
+    emotionalDelivery: PartnerKO
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_TEAMVICTORY_01
+    characterId: gorath
+    category: TeamVictory
+    subtitleText: THE ABYSS PREVAILS.
+    spokenText: THE ABYSS PREVAILS.
+    direction: 
+    targetId: 
+    emotionalDelivery: TeamVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_FINALROUND_01
+    characterId: gorath
+    category: FinalRound
+    subtitleText: NOW... YOU WILL KNOW FEAR.
+    spokenText: NOW... YOU WILL KNOW FEAR.
+    direction: 
+    targetId: 
+    emotionalDelivery: FinalRound
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_PARTNERCRITICAL_01
+    characterId: gorath
+    category: PartnerCritical
+    subtitleText: DO NOT FALL YET.
+    spokenText: DO NOT FALL YET.
+    direction: 
+    targetId: 
+    emotionalDelivery: PartnerCritical
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_TAGCOMBOSTART_01
+    characterId: gorath
+    category: TagComboStart
+    subtitleText: TOGETHER... BREAK THEM.
+    spokenText: TOGETHER... BREAK THEM.
+    direction: 
+    targetId: 
+    emotionalDelivery: TagComboStart
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_TAGCOMBOSUCCESS_01
+    characterId: gorath
+    category: TagComboSuccess
+    subtitleText: THEY CRUMBLE.
+    spokenText: THEY CRUMBLE.
+    direction: 
+    targetId: 
+    emotionalDelivery: TagComboSuccess
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_TAGCOMBOFAIL_01
+    characterId: gorath
+    category: TagComboFail
+    subtitleText: YOUR TIMING FAILS.
+    spokenText: YOUR TIMING FAILS.
+    direction: 
+    targetId: 
+    emotionalDelivery: TagComboFail
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_FINALSURVIVOR_01
+    characterId: gorath
+    category: FinalSurvivor
+    subtitleText: THEN I SHALL FINISH THIS.
+    spokenText: THEN I SHALL FINISH THIS.
+    direction: 
+    targetId: 
+    emotionalDelivery: FinalSurvivor
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_TEAMDEFEAT_01
+    characterId: gorath
+    category: TeamDefeat
+    subtitleText: THIS ALLIANCE... HAS FAILED.
+    spokenText: THIS ALLIANCE... HAS FAILED.
+    direction: 
+    targetId: 
+    emotionalDelivery: TeamDefeat
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_MATCHPOINT_01
+    characterId: gorath
+    category: MatchPoint
+    subtitleText: ONE MORE SOUL.
+    spokenText: ONE MORE SOUL.
+    direction: 
+    targetId: 
+    emotionalDelivery: MatchPoint
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 60
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_MIRROR_01
+    characterId: gorath
+    category: Mirror
+    subtitleText: THERE CAN BE ONLY ONE ABYSS.
+    spokenText: THERE CAN BE ONLY ONE ABYSS.
+    direction: 
+    targetId: 
+    emotionalDelivery: Mirror
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_ASSIST_01
+    characterId: gorath
+    category: Assist
+    subtitleText: MAKE WAY.
+    spokenText: MAKE WAY.
+    direction: 
+    targetId: 
+    emotionalDelivery: Assist
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_BLOCK_01
+    characterId: gorath
+    category: Block
+    subtitleText: FUTILE.
+    spokenText: FUTILE.
+    direction: 
+    targetId: 
+    emotionalDelivery: Block
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_DODGE_01
+    characterId: gorath
+    category: Dodge
+    subtitleText: TOO SLOW.
+    spokenText: TOO SLOW.
+    direction: 
+    targetId: 
+    emotionalDelivery: Dodge
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_COUNTER_01
+    characterId: gorath
+    category: Counter
+    subtitleText: FOOLISH.
+    spokenText: FOOLISH.
+    direction: 
+    targetId: 
+    emotionalDelivery: Counter
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_ULTIMATEACTIVATION_01
+    characterId: gorath
+    category: UltimateActivation
+    subtitleText: THE ABYSS TAKES ALL!
+    spokenText: THE ABYSS TAKES ALL!
+    direction: 
+    targetId: 
+    emotionalDelivery: UltimateActivation
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 95
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_SPECIALIMPACT_02
+    characterId: gorath
+    category: SpecialImpact
+    subtitleText: 
+    spokenText: 
+    direction: Massive monstrous roar.
+    targetId: 
+    emotionalDelivery: SpecialImpact
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 85
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: GORATH_RIVAL_SENJI_01
+    characterId: gorath
+    category: Rival
+    subtitleText: OLD HUMAN... YOU DO NOT FEAR ME?
+    spokenText: OLD HUMAN... YOU DO NOT FEAR ME?
+    direction: 
+    targetId: senji
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: GORATH_RIVAL_SENJI_03
+    characterId: gorath
+    category: Rival
+    subtitleText: THEN I SHALL SHOW YOU WORSE.
+    spokenText: THEN I SHALL SHOW YOU WORSE.
+    direction: 
+    targetId: senji
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: GORATH_RIVAL_TITAN_02
+    characterId: gorath
+    category: Rival
+    subtitleText: YOU CANNOT BREAK THE ABYSS.
+    spokenText: YOU CANNOT BREAK THE ABYSS.
+    direction: 
+    targetId: titan
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: GORATH_RIVAL_AEGIS_02
+    characterId: gorath
+    category: Rival
+    subtitleText: THEN I SHALL TEACH YOU TO FALL.
+    spokenText: THEN I SHALL TEACH YOU TO FALL.
+    direction: 
+    targetId: aegis
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: GORATH_RIVAL_FROST_02
+    characterId: gorath
+    category: Rival
+    subtitleText: YOUR COLD CANNOT REACH ME.
+    spokenText: YOUR COLD CANNOT REACH ME.
+    direction: 
+    targetId: frost
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: GORATH_TEAMINTRO_TITAN_01
+    characterId: gorath
+    category: TeamIntro
+    subtitleText: LET US DESTROY THEM.
+    spokenText: LET US DESTROY THEM.
+    direction: 
+    targetId: titan
+    emotionalDelivery: TeamIntro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: GORATH_TEAMINTRO_AEGIS_02
+    characterId: gorath
+    category: TeamIntro
+    subtitleText: DO NOT COMMAND ME, MORTAL.
+    spokenText: DO NOT COMMAND ME, MORTAL.
+    direction: 
+    targetId: aegis
+    emotionalDelivery: TeamIntro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: GORATH_RIVALVICTORY_01
+    characterId: gorath
+    category: RivalVictory
+    subtitleText: YOUR DEFIANCE ENDS HERE.
+    spokenText: YOUR DEFIANCE ENDS HERE.
+    direction: 
+    targetId: senji
+    emotionalDelivery: RivalVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_RIVALVICTORY_02
+    characterId: gorath
+    category: RivalVictory
+    subtitleText: YOUR DEFIANCE ENDS HERE.
+    spokenText: YOUR DEFIANCE ENDS HERE.
+    direction: 
+    targetId: titan
+    emotionalDelivery: RivalVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_RIVALVICTORY_03
+    characterId: gorath
+    category: RivalVictory
+    subtitleText: YOUR DEFIANCE ENDS HERE.
+    spokenText: YOUR DEFIANCE ENDS HERE.
+    direction: 
+    targetId: aegis
+    emotionalDelivery: RivalVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_RIVALVICTORY_04
+    characterId: gorath
+    category: RivalVictory
+    subtitleText: YOUR DEFIANCE ENDS HERE.
+    spokenText: YOUR DEFIANCE ENDS HERE.
+    direction: 
+    targetId: frost
+    emotionalDelivery: RivalVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: GORATH_SELECT_01
+    characterId: gorath
+    category: Selection
+    subtitleText: 
+    spokenText: 
+    direction: Short, extremely deep threatening growl
+    targetId: 
+    emotionalDelivery: Short, extremely deep threatening growl
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 04644d1141e0de24ea73551d01330eb2, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: GORATH_SELECT_02
+    characterId: gorath
+    category: Selection
+    subtitleText: 
+    spokenText: 
+    direction: Sudden powerful monster roar
+    targetId: 
+    emotionalDelivery: Sudden powerful monster roar
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 7ca72e91fba387f4384cb6488ed54c71, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: GORATH_SELECT_03
+    characterId: gorath
+    category: Selection
+    subtitleText: 
+    spokenText: 
+    direction: Low guttural rumble rising into a snarl
+    targetId: 
+    emotionalDelivery: Low guttural rumble rising into a snarl
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 0da1cb65c5025de409fc8ad92f1a4db8, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: GORATH_ROSTER_01
+    characterId: gorath
+    category: RosterPreview
+    subtitleText: 
+    spokenText: 
+    direction: Ominous three-second growl
+    targetId: 
+    emotionalDelivery: Ominous three-second growl
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 3bb2e47ec165839429ca1699ed0d2b8a, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: GORATH_ROSTER_02
+    characterId: gorath
+    category: RosterPreview
+    subtitleText: 
+    spokenText: 
+    direction: Violent guttural scream
+    targetId: 
+    emotionalDelivery: Violent guttural scream
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: f087a38d92c80bd4faf103b06e7fe438, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: GORATH_ROSTER_03
+    characterId: gorath
+    category: RosterPreview
+    subtitleText: 
+    spokenText: 
+    direction: Low rumbling creature roar
+    targetId: 
+    emotionalDelivery: Low rumbling creature roar
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 2f5a95e6d31dc3543a139d01db701420, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: GORATH_SPRITE_01
+    characterId: gorath
+    category: SpritePreview
+    subtitleText: 
+    spokenText: 
+    direction: Short aggressive snarl
+    targetId: 
+    emotionalDelivery: Short aggressive snarl
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 974e92a72b6710940bc27e3a16e6eff3, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: GORATH_SPRITE_02
+    characterId: gorath
+    category: SpritePreview
+    subtitleText: 
+    spokenText: 
+    direction: Sharp intimidating roar
+    targetId: 
+    emotionalDelivery: Sharp intimidating roar
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 74ddc092c4431db41be5c961949b9a0c, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: GORATH_VICTORY_01
+    characterId: gorath
+    category: MatchVictory
+    subtitleText: 
+    spokenText: 
+    direction: Enormous triumphant monster roar
+    targetId: 
+    emotionalDelivery: Enormous triumphant monster roar
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 1bcf452f170671c4bb20986611de38b8, type: 3}
+    priority: 80
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 1
+  - id: GORATH_VICTORY_02
+    characterId: gorath
+    category: MatchVictory
+    subtitleText: 
+    spokenText: 
+    direction: Slow growl followed by explosive roar
+    targetId: 
+    emotionalDelivery: Slow growl followed by explosive roar
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: e5c188a6891e4b74e9dd1cd7c79b8673, type: 3}
+    priority: 80
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 1
+  - id: GORATH_VICTORY_03
+    characterId: gorath
+    category: MatchVictory
+    subtitleText: 
+    spokenText: 
+    direction: Deep creature scream, descending rumble
+    targetId: 
+    emotionalDelivery: Deep creature scream, descending rumble
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 88cb51095de5aa541bf62221fa42991a, type: 3}
+    priority: 80
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 1
+  - id: GORATH_VICTORY_04
+    characterId: gorath
+    category: MatchVictory
+    subtitleText: 
+    spokenText: 
+    direction: Long dominant roar fading naturally
+    targetId: 
+    emotionalDelivery: Long dominant roar fading naturally
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 11684442382c6cf42bd3dfdef3df1793, type: 3}
+    priority: 80
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 1
+  mixerGroup: {fileID: 0}
+  accent: {r: 0.7411765, g: 0.39607844, b: 0.8784314, a: 1}

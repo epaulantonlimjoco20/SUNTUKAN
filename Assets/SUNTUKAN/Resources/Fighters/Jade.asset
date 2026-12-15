@@ -1,0 +1,215 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58b46fb97da2840b9a127d2ce2127a1e, type: 3}
+  m_Name: Jade
+  m_EditorClassIdentifier: Assembly-CSharp::Suntukan.FighterData
+  fighterName: JADE
+  description: "Wind martial artist \u2014 agile precision and rapid kicks."
+  accent: {r: 0.1, g: 1, b: 0.6, a: 1}
+  portrait: {fileID: 21300000, guid: b4807c8f1b1db8f4dba394bca7adbcfe, type: 3}
+  menuPortrait: {fileID: 21300000, guid: f7725f67d7fc54073a4e396f10f7fe07, type: 3}
+  rosterArtwork: {fileID: 21300000, guid: 7ccdc8c6dd532c142afbbacda0cfb2ec, type: 3}
+  victoryFrames:
+  - {fileID: 21300000, guid: 7a1e4ea960d225d42b82fddae245373d, type: 3}
+  - {fileID: 21300000, guid: 73596345e935fa44f8909ffc54bf7c7d, type: 3}
+  - {fileID: 21300000, guid: 49440d07eea949c4ca3a9f1e3aa0e661, type: 3}
+  victoryPreviewUv:
+    serializedVersion: 2
+    x: 0.31054688
+    y: 0.048611112
+    width: 0.29296875
+    height: 0.7152778
+  specialArtwork: {fileID: 21300000, guid: 9e47006858441104bb4edef49ae3be57, type: 3}
+  idle:
+  - {fileID: 21300000, guid: 420f207b02a22c047b393af68dbc5dbd, type: 3}
+  - {fileID: 21300000, guid: 12d708072b077a540ac5ce7f4015e8ea, type: 3}
+  - {fileID: 21300000, guid: d5694419d6351e144868527f21ef153a, type: 3}
+  - {fileID: 21300000, guid: 872630df7bc87e948a523832cca7ee22, type: 3}
+  - {fileID: 21300000, guid: b2bd3f4b0ea361f458426a4cf9be9373, type: 3}
+  - {fileID: 21300000, guid: 5c06cf4f1c6e8924d9e7c13dce6b8149, type: 3}
+  walk:
+  - {fileID: 21300000, guid: c8e6457bfb4458240a1f48b4b7eb1601, type: 3}
+  - {fileID: 21300000, guid: 5b5435e1e967e03409f716fa8ffcb5e2, type: 3}
+  - {fileID: 21300000, guid: b5b29d630a6ecb84f9ca0e4686aaa3fe, type: 3}
+  - {fileID: 21300000, guid: c50cf673bb629a3418720e8f019e3c5d, type: 3}
+  - {fileID: 21300000, guid: f57e590f0bc5dd446b0c1ee03c46bdbd, type: 3}
+  - {fileID: 21300000, guid: c8ff81acc4852c14a9f7fb4aa7e050d1, type: 3}
+  punch:
+  - {fileID: 21300000, guid: 9134841e219a42345b50c2a8515aa689, type: 3}
+  - {fileID: 21300000, guid: 81dc33fb78a7a6942b1ac7298ae4fb0d, type: 3}
+  - {fileID: 21300000, guid: b915eb9135596c04ab1e487f2d0a16cd, type: 3}
+  - {fileID: 21300000, guid: 1ad598136acbb5141b96bd608e93b94f, type: 3}
+  - {fileID: 21300000, guid: 346c4941e29415f4ab18b0269e93e176, type: 3}
+  - {fileID: 21300000, guid: 16fa255c215f3b1449e6962ef5f56033, type: 3}
+  hurt:
+  - {fileID: 21300000, guid: e5d48d3803e4dc7419eb2144075dc79f, type: 3}
+  - {fileID: 21300000, guid: 43f39f7d8bdf1a84cbd073fad0388ceb, type: 3}
+  - {fileID: 21300000, guid: 0212765ad577a3d48bb616c8952ab8a5, type: 3}
+  ko:
+  - {fileID: 21300000, guid: 22f0b4c6016d2404b8fd40c54b38aebe, type: 3}
+  - {fileID: 21300000, guid: 02fb965eddac1894fa25a0c33cd72d69, type: 3}
+  - {fileID: 21300000, guid: 14ce0e142874b2f47b6a85d470123ffd, type: 3}
+  alternatePunch:
+  - {fileID: 21300000, guid: 9134841e219a42345b50c2a8515aa689, type: 3}
+  - {fileID: 21300000, guid: 62b1f95d949f5158864ab19e84ef886f, type: 3}
+  - {fileID: 21300000, guid: c78943a04aa5583aa7e6f2e673216b26, type: 3}
+  - {fileID: 21300000, guid: c78943a04aa5583aa7e6f2e673216b26, type: 3}
+  - {fileID: 21300000, guid: be12429fafb659658269da252a17a8b4, type: 3}
+  - {fileID: 21300000, guid: 16fa255c215f3b1449e6962ef5f56033, type: 3}
+  kickFrames:
+  - {fileID: 21300000, guid: 9134841e219a42345b50c2a8515aa689, type: 3}
+  - {fileID: 21300000, guid: ad240fdbc1a25972ba04020f171715f4, type: 3}
+  - {fileID: 21300000, guid: 695776e8d9eb56c483c6759e62421f69, type: 3}
+  - {fileID: 21300000, guid: 695776e8d9eb56c483c6759e62421f69, type: 3}
+  - {fileID: 21300000, guid: ad240fdbc1a25972ba04020f171715f4, type: 3}
+  - {fileID: 21300000, guid: 16fa255c215f3b1449e6962ef5f56033, type: 3}
+  visualHeight: 4.2
+  moveSpeed: 4.8
+  jumpSpeed: 10.5
+  maxHealth: 100
+  specialStyle: 3
+  specialName: GALE RUSH
+  ultimateName: GALE RUSH / CYCLONE
+  artVersion: 5
+  standingPixels: 201
+  previewUv:
+    serializedVersion: 2
+    x: 0.27539062
+    y: 0.041666668
+    width: 0.37695312
+    height: 0.7430556
+  specialFrames:
+  - {fileID: 21300000, guid: 2ddf1ca418be4d84cbf9a1cee241d671, type: 3}
+  - {fileID: 21300000, guid: 6faadae9a3b9d254895c9497743d43d2, type: 3}
+  - {fileID: 21300000, guid: 03b038f27e6a3414db37cbec33b0e4c1, type: 3}
+  - {fileID: 21300000, guid: f120dc1159b406d48a7e824cbef86382, type: 3}
+  - {fileID: 21300000, guid: 7109c977be4221f4f955c293829360ff, type: 3}
+  - {fileID: 21300000, guid: 46920e4223d8ace4a91a7ddf192a0f72, type: 3}
+  guardFrames:
+  - {fileID: 21300000, guid: 364eb8f0058fc0c469be0aab3dd036bf, type: 3}
+  getUpFrames:
+  - {fileID: 21300000, guid: 14ce0e142874b2f47b6a85d470123ffd, type: 3}
+  - {fileID: 21300000, guid: 02fb965eddac1894fa25a0c33cd72d69, type: 3}
+  - {fileID: 21300000, guid: 22f0b4c6016d2404b8fd40c54b38aebe, type: 3}
+  jumpFrames:
+  - {fileID: 21300000, guid: b5b29d630a6ecb84f9ca0e4686aaa3fe, type: 3}
+  crouchFrames:
+  - {fileID: 21300000, guid: 6c244bd3be4c8ac4eb6ecc5cb4a25fa2, type: 3}
+  - {fileID: 21300000, guid: 6190c4695e0327f42b61453fbb3b4b4b, type: 3}
+  - {fileID: 21300000, guid: c77b475822c81a84f9b0455c7e971bcf, type: 3}
+  crouchAttackFrames:
+  - {fileID: 21300000, guid: eab485270a038484b8d87d0455164376, type: 3}
+  - {fileID: 21300000, guid: 0d95083f0ac05224895d1721dcfc3682, type: 3}
+  - {fileID: 21300000, guid: c64d1b256db045e4283297680a0d60a8, type: 3}
+  - {fileID: 21300000, guid: f64ae4cba42023a45b1b91db36bd9dd9, type: 3}
+  - {fileID: 21300000, guid: eebaed96727faf44da4d63f7f52327f0, type: 3}
+  motionVersion: 11
+  profileArtwork: {fileID: 21300000, guid: 9e47006858441104bb4edef49ae3be57, type: 3}
+  attacks:
+  - kind: 0
+    damage: 6
+    range: 1.43
+    startup: 0.07
+    active: 0.11
+    recovery: 0.17
+    knockback: 2
+    hitStun: 0.18
+    knockdown: 0
+    hitHeight: 0
+    blockStun: 0.117
+    launch: 0
+  - kind: 1
+    damage: 13
+    range: 1.75
+    startup: 0.2
+    active: 0.14
+    recovery: 0.3
+    knockback: 6.1
+    hitStun: 0.36
+    knockdown: 1
+    hitHeight: 0
+    blockStun: 0.234
+    launch: 5
+  - kind: 2
+    damage: 10
+    range: 1.9
+    startup: 0.14
+    active: 0.12
+    recovery: 0.23
+    knockback: 4.4
+    hitStun: 0.28
+    knockdown: 0
+    hitHeight: 0
+    blockStun: 0.182
+    launch: 0
+  - kind: 3
+    damage: 13
+    range: 1.13
+    startup: 0.1
+    active: 0.1
+    recovery: 0.34
+    knockback: 5.5
+    hitStun: 0.47
+    knockdown: 1
+    hitHeight: 3
+    blockStun: 0.3055
+    launch: 0
+  - kind: 4
+    damage: 10
+    range: 1.65
+    startup: 0.1
+    active: 0.12
+    recovery: 0.22
+    knockback: 3.8
+    hitStun: 0.29
+    knockdown: 0
+    hitHeight: 2
+    blockStun: 0.18849999
+    launch: 0
+  - kind: 5
+    damage: 8
+    range: 1.65
+    startup: 0.09
+    active: 0.1
+    recovery: 0.22
+    knockback: 3.1
+    hitStun: 0.23
+    knockdown: 0
+    hitHeight: 1
+    blockStun: 0.1495
+    launch: 0
+  - kind: 6
+    damage: 24
+    range: 2.8
+    startup: 0.16
+    active: 0.22
+    recovery: 0.4
+    knockback: 7
+    hitStun: 0.6
+    knockdown: 0
+    hitHeight: 0
+    blockStun: 0.39000002
+    launch: 0
+  assistAttack:
+    kind: 6
+    damage: 12
+    range: 2.8
+    startup: 0.13
+    active: 0.22
+    recovery: 0.28
+    knockback: 7
+    hitStun: 0.6
+    knockdown: 0
+    hitHeight: 0
+    blockStun: 0.39000002
+    launch: 0
+  animatorController: {fileID: 9100000, guid: 6617937ab23f44d48b91463f6d3bffb8, type: 2}

@@ -1,0 +1,1654 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2244bb84b215b264981193d63376f307, type: 3}
+  m_Name: Jade
+  m_EditorClassIdentifier: Assembly-CSharp::Suntukan.CharacterVoiceProfile
+  identity:
+    characterId: jade
+    displayName: Jade
+    title: The Wandering Gale
+    fightingStyle: Wind Martial Artist
+    specialMove: Gale Rush
+    voiceId: cgSgspJ2msm6clMCkdW9
+    voiceName: Jessica - Playful, Bright, Warm
+    source: premade
+    description: Playful, athletic, energetic and quick-witted. Bright expressive young female; natural laughter without cartoonish shrieking.
+    backstory: A traveling martial artist who treats combat as communication. Jade seeks stronger opponents, treasures her friends and becomes serious when they are threatened.
+    modelId: eleven_flash_v2_5
+    deliveryStyle: Playful, athletic, energetic and quick-witted. Bright expressive young female; natural laughter without cartoonish shrieking.
+    approvalStatus: approved
+    configuredAt: 2026-10-25
+    notes: User accepted the eight auditions and requested full production. Preserve this Voice ID.
+    accentHex: '#69D99A'
+    processing: none
+    version: 2
+    defaultVolume: 1
+    combatFrequency: 0.68
+    settings:
+      stability: 0.38
+      similarity_boost: 0.75
+      speed: 1.08
+    categoryModels:
+    - category: Selection
+      modelId: eleven_v4
+    - category: RosterPreview
+      modelId: eleven_v4
+    - category: SpritePreview
+      modelId: eleven_v4
+    - category: MatchVictory
+      modelId: eleven_v4
+    pronunciationDictionaries: []
+  dialogue:
+  - id: JADE_INTRO_01
+    characterId: jade
+    category: Intro
+    subtitleText: Catch me first. Then we'll talk.
+    spokenText: Catch me first. Then we'll talk.
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_INTRO_02
+    characterId: jade
+    category: Intro
+    subtitleText: Oh! You look fun!
+    spokenText: Oh! You look fun!
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_INTRO_03
+    characterId: jade
+    category: Intro
+    subtitleText: Try to keep up, okay?
+    spokenText: Try to keep up, okay?
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_INTRO_04
+    characterId: jade
+    category: Intro
+    subtitleText: Don't blink!
+    spokenText: Don't blink!
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_INTRO_05
+    characterId: jade
+    category: Intro
+    subtitleText: Let's see what you've got!
+    spokenText: Let's see what you've got!
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_LIGHT_01
+    characterId: jade
+    category: LightAttack
+    subtitleText: Ha!
+    spokenText: Ha!
+    direction: 
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_LIGHT_02
+    characterId: jade
+    category: LightAttack
+    subtitleText: Hup!
+    spokenText: Hup!
+    direction: 
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_LIGHT_03
+    characterId: jade
+    category: LightAttack
+    subtitleText: There!
+    spokenText: There!
+    direction: 
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_LIGHT_04
+    characterId: jade
+    category: LightAttack
+    subtitleText: Hya!
+    spokenText: Hya!
+    direction: 
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_LIGHT_05
+    characterId: jade
+    category: LightAttack
+    subtitleText: Hey!
+    spokenText: Hey!
+    direction: 
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_LIGHT_06
+    characterId: jade
+    category: LightAttack
+    subtitleText: 
+    spokenText: 
+    direction: Short energetic attack grunt.
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: JADE_HEAVY_01
+    characterId: jade
+    category: HeavyAttack
+    subtitleText: Too open!
+    spokenText: Too open!
+    direction: 
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_HEAVY_02
+    characterId: jade
+    category: HeavyAttack
+    subtitleText: TAKE THIS!
+    spokenText: TAKE THIS!
+    direction: 
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_HEAVY_03
+    characterId: jade
+    category: HeavyAttack
+    subtitleText: HERE I COME!
+    spokenText: HERE I COME!
+    direction: 
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_HEAVY_04
+    characterId: jade
+    category: HeavyAttack
+    subtitleText: GOTCHA!
+    spokenText: GOTCHA!
+    direction: 
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_HEAVY_05
+    characterId: jade
+    category: HeavyAttack
+    subtitleText: 
+    spokenText: 
+    direction: Strong athletic shout.
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: JADE_DODGE_01
+    characterId: jade
+    category: Dodge
+    subtitleText: Missed me!
+    spokenText: Missed me!
+    direction: 
+    targetId: 
+    emotionalDelivery: Dodge
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_DODGE_02
+    characterId: jade
+    category: Dodge
+    subtitleText: Too slow!
+    spokenText: Too slow!
+    direction: 
+    targetId: 
+    emotionalDelivery: Dodge
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_DODGE_03
+    characterId: jade
+    category: Dodge
+    subtitleText: Over here!
+    spokenText: Over here!
+    direction: 
+    targetId: 
+    emotionalDelivery: Dodge
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_HURT_01
+    characterId: jade
+    category: Hurt
+    subtitleText: Ow!
+    spokenText: Ow!
+    direction: 
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_HURT_02
+    characterId: jade
+    category: Hurt
+    subtitleText: Okay, that hurt!
+    spokenText: Okay, that hurt!
+    direction: 
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_HURT_03
+    characterId: jade
+    category: Hurt
+    subtitleText: Ngh!
+    spokenText: Ngh!
+    direction: 
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_HURT_04
+    characterId: jade
+    category: Hurt
+    subtitleText: 
+    spokenText: 
+    direction: Short pain grunt.
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: heavy
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: JADE_HURT_05
+    characterId: jade
+    category: Hurt
+    subtitleText: 
+    spokenText: 
+    direction: Heavy impact grunt.
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: heavy
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: JADE_HURT_06
+    characterId: jade
+    category: Hurt
+    subtitleText: 
+    spokenText: 
+    direction: Exhausted breath.
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: JADE_LOW_01
+    characterId: jade
+    category: LowHealth
+    subtitleText: All right... you're pretty good.
+    spokenText: All right... you're pretty good.
+    direction: 
+    targetId: 
+    emotionalDelivery: LowHealth
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 55
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_LOW_02
+    characterId: jade
+    category: LowHealth
+    subtitleText: Okay! Time to get serious!
+    spokenText: Okay! Time to get serious!
+    direction: 
+    targetId: 
+    emotionalDelivery: LowHealth
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 55
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_LOW_03
+    characterId: jade
+    category: LowHealth
+    subtitleText: I'm not finished!
+    spokenText: I'm not finished!
+    direction: 
+    targetId: 
+    emotionalDelivery: LowHealth
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 55
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_TAUNT_01
+    characterId: jade
+    category: Taunt
+    subtitleText: A little faster, please!
+    spokenText: A little faster, please!
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_TAUNT_02
+    characterId: jade
+    category: Taunt
+    subtitleText: Are we fighting or sightseeing?
+    spokenText: Are we fighting or sightseeing?
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_TAUNT_03
+    characterId: jade
+    category: Taunt
+    subtitleText: Come on, catch me!
+    spokenText: Come on, catch me!
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_TAUNT_04
+    characterId: jade
+    category: Taunt
+    subtitleText: You're gonna have to try harder!
+    spokenText: You're gonna have to try harder!
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_TAUNT_05
+    characterId: jade
+    category: Taunt
+    subtitleText: What's wrong? Getting dizzy?
+    spokenText: What's wrong? Getting dizzy?
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_ROUND_WIN_01
+    characterId: jade
+    category: RoundVictory
+    subtitleText: That's one!
+    spokenText: That's one!
+    direction: 
+    targetId: 
+    emotionalDelivery: RoundVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_ROUND_WIN_02
+    characterId: jade
+    category: RoundVictory
+    subtitleText: Woo! Nice!
+    spokenText: Woo! Nice!
+    direction: 
+    targetId: 
+    emotionalDelivery: RoundVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_ROUND_WIN_03
+    characterId: jade
+    category: RoundVictory
+    subtitleText: Still standing!
+    spokenText: Still standing!
+    direction: 
+    targetId: 
+    emotionalDelivery: RoundVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_KO_01
+    characterId: jade
+    category: Knockout
+    subtitleText: Aw, man... rematch?
+    spokenText: Aw, man... rematch?
+    direction: 
+    targetId: 
+    emotionalDelivery: Knockout
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 100
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: JADE_KO_02
+    characterId: jade
+    category: Knockout
+    subtitleText: No fair... just kidding...
+    spokenText: No fair... just kidding...
+    direction: 
+    targetId: 
+    emotionalDelivery: Knockout
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 100
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: JADE_KO_03
+    characterId: jade
+    category: Knockout
+    subtitleText: Guess... you got me...
+    spokenText: Guess... you got me...
+    direction: 
+    targetId: 
+    emotionalDelivery: Knockout
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 100
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: JADE_SPECIALACTIVATION_01
+    characterId: jade
+    category: SpecialActivation
+    subtitleText: LET'S PICK UP THE PACE!
+    spokenText: LET'S PICK UP THE PACE!
+    direction: 
+    targetId: 
+    emotionalDelivery: SpecialActivation
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 80
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_SPECIALRELEASE_01
+    characterId: jade
+    category: SpecialRelease
+    subtitleText: HERE WE GO!
+    spokenText: HERE WE GO!
+    direction: 
+    targetId: 
+    emotionalDelivery: SpecialRelease
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_SPECIALCONTACT_01
+    characterId: jade
+    category: SpecialContact
+    subtitleText: FASTER!
+    spokenText: FASTER!
+    direction: 
+    targetId: 
+    emotionalDelivery: SpecialContact
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_SPECIALIMPACT_01
+    characterId: jade
+    category: SpecialImpact
+    subtitleText: GALE RUSH!
+    spokenText: GALE RUSH!
+    direction: 
+    targetId: 
+    emotionalDelivery: SpecialImpact
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 85
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_SPECIALALTERNATIVE_01
+    characterId: jade
+    category: SpecialAlternative
+    subtitleText: TRY KEEPING UP WITH THIS!
+    spokenText: TRY KEEPING UP WITH THIS!
+    direction: 
+    targetId: 
+    emotionalDelivery: SpecialAlternative
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_TAGIN_01
+    characterId: jade
+    category: TagIn
+    subtitleText: My turn, my turn!
+    spokenText: My turn, my turn!
+    direction: 
+    targetId: 
+    emotionalDelivery: TagIn
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 55
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_TAGOUT_01
+    characterId: jade
+    category: TagOut
+    subtitleText: Don't fall behind!
+    spokenText: Don't fall behind!
+    direction: 
+    targetId: 
+    emotionalDelivery: TagOut
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 50
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_PARTNERINJURED_01
+    characterId: jade
+    category: PartnerInjured
+    subtitleText: Hey! You okay?
+    spokenText: Hey! You okay?
+    direction: 
+    targetId: 
+    emotionalDelivery: PartnerInjured
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_PARTNERKO_01
+    characterId: jade
+    category: PartnerKO
+    subtitleText: You're gonna regret that!
+    spokenText: You're gonna regret that!
+    direction: 
+    targetId: 
+    emotionalDelivery: PartnerKO
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_TEAMVICTORY_01
+    characterId: jade
+    category: TeamVictory
+    subtitleText: We make a pretty good team!
+    spokenText: We make a pretty good team!
+    direction: 
+    targetId: 
+    emotionalDelivery: TeamVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_FINALROUND_01
+    characterId: jade
+    category: FinalRound
+    subtitleText: Okay! Time to get serious!
+    spokenText: Okay! Time to get serious!
+    direction: 
+    targetId: 
+    emotionalDelivery: FinalRound
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_PARTNERCRITICAL_01
+    characterId: jade
+    category: PartnerCritical
+    subtitleText: Stay with me, okay?
+    spokenText: Stay with me, okay?
+    direction: 
+    targetId: 
+    emotionalDelivery: PartnerCritical
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_TAGCOMBOSTART_01
+    characterId: jade
+    category: TagComboStart
+    subtitleText: Let's do this together!
+    spokenText: Let's do this together!
+    direction: 
+    targetId: 
+    emotionalDelivery: TagComboStart
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_TAGCOMBOSUCCESS_01
+    characterId: jade
+    category: TagComboSuccess
+    subtitleText: Perfect timing!
+    spokenText: Perfect timing!
+    direction: 
+    targetId: 
+    emotionalDelivery: TagComboSuccess
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_TAGCOMBOFAIL_01
+    characterId: jade
+    category: TagComboFail
+    subtitleText: Oops! Next time!
+    spokenText: Oops! Next time!
+    direction: 
+    targetId: 
+    emotionalDelivery: TagComboFail
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_FINALSURVIVOR_01
+    characterId: jade
+    category: FinalSurvivor
+    subtitleText: Okay. Now I'm serious.
+    spokenText: Okay. Now I'm serious.
+    direction: 
+    targetId: 
+    emotionalDelivery: FinalSurvivor
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_TEAMDEFEAT_01
+    characterId: jade
+    category: TeamDefeat
+    subtitleText: We'll get them next time!
+    spokenText: We'll get them next time!
+    direction: 
+    targetId: 
+    emotionalDelivery: TeamDefeat
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_MATCHPOINT_01
+    characterId: jade
+    category: MatchPoint
+    subtitleText: Almost there! Let's go!
+    spokenText: Almost there! Let's go!
+    direction: 
+    targetId: 
+    emotionalDelivery: MatchPoint
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 60
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_MIRROR_01
+    characterId: jade
+    category: Mirror
+    subtitleText: Whoa! Okay, this is weird!
+    spokenText: Whoa! Okay, this is weird!
+    direction: 
+    targetId: 
+    emotionalDelivery: Mirror
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_ASSIST_01
+    characterId: jade
+    category: Assist
+    subtitleText: Coming through!
+    spokenText: Coming through!
+    direction: 
+    targetId: 
+    emotionalDelivery: Assist
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_GRAB_01
+    characterId: jade
+    category: Grapple
+    subtitleText: Gotcha!
+    spokenText: Gotcha!
+    direction: 
+    targetId: 
+    emotionalDelivery: Grapple
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_BLOCK_01
+    characterId: jade
+    category: Block
+    subtitleText: Not this time!
+    spokenText: Not this time!
+    direction: 
+    targetId: 
+    emotionalDelivery: Block
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_COUNTER_01
+    characterId: jade
+    category: Counter
+    subtitleText: My opening!
+    spokenText: My opening!
+    direction: 
+    targetId: 
+    emotionalDelivery: Counter
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_ULTIMATEACTIVATION_01
+    characterId: jade
+    category: UltimateActivation
+    subtitleText: I'll give you everything I've got!
+    spokenText: I'll give you everything I've got!
+    direction: 
+    targetId: 
+    emotionalDelivery: UltimateActivation
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 95
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_RIVAL_TITAN_01
+    characterId: jade
+    category: Rival
+    subtitleText: You really think those big muscles can catch me?
+    spokenText: You really think those big muscles can catch me?
+    direction: 
+    targetId: titan
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: JADE_RIVAL_TITAN_03
+    characterId: jade
+    category: Rival
+    subtitleText: Then I guess you're gonna be chasing me all day!
+    spokenText: Then I guess you're gonna be chasing me all day!
+    direction: 
+    targetId: titan
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: JADE_RIVAL_FROST_01
+    characterId: jade
+    category: Rival
+    subtitleText: Wow. Do you ever smile?
+    spokenText: Wow. Do you ever smile?
+    direction: 
+    targetId: frost
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: JADE_RIVAL_FROST_03
+    characterId: jade
+    category: Rival
+    subtitleText: So never. Got it.
+    spokenText: So never. Got it.
+    direction: 
+    targetId: frost
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: JADE_RIVAL_SHINRA_01
+    characterId: jade
+    category: Rival
+    subtitleText: A race against a shadow? I'm in!
+    spokenText: A race against a shadow? I'm in!
+    direction: 
+    targetId: shinra
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: JADE_RIVAL_SHINRA_03
+    characterId: jade
+    category: Rival
+    subtitleText: Not with that attitude!
+    spokenText: Not with that attitude!
+    direction: 
+    targetId: shinra
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: JADE_RIVAL_DRAVEN_02
+    characterId: jade
+    category: Rival
+    subtitleText: Careful. You might miss both.
+    spokenText: Careful. You might miss both.
+    direction: 
+    targetId: draven
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: JADE_TEAMINTRO_FROST_01
+    characterId: jade
+    category: TeamIntro
+    subtitleText: Let's go, snow boy!
+    spokenText: Let's go, snow boy!
+    direction: 
+    targetId: frost
+    emotionalDelivery: TeamIntro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: JADE_TEAMINTRO_SENJI_02
+    characterId: jade
+    category: TeamIntro
+    subtitleText: Remember to keep up, old man!
+    spokenText: Remember to keep up, old man!
+    direction: 
+    targetId: senji
+    emotionalDelivery: TeamIntro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: JADE_RIVALVICTORY_01
+    characterId: jade
+    category: RivalVictory
+    subtitleText: Same time tomorrow? I could use a rematch!
+    spokenText: Same time tomorrow? I could use a rematch!
+    direction: 
+    targetId: titan
+    emotionalDelivery: RivalVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_RIVALVICTORY_02
+    characterId: jade
+    category: RivalVictory
+    subtitleText: Same time tomorrow? I could use a rematch!
+    spokenText: Same time tomorrow? I could use a rematch!
+    direction: 
+    targetId: frost
+    emotionalDelivery: RivalVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_RIVALVICTORY_03
+    characterId: jade
+    category: RivalVictory
+    subtitleText: Same time tomorrow? I could use a rematch!
+    spokenText: Same time tomorrow? I could use a rematch!
+    direction: 
+    targetId: shinra
+    emotionalDelivery: RivalVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_RIVALVICTORY_04
+    characterId: jade
+    category: RivalVictory
+    subtitleText: Same time tomorrow? I could use a rematch!
+    spokenText: Same time tomorrow? I could use a rematch!
+    direction: 
+    targetId: draven
+    emotionalDelivery: RivalVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_SELECT_01
+    characterId: jade
+    category: Selection
+    subtitleText: Let's go! I'm ready!
+    spokenText: Let's go! I'm ready!
+    direction: Bright excitement
+    targetId: 
+    emotionalDelivery: Bright excitement
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: bd00e2149a9a73d4bb92b5c23314d65f, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_SELECT_02
+    characterId: jade
+    category: Selection
+    subtitleText: Oh, this is gonna be fun!
+    spokenText: Oh, this is gonna be fun!
+    direction: Spontaneous delight
+    targetId: 
+    emotionalDelivery: Spontaneous delight
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 43cf2c80c963af34197921e37e6de364, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_SELECT_03
+    characterId: jade
+    category: Selection
+    subtitleText: Try keeping up with me!
+    spokenText: Try keeping up with me!
+    direction: Playful challenge
+    targetId: 
+    emotionalDelivery: Playful challenge
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 47d27c114616a844ba71e7d659c17363, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_SELECT_04
+    characterId: jade
+    category: Selection
+    subtitleText: All right! My turn!
+    spokenText: All right! My turn!
+    direction: Eager confidence
+    targetId: 
+    emotionalDelivery: Eager confidence
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 67c6b6169b6edd54a83f2a5ebccff18e, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_ROSTER_01
+    characterId: jade
+    category: RosterPreview
+    subtitleText: I'm Jade! Fastest fighter you'll ever meet!
+    spokenText: I'm Jade! Fastest fighter you'll ever meet!
+    direction: Cheerful introduction
+    targetId: 
+    emotionalDelivery: Cheerful introduction
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: ca721d391bfc7e44e94f42e5b2dd31d5, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_ROSTER_02
+    characterId: jade
+    category: RosterPreview
+    subtitleText: Power's great, but can you actually hit me?
+    spokenText: Power's great, but can you actually hit me?
+    direction: Teasing challenge
+    targetId: 
+    emotionalDelivery: Teasing challenge
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 367e4b54ecf7e324090d0a8ae729fc09, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_ROSTER_03
+    characterId: jade
+    category: RosterPreview
+    subtitleText: The wind never stays in one place!
+    spokenText: The wind never stays in one place!
+    direction: Playful pride
+    targetId: 
+    emotionalDelivery: Playful pride
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 14b2aaf2356a4ff448d8e070d8114349, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_SPRITE_01
+    characterId: jade
+    category: SpritePreview
+    subtitleText: Watch this!
+    spokenText: Watch this!
+    direction: Quick excited cue
+    targetId: 
+    emotionalDelivery: Quick excited cue
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 41ed3593e09721f449683e0f5f7ee3b7, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_SPRITE_02
+    characterId: jade
+    category: SpritePreview
+    subtitleText: Too fast for you?
+    spokenText: Too fast for you?
+    direction: Laughing tease
+    targetId: 
+    emotionalDelivery: Laughing tease
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 8a8d60781a737ad4eab0c3e1eddf3675, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: JADE_VICTORY_01
+    characterId: jade
+    category: MatchVictory
+    subtitleText: Yes! That was awesome!
+    spokenText: Yes! That was awesome!
+    direction: Genuine joy
+    targetId: 
+    emotionalDelivery: Genuine joy
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: c039e8011d8cf3e4baa76bab8f9fbc36, type: 3}
+    priority: 80
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: JADE_VICTORY_02
+    characterId: jade
+    category: MatchVictory
+    subtitleText: Aw, come on! I was just warming up!
+    spokenText: Aw, come on! I was just warming up!
+    direction: Playful disappointment
+    targetId: 
+    emotionalDelivery: Playful disappointment
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 042d02bebcddd364995c5444e5ea4307, type: 3}
+    priority: 80
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: JADE_VICTORY_03
+    characterId: jade
+    category: MatchVictory
+    subtitleText: Hehe! Better luck next time!
+    spokenText: Hehe! Better luck next time!
+    direction: Friendly teasing laugh
+    targetId: 
+    emotionalDelivery: Friendly teasing laugh
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: aab53a5667d3bed4bab91803d57a0a78, type: 3}
+    priority: 80
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: JADE_VICTORY_04
+    characterId: jade
+    category: MatchVictory
+    subtitleText: Looks like the wind's on my side!
+    spokenText: Looks like the wind's on my side!
+    direction: Happy confidence
+    targetId: 
+    emotionalDelivery: Happy confidence
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: ff8618bfe44586141b1cc0eee5639d0c, type: 3}
+    priority: 80
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  mixerGroup: {fileID: 0}
+  accent: {r: 0.4117647, g: 0.8509804, b: 0.6039216, a: 1}

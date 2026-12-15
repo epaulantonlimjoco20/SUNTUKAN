@@ -1,0 +1,214 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58b46fb97da2840b9a127d2ce2127a1e, type: 3}
+  m_Name: Draven
+  m_EditorClassIdentifier: Assembly-CSharp::Suntukan.FighterData
+  fighterName: DRAVEN
+  description: "Grapple brawler \u2014 chains and overwhelming close combat."
+  accent: {r: 1, g: 0.28, b: 0.2, a: 1}
+  portrait: {fileID: 21300000, guid: 8024a351586c70145913afb10fff8841, type: 3}
+  menuPortrait: {fileID: 21300000, guid: 317d64a6bed2147228b24bbac6bcbfea, type: 3}
+  rosterArtwork: {fileID: 21300000, guid: 400db21038f3f884a83250f617e5244c, type: 3}
+  victoryFrames:
+  - {fileID: 21300000, guid: f88102f27fb272947af2be226a29e4bc, type: 3}
+  - {fileID: 21300000, guid: bd89e140555ef4340a8aa846540c750f, type: 3}
+  - {fileID: 21300000, guid: f47713d10c2436a47802a230ea8520ce, type: 3}
+  victoryPreviewUv:
+    serializedVersion: 2
+    x: 0.265625
+    y: 0.048611112
+    width: 0.40429688
+    height: 0.8194444
+  specialArtwork: {fileID: 21300000, guid: f0d80d7d6b01f354db3e4a3eb9b9163b, type: 3}
+  idle:
+  - {fileID: 21300000, guid: 9bcd53fee8ae72740b33f8e84175f2e2, type: 3}
+  - {fileID: 21300000, guid: 702a888dd952b7541ab04c08df95f0b7, type: 3}
+  - {fileID: 21300000, guid: aeff80656bf4cb24484e4bdcb590151b, type: 3}
+  - {fileID: 21300000, guid: 6870e8a571597ff42ae1d7a0238d2e85, type: 3}
+  - {fileID: 21300000, guid: 4d329e2ea2fcc0d40a53e232b0dccbde, type: 3}
+  - {fileID: 21300000, guid: d63373f67846caf4a9649855e824a238, type: 3}
+  walk:
+  - {fileID: 21300000, guid: b540d656de1c48f4994b17b498c35460, type: 3}
+  - {fileID: 21300000, guid: 499a7cadb60a3e74d84cf688ef8d2bc1, type: 3}
+  - {fileID: 21300000, guid: 6dbe51b29cfb33c4ba1e77dd0e37f2c2, type: 3}
+  - {fileID: 21300000, guid: dc4c54987296a694cbdd2e617c7f7c0d, type: 3}
+  - {fileID: 21300000, guid: 9d9d35932a429924288e3820c5145c56, type: 3}
+  - {fileID: 21300000, guid: f3197e92a1ed20d4dbe5575629cef0d1, type: 3}
+  punch:
+  - {fileID: 21300000, guid: 594ca360fa3a44e44871cf1423fbe83a, type: 3}
+  - {fileID: 21300000, guid: a92816959a982bb4c87a1e5f3ee16dbc, type: 3}
+  - {fileID: 21300000, guid: 25ae51c373c87b242b92d84544a3791d, type: 3}
+  - {fileID: 21300000, guid: 3820c43be9d12d44e9a255d91d994a34, type: 3}
+  - {fileID: 21300000, guid: 105c7d64d441710458c9bb1a7f782336, type: 3}
+  - {fileID: 21300000, guid: 8c95a95fa1958724ea171535b9adabf6, type: 3}
+  hurt:
+  - {fileID: 21300000, guid: 7e9671e2142f8c747b1e557c7c835a2a, type: 3}
+  - {fileID: 21300000, guid: 341661ab70e16d945b6c5cb2cc71d6bd, type: 3}
+  - {fileID: 21300000, guid: 8542f34689457c84d9b8a2bd32370f91, type: 3}
+  ko:
+  - {fileID: 21300000, guid: df4fb10a0aad11348997a97fc9b34c5d, type: 3}
+  - {fileID: 21300000, guid: 9ece82142482b264dbda3ae1d2443898, type: 3}
+  - {fileID: 21300000, guid: 826fb9c47a87ee04cafe4d9b6748f4b9, type: 3}
+  alternatePunch:
+  - {fileID: 21300000, guid: 594ca360fa3a44e44871cf1423fbe83a, type: 3}
+  - {fileID: 21300000, guid: 8490613b81e75a13bcf1ce02622db7d4, type: 3}
+  - {fileID: 21300000, guid: 512d6fdba84a576b87a02749c6d40f80, type: 3}
+  - {fileID: 21300000, guid: 512d6fdba84a576b87a02749c6d40f80, type: 3}
+  - {fileID: 21300000, guid: 533104bf748150969fe72cfd54a16298, type: 3}
+  - {fileID: 21300000, guid: 8c95a95fa1958724ea171535b9adabf6, type: 3}
+  kickFrames:
+  - {fileID: 21300000, guid: 594ca360fa3a44e44871cf1423fbe83a, type: 3}
+  - {fileID: 21300000, guid: 31eb753870085fc79c5cb975a9e5ad72, type: 3}
+  - {fileID: 21300000, guid: c7c37715942352009a07ffcd82a89fa9, type: 3}
+  - {fileID: 21300000, guid: c7c37715942352009a07ffcd82a89fa9, type: 3}
+  - {fileID: 21300000, guid: ed042706c0fc5f3793de508acb1fc329, type: 3}
+  - {fileID: 21300000, guid: 8c95a95fa1958724ea171535b9adabf6, type: 3}
+  visualHeight: 4.3
+  moveSpeed: 4.8
+  jumpSpeed: 10.5
+  maxHealth: 100
+  specialStyle: 0
+  specialName: IRON SNARE
+  ultimateName: IRON SNARE / FINAL SLAM
+  artVersion: 5
+  standingPixels: 189
+  previewUv:
+    serializedVersion: 2
+    x: 0.296875
+    y: 0.041666668
+    width: 0.38671875
+    height: 0.6875
+  specialFrames:
+  - {fileID: 21300000, guid: 4ab51e6624077284ba04bb94d372ffc8, type: 3}
+  - {fileID: 21300000, guid: e298304afa110d14a8cd40b13c2e0187, type: 3}
+  - {fileID: 21300000, guid: 30e04bbe05bc758438332cbae6c4112d, type: 3}
+  - {fileID: 21300000, guid: 48dbedeef28c33145b0d4de4fc869277, type: 3}
+  - {fileID: 21300000, guid: aefc4633983e866459503f435d3e1af1, type: 3}
+  guardFrames:
+  - {fileID: 21300000, guid: 4e4da62edb77e2549a0a22f21314acf8, type: 3}
+  getUpFrames:
+  - {fileID: 21300000, guid: 826fb9c47a87ee04cafe4d9b6748f4b9, type: 3}
+  - {fileID: 21300000, guid: 9ece82142482b264dbda3ae1d2443898, type: 3}
+  - {fileID: 21300000, guid: df4fb10a0aad11348997a97fc9b34c5d, type: 3}
+  jumpFrames:
+  - {fileID: 21300000, guid: 6dbe51b29cfb33c4ba1e77dd0e37f2c2, type: 3}
+  crouchFrames:
+  - {fileID: 21300000, guid: 6b0fc02bf5cb41146be409c6489c6403, type: 3}
+  - {fileID: 21300000, guid: af69aba2bee00fd4fac93883d8639eb5, type: 3}
+  - {fileID: 21300000, guid: 957e688fd6ac49c4393d85599f8dac30, type: 3}
+  crouchAttackFrames:
+  - {fileID: 21300000, guid: 9b32839ef5d0aa048b9e6279c74c6df2, type: 3}
+  - {fileID: 21300000, guid: 3ec3cafc1e557fb40b842ffd543028b9, type: 3}
+  - {fileID: 21300000, guid: 3122deb078a055c4497634d8f816205e, type: 3}
+  - {fileID: 21300000, guid: 6aabeadf832cffb448eb49880d3146c0, type: 3}
+  - {fileID: 21300000, guid: 1ea01b1b25c1fe94db908334bc23cfa7, type: 3}
+  motionVersion: 11
+  profileArtwork: {fileID: 21300000, guid: f0d80d7d6b01f354db3e4a3eb9b9163b, type: 3}
+  attacks:
+  - kind: 0
+    damage: 6
+    range: 1.43
+    startup: 0.07
+    active: 0.11
+    recovery: 0.17
+    knockback: 2
+    hitStun: 0.18
+    knockdown: 0
+    hitHeight: 0
+    blockStun: 0.117
+    launch: 0
+  - kind: 1
+    damage: 13
+    range: 1.75
+    startup: 0.2
+    active: 0.14
+    recovery: 0.3
+    knockback: 6.1
+    hitStun: 0.36
+    knockdown: 1
+    hitHeight: 0
+    blockStun: 0.234
+    launch: 5
+  - kind: 2
+    damage: 10
+    range: 1.9
+    startup: 0.14
+    active: 0.12
+    recovery: 0.23
+    knockback: 4.4
+    hitStun: 0.28
+    knockdown: 0
+    hitHeight: 0
+    blockStun: 0.182
+    launch: 0
+  - kind: 3
+    damage: 13
+    range: 1.13
+    startup: 0.1
+    active: 0.1
+    recovery: 0.34
+    knockback: 5.5
+    hitStun: 0.47
+    knockdown: 1
+    hitHeight: 3
+    blockStun: 0.3055
+    launch: 0
+  - kind: 4
+    damage: 10
+    range: 1.65
+    startup: 0.1
+    active: 0.12
+    recovery: 0.22
+    knockback: 3.8
+    hitStun: 0.29
+    knockdown: 0
+    hitHeight: 2
+    blockStun: 0.18849999
+    launch: 0
+  - kind: 5
+    damage: 8
+    range: 1.65
+    startup: 0.09
+    active: 0.1
+    recovery: 0.22
+    knockback: 3.1
+    hitStun: 0.23
+    knockdown: 0
+    hitHeight: 1
+    blockStun: 0.1495
+    launch: 0
+  - kind: 6
+    damage: 24
+    range: 2.8
+    startup: 0.16
+    active: 0.22
+    recovery: 0.4
+    knockback: 7
+    hitStun: 0.6
+    knockdown: 0
+    hitHeight: 0
+    blockStun: 0.39000002
+    launch: 0
+  assistAttack:
+    kind: 6
+    damage: 12
+    range: 2.8
+    startup: 0.13
+    active: 0.22
+    recovery: 0.28
+    knockback: 7
+    hitStun: 0.6
+    knockdown: 0
+    hitHeight: 0
+    blockStun: 0.39000002
+    launch: 0
+  animatorController: {fileID: 9100000, guid: c7525c705b7871f4aaa9bb054e75de87, type: 2}

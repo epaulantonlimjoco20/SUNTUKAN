@@ -1,0 +1,8 @@
+# Local secrets written by `elevenlabs onboard`
+/.env.local
+/.env
+/.env.*
+!/.env.example
+/Tools/ElevenLabs/.venv/
+/Tools/ElevenLabs/.work/
+**/__pycache__/

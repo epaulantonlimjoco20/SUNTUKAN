@@ -1,0 +1,1636 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2244bb84b215b264981193d63376f307, type: 3}
+  m_Name: Frost
+  m_EditorClassIdentifier: Assembly-CSharp::Suntukan.CharacterVoiceProfile
+  identity:
+    characterId: frost
+    displayName: Frost
+    title: The Winter Sovereign
+    fightingStyle: Elemental Mage
+    specialMove: Glacial Storm
+    voiceId: bIHbv24MWmeRgasZH58o
+    voiceName: Will - Relaxed Optimist
+    source: premade
+    description: Cold, sophisticated, patient and calculating. Smooth controlled medium-low male; elegant diction, subtle sarcasm, little shouting.
+    backstory: An ice mage whose homeland suffered catastrophe. Frost believes discipline and careful calculation can prevent another disaster, concealing guilt beneath emotional restraint.
+    modelId: eleven_flash_v2_5
+    deliveryStyle: Cold, sophisticated, patient and calculating. Smooth controlled medium-low male; elegant diction, subtle sarcasm, little shouting.
+    approvalStatus: approved
+    configuredAt: 2026-10-25
+    notes: User waived additional approval after V20 auditions; accepted technically validated audition FROST_SELECT_02.
+    accentHex: '#83DBF1'
+    processing: none
+    version: 2
+    defaultVolume: 1
+    combatFrequency: 0.3
+    settings:
+      stability: 0.74
+      similarity_boost: 0.75
+      speed: 0.97
+    categoryModels:
+    - category: Selection
+      modelId: eleven_v4
+    - category: RosterPreview
+      modelId: eleven_v4
+    - category: SpritePreview
+      modelId: eleven_v4
+    - category: MatchVictory
+      modelId: eleven_v4
+    pronunciationDictionaries: []
+  dialogue:
+  - id: FROST_INTRO_01
+    characterId: frost
+    category: Intro
+    subtitleText: Let us make this brief.
+    spokenText: Let us make this brief.
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_INTRO_02
+    characterId: frost
+    category: Intro
+    subtitleText: You are wasting my time.
+    spokenText: You are wasting my time.
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_INTRO_03
+    characterId: frost
+    category: Intro
+    subtitleText: Your defeat is inevitable.
+    spokenText: Your defeat is inevitable.
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_INTRO_04
+    characterId: frost
+    category: Intro
+    subtitleText: The cold is patient. Are you?
+    spokenText: The cold is patient. Are you?
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_INTRO_05
+    characterId: frost
+    category: Intro
+    subtitleText: Your strategy is already flawed.
+    spokenText: Your strategy is already flawed.
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_LIGHT_01
+    characterId: frost
+    category: LightAttack
+    subtitleText: Hmph.
+    spokenText: Hmph.
+    direction: 
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_LIGHT_02
+    characterId: frost
+    category: LightAttack
+    subtitleText: Begone.
+    spokenText: Begone.
+    direction: 
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_LIGHT_03
+    characterId: frost
+    category: LightAttack
+    subtitleText: There.
+    spokenText: There.
+    direction: 
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_LIGHT_04
+    characterId: frost
+    category: LightAttack
+    subtitleText: 
+    spokenText: 
+    direction: Controlled attack grunt.
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: FROST_LIGHT_05
+    characterId: frost
+    category: LightAttack
+    subtitleText: 
+    spokenText: 
+    direction: Short cold exhale.
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: FROST_LIGHT_06
+    characterId: frost
+    category: LightAttack
+    subtitleText: Hah.
+    spokenText: Hah.
+    direction: 
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_HEAVY_01
+    characterId: frost
+    category: HeavyAttack
+    subtitleText: Shatter.
+    spokenText: Shatter.
+    direction: 
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_HEAVY_02
+    characterId: frost
+    category: HeavyAttack
+    subtitleText: Freeze.
+    spokenText: Freeze.
+    direction: 
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_HEAVY_03
+    characterId: frost
+    category: HeavyAttack
+    subtitleText: Enough.
+    spokenText: Enough.
+    direction: 
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_HEAVY_04
+    characterId: frost
+    category: HeavyAttack
+    subtitleText: Fall.
+    spokenText: Fall.
+    direction: 
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_HEAVY_05
+    characterId: frost
+    category: HeavyAttack
+    subtitleText: 
+    spokenText: 
+    direction: Strong restrained grunt.
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: FROST_HURT_01
+    characterId: frost
+    category: Hurt
+    subtitleText: Ngh!
+    spokenText: Ngh!
+    direction: 
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_HURT_02
+    characterId: frost
+    category: Hurt
+    subtitleText: Impressive.
+    spokenText: Impressive.
+    direction: 
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_HURT_03
+    characterId: frost
+    category: Hurt
+    subtitleText: A miscalculation.
+    spokenText: A miscalculation.
+    direction: 
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_HURT_04
+    characterId: frost
+    category: Hurt
+    subtitleText: 
+    spokenText: 
+    direction: Short pain reaction.
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: heavy
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: FROST_HURT_05
+    characterId: frost
+    category: Hurt
+    subtitleText: 
+    spokenText: 
+    direction: Heavy wounded grunt.
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: heavy
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: FROST_HURT_06
+    characterId: frost
+    category: Hurt
+    subtitleText: 
+    spokenText: 
+    direction: Exhausted breath.
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: FROST_LOW_01
+    characterId: frost
+    category: LowHealth
+    subtitleText: So... you've pushed me this far.
+    spokenText: So... you've pushed me this far.
+    direction: 
+    targetId: 
+    emotionalDelivery: LowHealth
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 55
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_LOW_02
+    characterId: frost
+    category: LowHealth
+    subtitleText: I must reconsider.
+    spokenText: I must reconsider.
+    direction: 
+    targetId: 
+    emotionalDelivery: LowHealth
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 55
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_LOW_03
+    characterId: frost
+    category: LowHealth
+    subtitleText: This changes nothing.
+    spokenText: This changes nothing.
+    direction: 
+    targetId: 
+    emotionalDelivery: LowHealth
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 55
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_TAUNT_01
+    characterId: frost
+    category: Taunt
+    subtitleText: Are you finished?
+    spokenText: Are you finished?
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_TAUNT_02
+    characterId: frost
+    category: Taunt
+    subtitleText: How disappointing.
+    spokenText: How disappointing.
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_TAUNT_03
+    characterId: frost
+    category: Taunt
+    subtitleText: Such wasted effort.
+    spokenText: Such wasted effort.
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_TAUNT_04
+    characterId: frost
+    category: Taunt
+    subtitleText: Surely you can do better.
+    spokenText: Surely you can do better.
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_TAUNT_05
+    characterId: frost
+    category: Taunt
+    subtitleText: Predictable.
+    spokenText: Predictable.
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_ROUND_WIN_01
+    characterId: frost
+    category: RoundVictory
+    subtitleText: As calculated.
+    spokenText: As calculated.
+    direction: 
+    targetId: 
+    emotionalDelivery: RoundVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_ROUND_WIN_02
+    characterId: frost
+    category: RoundVictory
+    subtitleText: Expected.
+    spokenText: Expected.
+    direction: 
+    targetId: 
+    emotionalDelivery: RoundVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_ROUND_WIN_03
+    characterId: frost
+    category: RoundVictory
+    subtitleText: Inevitable.
+    spokenText: Inevitable.
+    direction: 
+    targetId: 
+    emotionalDelivery: RoundVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_KO_01
+    characterId: frost
+    category: Knockout
+    subtitleText: My calculations... were flawed...
+    spokenText: My calculations... were flawed...
+    direction: 
+    targetId: 
+    emotionalDelivery: Knockout
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 100
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: FROST_KO_02
+    characterId: frost
+    category: Knockout
+    subtitleText: Impossible... the result...
+    spokenText: Impossible... the result...
+    direction: 
+    targetId: 
+    emotionalDelivery: Knockout
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 100
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: FROST_KO_03
+    characterId: frost
+    category: Knockout
+    subtitleText: I... misjudged you...
+    spokenText: I... misjudged you...
+    direction: 
+    targetId: 
+    emotionalDelivery: Knockout
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 100
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: FROST_SPECIALACTIVATION_01
+    characterId: frost
+    category: SpecialActivation
+    subtitleText: LET WINTER DESCEND.
+    spokenText: LET WINTER DESCEND.
+    direction: 
+    targetId: 
+    emotionalDelivery: SpecialActivation
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 80
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_SPECIALRELEASE_01
+    characterId: frost
+    category: SpecialRelease
+    subtitleText: ABSOLUTE ZERO.
+    spokenText: ABSOLUTE ZERO.
+    direction: 
+    targetId: 
+    emotionalDelivery: SpecialRelease
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_SPECIALIMPACT_01
+    characterId: frost
+    category: SpecialImpact
+    subtitleText: GLACIAL STORM.
+    spokenText: GLACIAL STORM.
+    direction: 
+    targetId: 
+    emotionalDelivery: SpecialImpact
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 85
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_SPECIALALTERNATIVE_01
+    characterId: frost
+    category: SpecialAlternative
+    subtitleText: BE STILL.
+    spokenText: BE STILL.
+    direction: 
+    targetId: 
+    emotionalDelivery: SpecialAlternative
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_TAGIN_01
+    characterId: frost
+    category: TagIn
+    subtitleText: Allow me.
+    spokenText: Allow me.
+    direction: 
+    targetId: 
+    emotionalDelivery: TagIn
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 55
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_TAGOUT_01
+    characterId: frost
+    category: TagOut
+    subtitleText: Do try to be efficient.
+    spokenText: Do try to be efficient.
+    direction: 
+    targetId: 
+    emotionalDelivery: TagOut
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 50
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_PARTNERINJURED_01
+    characterId: frost
+    category: PartnerInjured
+    subtitleText: Do not become a liability.
+    spokenText: Do not become a liability.
+    direction: 
+    targetId: 
+    emotionalDelivery: PartnerInjured
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_PARTNERKO_01
+    characterId: frost
+    category: PartnerKO
+    subtitleText: An unfortunate development.
+    spokenText: An unfortunate development.
+    direction: 
+    targetId: 
+    emotionalDelivery: PartnerKO
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_TEAMVICTORY_01
+    characterId: frost
+    category: TeamVictory
+    subtitleText: An efficient partnership.
+    spokenText: An efficient partnership.
+    direction: 
+    targetId: 
+    emotionalDelivery: TeamVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_FINALROUND_01
+    characterId: frost
+    category: FinalRound
+    subtitleText: I will show you absolute zero.
+    spokenText: I will show you absolute zero.
+    direction: 
+    targetId: 
+    emotionalDelivery: FinalRound
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_PARTNERCRITICAL_01
+    characterId: frost
+    category: PartnerCritical
+    subtitleText: Withdraw before it is too late.
+    spokenText: Withdraw before it is too late.
+    direction: 
+    targetId: 
+    emotionalDelivery: PartnerCritical
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_TAGCOMBOSTART_01
+    characterId: frost
+    category: TagComboStart
+    subtitleText: Our timing must be exact.
+    spokenText: Our timing must be exact.
+    direction: 
+    targetId: 
+    emotionalDelivery: TagComboStart
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_TAGCOMBOSUCCESS_01
+    characterId: frost
+    category: TagComboSuccess
+    subtitleText: A precise conclusion.
+    spokenText: A precise conclusion.
+    direction: 
+    targetId: 
+    emotionalDelivery: TagComboSuccess
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_TAGCOMBOFAIL_01
+    characterId: frost
+    category: TagComboFail
+    subtitleText: An error in coordination.
+    spokenText: An error in coordination.
+    direction: 
+    targetId: 
+    emotionalDelivery: TagComboFail
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_FINALSURVIVOR_01
+    characterId: frost
+    category: FinalSurvivor
+    subtitleText: I must finish this alone.
+    spokenText: I must finish this alone.
+    direction: 
+    targetId: 
+    emotionalDelivery: FinalSurvivor
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_TEAMDEFEAT_01
+    characterId: frost
+    category: TeamDefeat
+    subtitleText: We shall review our errors.
+    spokenText: We shall review our errors.
+    direction: 
+    targetId: 
+    emotionalDelivery: TeamDefeat
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_MATCHPOINT_01
+    characterId: frost
+    category: MatchPoint
+    subtitleText: The final calculation.
+    spokenText: The final calculation.
+    direction: 
+    targetId: 
+    emotionalDelivery: MatchPoint
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 60
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_MIRROR_01
+    characterId: frost
+    category: Mirror
+    subtitleText: An imperfect reflection.
+    spokenText: An imperfect reflection.
+    direction: 
+    targetId: 
+    emotionalDelivery: Mirror
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_ASSIST_01
+    characterId: frost
+    category: Assist
+    subtitleText: A little assistance.
+    spokenText: A little assistance.
+    direction: 
+    targetId: 
+    emotionalDelivery: Assist
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_GRAB_01
+    characterId: frost
+    category: Grapple
+    subtitleText: Be still.
+    spokenText: Be still.
+    direction: 
+    targetId: 
+    emotionalDelivery: Grapple
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_BLOCK_01
+    characterId: frost
+    category: Block
+    subtitleText: Insufficient.
+    spokenText: Insufficient.
+    direction: 
+    targetId: 
+    emotionalDelivery: Block
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_DODGE_01
+    characterId: frost
+    category: Dodge
+    subtitleText: A wasted motion.
+    spokenText: A wasted motion.
+    direction: 
+    targetId: 
+    emotionalDelivery: Dodge
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_COUNTER_01
+    characterId: frost
+    category: Counter
+    subtitleText: An obvious error.
+    spokenText: An obvious error.
+    direction: 
+    targetId: 
+    emotionalDelivery: Counter
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_ULTIMATEACTIVATION_01
+    characterId: frost
+    category: UltimateActivation
+    subtitleText: Winter will have its due.
+    spokenText: Winter will have its due.
+    direction: 
+    targetId: 
+    emotionalDelivery: UltimateActivation
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 95
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_SPECIALIMPACT_02
+    characterId: frost
+    category: SpecialImpact
+    subtitleText: SHATTER.
+    spokenText: SHATTER.
+    direction: 
+    targetId: 
+    emotionalDelivery: SpecialImpact
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 85
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_RIVAL_SHINRA_01
+    characterId: frost
+    category: Rival
+    subtitleText: You're difficult to predict.
+    spokenText: You're difficult to predict.
+    direction: 
+    targetId: shinra
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: FROST_RIVAL_SHINRA_03
+    characterId: frost
+    category: Rival
+    subtitleText: How irritating.
+    spokenText: How irritating.
+    direction: 
+    targetId: shinra
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: FROST_RIVAL_JADE_02
+    characterId: frost
+    category: Rival
+    subtitleText: Only when circumstances warrant it.
+    spokenText: Only when circumstances warrant it.
+    direction: 
+    targetId: jade
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: FROST_RIVAL_GORATH_01
+    characterId: frost
+    category: Rival
+    subtitleText: Even the Abyss has limits.
+    spokenText: Even the Abyss has limits.
+    direction: 
+    targetId: gorath
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: FROST_RIVAL_GORATH_03
+    characterId: frost
+    category: Rival
+    subtitleText: An interesting hypothesis. Let us test it.
+    spokenText: An interesting hypothesis. Let us test it.
+    direction: 
+    targetId: gorath
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: FROST_RIVAL_AEGIS_02
+    characterId: frost
+    category: Rival
+    subtitleText: Spare me your sympathy.
+    spokenText: Spare me your sympathy.
+    direction: 
+    targetId: aegis
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: FROST_TEAMINTRO_JADE_02
+    characterId: frost
+    category: TeamIntro
+    subtitleText: Please don't call me that.
+    spokenText: Please don't call me that.
+    direction: 
+    targetId: jade
+    emotionalDelivery: TeamIntro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: FROST_TEAMINTRO_SHINRA_02
+    characterId: frost
+    category: TeamIntro
+    subtitleText: At last. Someone competent.
+    spokenText: At last. Someone competent.
+    direction: 
+    targetId: shinra
+    emotionalDelivery: TeamIntro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: FROST_RIVALVICTORY_01
+    characterId: frost
+    category: RivalVictory
+    subtitleText: Another variable accounted for.
+    spokenText: Another variable accounted for.
+    direction: 
+    targetId: shinra
+    emotionalDelivery: RivalVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_RIVALVICTORY_02
+    characterId: frost
+    category: RivalVictory
+    subtitleText: Another variable accounted for.
+    spokenText: Another variable accounted for.
+    direction: 
+    targetId: jade
+    emotionalDelivery: RivalVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_RIVALVICTORY_03
+    characterId: frost
+    category: RivalVictory
+    subtitleText: Another variable accounted for.
+    spokenText: Another variable accounted for.
+    direction: 
+    targetId: gorath
+    emotionalDelivery: RivalVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_RIVALVICTORY_04
+    characterId: frost
+    category: RivalVictory
+    subtitleText: Another variable accounted for.
+    spokenText: Another variable accounted for.
+    direction: 
+    targetId: aegis
+    emotionalDelivery: RivalVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_SELECT_01
+    characterId: frost
+    category: Selection
+    subtitleText: Hmph. Very well.
+    spokenText: Hmph. Very well.
+    direction: Youthful, quiet dismissal
+    targetId: 
+    emotionalDelivery: Youthful, quiet dismissal
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 4b3b968ba17bff24d88f6562ee838147, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_SELECT_02
+    characterId: frost
+    category: Selection
+    subtitleText: How troublesome...
+    spokenText: How troublesome...
+    direction: Lightly sarcastic sigh
+    targetId: 
+    emotionalDelivery: Lightly sarcastic sigh
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 46d032497e83b51408fe77fe88649721, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_SELECT_03
+    characterId: frost
+    category: Selection
+    subtitleText: I suppose I'll handle this.
+    spokenText: I suppose I'll handle this.
+    direction: Cool, unimpressed confidence
+    targetId: 
+    emotionalDelivery: Cool, unimpressed confidence
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 47c065fbca96e3344a9d97d8d58e2e7e, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_SELECT_04
+    characterId: frost
+    category: Selection
+    subtitleText: Try not to disappoint me.
+    spokenText: Try not to disappoint me.
+    direction: Calm warning
+    targetId: 
+    emotionalDelivery: Calm warning
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 33387539017a53d43a7ea2c3f999af8e, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_ROSTER_01
+    characterId: frost
+    category: RosterPreview
+    subtitleText: I am Frost. Remember that name.
+    spokenText: I am Frost. Remember that name.
+    direction: Elegant cold introduction
+    targetId: 
+    emotionalDelivery: Elegant cold introduction
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 635f73cf777d57c4d84570245d8f02fe, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_ROSTER_02
+    characterId: frost
+    category: RosterPreview
+    subtitleText: Everything eventually freezes.
+    spokenText: Everything eventually freezes.
+    direction: Ominous deliberation
+    targetId: 
+    emotionalDelivery: Ominous deliberation
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 82ac32c3bd456ca4393b0699103829f3, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_ROSTER_03
+    characterId: frost
+    category: RosterPreview
+    subtitleText: Such fragile creatures...
+    spokenText: Such fragile creatures...
+    direction: Quiet contempt
+    targetId: 
+    emotionalDelivery: Quiet contempt
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 86679bc73b3717e4ab5e2ed0dc0db039, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_ROSTER_04
+    characterId: frost
+    category: RosterPreview
+    subtitleText: Did you really think you could defeat me?
+    spokenText: Did you really think you could defeat me?
+    direction: Soft mocking confidence
+    targetId: 
+    emotionalDelivery: Soft mocking confidence
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 85ed151790b9a17489c0ce761cf244dc, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_SPRITE_01
+    characterId: frost
+    category: SpritePreview
+    subtitleText: Watch carefully.
+    spokenText: Watch carefully.
+    direction: Quiet confidence
+    targetId: 
+    emotionalDelivery: Quiet confidence
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 4906415e27cbe7745808b71ad72febb9, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_SPRITE_02
+    characterId: frost
+    category: SpritePreview
+    subtitleText: Allow me to demonstrate.
+    spokenText: Allow me to demonstrate.
+    direction: Cool rival energy
+    targetId: 
+    emotionalDelivery: Cool rival energy
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: d9f5e13eacd618548825c176e54aa831, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: FROST_VICTORY_01
+    characterId: frost
+    category: MatchVictory
+    subtitleText: Hmph. As expected.
+    spokenText: Hmph. As expected.
+    direction: Calm superiority
+    targetId: 
+    emotionalDelivery: Calm superiority
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 74a735f1e31455d4f879cd8ea1d419bd, type: 3}
+    priority: 80
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: FROST_VICTORY_02
+    characterId: frost
+    category: MatchVictory
+    subtitleText: How disappointing. I expected more.
+    spokenText: How disappointing. I expected more.
+    direction: Smooth sarcastic contempt
+    targetId: 
+    emotionalDelivery: Smooth sarcastic contempt
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: e8efba3d0608f5e41938dcc5215d1ca4, type: 3}
+    priority: 80
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: FROST_VICTORY_03
+    characterId: frost
+    category: MatchVictory
+    subtitleText: You were never going to win.
+    spokenText: You were never going to win.
+    direction: Cold certainty
+    targetId: 
+    emotionalDelivery: Cold certainty
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 003a8e7a08e077e4b863f54c156293e5, type: 3}
+    priority: 80
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: FROST_VICTORY_04
+    characterId: frost
+    category: MatchVictory
+    subtitleText: Pathetic... but amusing.
+    spokenText: Pathetic... but amusing.
+    direction: A slight mocking smile
+    targetId: 
+    emotionalDelivery: A slight mocking smile
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 6e518ea358e5f3b4db6b6ae6848ff9ee, type: 3}
+    priority: 80
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: FROST_VICTORY_05
+    characterId: frost
+    category: MatchVictory
+    subtitleText: Even your determination has frozen.
+    spokenText: Even your determination has frozen.
+    direction: Quiet dramatic conclusion
+    targetId: 
+    emotionalDelivery: Quiet dramatic conclusion
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 882d33ff32ec0ad4487b0442d21db3ab, type: 3}
+    priority: 80
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  mixerGroup: {fileID: 0}
+  accent: {r: 0.5137255, g: 0.85882354, b: 0.94509804, a: 1}

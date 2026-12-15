@@ -1,0 +1,212 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58b46fb97da2840b9a127d2ce2127a1e, type: 3}
+  m_Name: Frost
+  m_EditorClassIdentifier: Assembly-CSharp::Suntukan.FighterData
+  fighterName: FROST
+  description: "Elemental mage \u2014 ice control and ranged pressure."
+  accent: {r: 0.1, g: 0.8, b: 1, a: 1}
+  portrait: {fileID: 21300000, guid: e3f6e9cbdf91ba34c9a0ec4cbf59b729, type: 3}
+  menuPortrait: {fileID: 21300000, guid: 20e17724ac1a84ddb90fa131c302d392, type: 3}
+  rosterArtwork: {fileID: 21300000, guid: ec3c4d35c988aad47bc4b0559095c821, type: 3}
+  victoryFrames:
+  - {fileID: 21300000, guid: 3c3463a0858e55e42a5912cba853a9d4, type: 3}
+  - {fileID: 21300000, guid: 65411e61f32243f4585760c1d02a891f, type: 3}
+  - {fileID: 21300000, guid: 1c882cbbd11d721428b7a18aec9cbeb1, type: 3}
+  victoryPreviewUv:
+    serializedVersion: 2
+    x: 0.27539062
+    y: 0.048611112
+    width: 0.37109375
+    height: 0.7013889
+  specialArtwork: {fileID: 21300000, guid: 2c774f97e6ef0ae4a81621ee1c6e1eb3, type: 3}
+  idle:
+  - {fileID: 21300000, guid: c8edaf27e3480584e99103d56014233d, type: 3}
+  - {fileID: 21300000, guid: 34c38d5cf9dcfe948840f0ab3b5ed2ee, type: 3}
+  - {fileID: 21300000, guid: 9e6930dc66ca3d248a3fa328c9f40cbf, type: 3}
+  - {fileID: 21300000, guid: 293f2b5097d298944be8a9edd196ddd6, type: 3}
+  - {fileID: 21300000, guid: 963aaf1d6d5be3e4eb7158dfb3a27402, type: 3}
+  - {fileID: 21300000, guid: e6bc001b9ae8173408072ec1d85d76a5, type: 3}
+  walk:
+  - {fileID: 21300000, guid: b2ff94fa1eff29d4d9f2997c12c41b5a, type: 3}
+  - {fileID: 21300000, guid: 0226530722ea61e4497b3c40e3a500a3, type: 3}
+  - {fileID: 21300000, guid: b072939348648e04b85873e707b9b898, type: 3}
+  - {fileID: 21300000, guid: 98f8fdd2a0c6ef14fb08712b78f3e3f5, type: 3}
+  - {fileID: 21300000, guid: 73ac5dcd40d122c42b7fac156b626c91, type: 3}
+  - {fileID: 21300000, guid: de07450686e2c964689915326f7074bc, type: 3}
+  punch:
+  - {fileID: 21300000, guid: 80b06b80e237814459ec113f9498e4f1, type: 3}
+  - {fileID: 21300000, guid: 606d047d1d3f5f44a8d5364600e171ec, type: 3}
+  - {fileID: 21300000, guid: 89785ff9b4f6b9c40905f110b21debb0, type: 3}
+  - {fileID: 21300000, guid: ef6d56a43263f704c83688b204756c95, type: 3}
+  - {fileID: 21300000, guid: 6f1865f6253a5cd42a21af4e1c52eaca, type: 3}
+  - {fileID: 21300000, guid: 1c2b7a7bbbc7ca745876e28e31b7eda4, type: 3}
+  hurt:
+  - {fileID: 21300000, guid: 37471fd8979fd7241a2b430454152311, type: 3}
+  - {fileID: 21300000, guid: cd59b60e11c84c048961d657464e51ce, type: 3}
+  - {fileID: 21300000, guid: e255dfe135a3fd54a9581ec041127368, type: 3}
+  ko:
+  - {fileID: 21300000, guid: e8814361eb42d074f9a14b9cea064ac1, type: 3}
+  - {fileID: 21300000, guid: e21e22cebc0147a4d860e8f653ffba1b, type: 3}
+  - {fileID: 21300000, guid: d7fa84a05bd36ff4db2e2e19694e2ccb, type: 3}
+  alternatePunch:
+  - {fileID: 21300000, guid: 80b06b80e237814459ec113f9498e4f1, type: 3}
+  - {fileID: 21300000, guid: 2e56ce2c82c25343beda525a01185fed, type: 3}
+  - {fileID: 21300000, guid: e755b6781bd950b595415383404d4169, type: 3}
+  - {fileID: 21300000, guid: e755b6781bd950b595415383404d4169, type: 3}
+  - {fileID: 21300000, guid: 1d5e1fd1984c54cf9b5ff743b0cdd800, type: 3}
+  - {fileID: 21300000, guid: 1c2b7a7bbbc7ca745876e28e31b7eda4, type: 3}
+  kickFrames:
+  - {fileID: 21300000, guid: 80b06b80e237814459ec113f9498e4f1, type: 3}
+  - {fileID: 21300000, guid: 018eac89d3cd5eeab5eeafc440a63ee4, type: 3}
+  - {fileID: 21300000, guid: 4c016c58193950baa8603694fd08c781, type: 3}
+  - {fileID: 21300000, guid: 4c016c58193950baa8603694fd08c781, type: 3}
+  - {fileID: 21300000, guid: 13e35d18673b58fb93a5b0477f56b5e4, type: 3}
+  - {fileID: 21300000, guid: 1c2b7a7bbbc7ca745876e28e31b7eda4, type: 3}
+  visualHeight: 4.3
+  moveSpeed: 4.8
+  jumpSpeed: 10.5
+  maxHealth: 100
+  specialStyle: 6
+  specialName: GLACIAL STORM
+  ultimateName: GLACIAL STORM / DEEP FREEZE
+  artVersion: 5
+  standingPixels: 191
+  previewUv:
+    serializedVersion: 2
+    x: 0.29492188
+    y: 0.041666668
+    width: 0.32617188
+    height: 0.6944444
+  specialFrames:
+  - {fileID: 21300000, guid: 2a9f594c3827b5049bd383ed9b9fa0b0, type: 3}
+  - {fileID: 21300000, guid: 6a8ba26261c2400469d5c91ec2bf0e6e, type: 3}
+  - {fileID: 21300000, guid: f8ca15a01d260cb4eb8fc421eeec8e20, type: 3}
+  guardFrames:
+  - {fileID: 21300000, guid: 3765ffb4b57f22d4189de0e136ec7674, type: 3}
+  getUpFrames:
+  - {fileID: 21300000, guid: d7fa84a05bd36ff4db2e2e19694e2ccb, type: 3}
+  - {fileID: 21300000, guid: e21e22cebc0147a4d860e8f653ffba1b, type: 3}
+  - {fileID: 21300000, guid: e8814361eb42d074f9a14b9cea064ac1, type: 3}
+  jumpFrames:
+  - {fileID: 21300000, guid: b072939348648e04b85873e707b9b898, type: 3}
+  crouchFrames:
+  - {fileID: 21300000, guid: 3bbf108d4bd220749b607092b00b7cdc, type: 3}
+  - {fileID: 21300000, guid: 348e56b70d6641d4f9cde2d27fabed5e, type: 3}
+  - {fileID: 21300000, guid: e4758a7f3c758e5489b199953a416b51, type: 3}
+  crouchAttackFrames:
+  - {fileID: 21300000, guid: 93b6acf3654e1fb4caa9219ba2fbb8f5, type: 3}
+  - {fileID: 21300000, guid: 2a5677d5ae77e4444b3ae273308e87c6, type: 3}
+  - {fileID: 21300000, guid: cf3c51f3cf6b57f43ad3232e5cc81daf, type: 3}
+  - {fileID: 21300000, guid: c24ed2efcfd986649abc3fb5328eb9fa, type: 3}
+  - {fileID: 21300000, guid: 0764aff8107eb564887364d594a1ad70, type: 3}
+  motionVersion: 11
+  profileArtwork: {fileID: 21300000, guid: 2c774f97e6ef0ae4a81621ee1c6e1eb3, type: 3}
+  attacks:
+  - kind: 0
+    damage: 6
+    range: 1.43
+    startup: 0.07
+    active: 0.11
+    recovery: 0.17
+    knockback: 2
+    hitStun: 0.18
+    knockdown: 0
+    hitHeight: 0
+    blockStun: 0.117
+    launch: 0
+  - kind: 1
+    damage: 13
+    range: 1.75
+    startup: 0.2
+    active: 0.14
+    recovery: 0.3
+    knockback: 6.1
+    hitStun: 0.36
+    knockdown: 1
+    hitHeight: 0
+    blockStun: 0.234
+    launch: 5
+  - kind: 2
+    damage: 10
+    range: 1.9
+    startup: 0.14
+    active: 0.12
+    recovery: 0.23
+    knockback: 4.4
+    hitStun: 0.28
+    knockdown: 0
+    hitHeight: 0
+    blockStun: 0.182
+    launch: 0
+  - kind: 3
+    damage: 13
+    range: 1.13
+    startup: 0.1
+    active: 0.1
+    recovery: 0.34
+    knockback: 5.5
+    hitStun: 0.47
+    knockdown: 1
+    hitHeight: 3
+    blockStun: 0.3055
+    launch: 0
+  - kind: 4
+    damage: 10
+    range: 1.65
+    startup: 0.1
+    active: 0.12
+    recovery: 0.22
+    knockback: 3.8
+    hitStun: 0.29
+    knockdown: 0
+    hitHeight: 2
+    blockStun: 0.18849999
+    launch: 0
+  - kind: 5
+    damage: 8
+    range: 1.65
+    startup: 0.09
+    active: 0.1
+    recovery: 0.22
+    knockback: 3.1
+    hitStun: 0.23
+    knockdown: 0
+    hitHeight: 1
+    blockStun: 0.1495
+    launch: 0
+  - kind: 6
+    damage: 24
+    range: 2.8
+    startup: 0.16
+    active: 0.22
+    recovery: 0.4
+    knockback: 7
+    hitStun: 0.6
+    knockdown: 0
+    hitHeight: 0
+    blockStun: 0.39000002
+    launch: 0
+  assistAttack:
+    kind: 6
+    damage: 12
+    range: 2.8
+    startup: 0.13
+    active: 0.22
+    recovery: 0.28
+    knockback: 7
+    hitStun: 0.6
+    knockdown: 0
+    hitHeight: 0
+    blockStun: 0.39000002
+    launch: 0
+  animatorController: {fileID: 9100000, guid: 8e52296b7ac800042aec31ed1ce72f60, type: 2}

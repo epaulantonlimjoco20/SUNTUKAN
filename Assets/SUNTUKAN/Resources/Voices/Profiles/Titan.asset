@@ -1,0 +1,1636 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2244bb84b215b264981193d63376f307, type: 3}
+  m_Name: Titan
+  m_EditorClassIdentifier: Assembly-CSharp::Suntukan.CharacterVoiceProfile
+  identity:
+    characterId: titan
+    displayName: Titan
+    title: The Mountain King
+    fightingStyle: Beast Wrestler
+    specialMove: Mountain Breaker
+    voiceId: IKne3meq5aSn9XLyUdCD
+    voiceName: Charlie - Deep, Confident, Energetic
+    source: premade
+    description: Loud, proud, honest and honorable. Booming energetic adult male; wrestling effort and hearty laughter. Candidate has an Australian accent; bass strength needs audition.
+    backstory: A legendary wrestler from a remote mountain tribe. Titan fights joyfully to protect his people, respects worthy opponents and considers cheating dishonorable.
+    modelId: eleven_flash_v2_5
+    deliveryStyle: Loud, proud, honest and honorable. Booming energetic adult male; wrestling effort and hearty laughter. Candidate has an Australian accent; bass strength needs audition.
+    approvalStatus: approved
+    configuredAt: 2026-10-25
+    notes: User accepted the eight auditions and requested full production. Preserve this Voice ID.
+    accentHex: '#F4A14F'
+    processing: none
+    version: 2
+    defaultVolume: 1
+    combatFrequency: 0.78
+    settings:
+      stability: 0.32
+      similarity_boost: 0.75
+      speed: 1.02
+    categoryModels:
+    - category: Selection
+      modelId: eleven_v4
+    - category: RosterPreview
+      modelId: eleven_v4
+    - category: SpritePreview
+      modelId: eleven_v4
+    - category: MatchVictory
+      modelId: eleven_v4
+    pronunciationDictionaries: []
+  dialogue:
+  - id: TITAN_INTRO_01
+    characterId: titan
+    category: Intro
+    subtitleText: SHOW ME YOUR STRENGTH!
+    spokenText: SHOW ME YOUR STRENGTH!
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_INTRO_02
+    characterId: titan
+    category: Intro
+    subtitleText: DON'T HOLD BACK!
+    spokenText: DON'T HOLD BACK!
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_INTRO_03
+    characterId: titan
+    category: Intro
+    subtitleText: I HOPE YOU CAN TAKE A HIT!
+    spokenText: I HOPE YOU CAN TAKE A HIT!
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_INTRO_04
+    characterId: titan
+    category: Intro
+    subtitleText: YOU DON'T MOVE A MOUNTAIN. YOU SURVIVE IT!
+    spokenText: YOU DON'T MOVE A MOUNTAIN. YOU SURVIVE IT!
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_INTRO_05
+    characterId: titan
+    category: Intro
+    subtitleText: COME! LET US FIGHT!
+    spokenText: COME! LET US FIGHT!
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_LIGHT_01
+    characterId: titan
+    category: LightAttack
+    subtitleText: HAH!
+    spokenText: HAH!
+    direction: 
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_LIGHT_02
+    characterId: titan
+    category: LightAttack
+    subtitleText: HRAH!
+    spokenText: HRAH!
+    direction: 
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_LIGHT_03
+    characterId: titan
+    category: LightAttack
+    subtitleText: HUP!
+    spokenText: HUP!
+    direction: 
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_LIGHT_04
+    characterId: titan
+    category: LightAttack
+    subtitleText: 
+    spokenText: 
+    direction: Heavy effort grunt.
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: TITAN_LIGHT_05
+    characterId: titan
+    category: LightAttack
+    subtitleText: 
+    spokenText: 
+    direction: Short aggressive shout.
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: TITAN_LIGHT_06
+    characterId: titan
+    category: LightAttack
+    subtitleText: 
+    spokenText: 
+    direction: Low powerful exhale.
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: TITAN_HEAVY_01
+    characterId: titan
+    category: HeavyAttack
+    subtitleText: TAKE THIS!
+    spokenText: TAKE THIS!
+    direction: 
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_HEAVY_02
+    characterId: titan
+    category: HeavyAttack
+    subtitleText: CRUSH!
+    spokenText: CRUSH!
+    direction: 
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_HEAVY_03
+    characterId: titan
+    category: HeavyAttack
+    subtitleText: HERE I COME!
+    spokenText: HERE I COME!
+    direction: 
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_HEAVY_04
+    characterId: titan
+    category: HeavyAttack
+    subtitleText: GET DOWN!
+    spokenText: GET DOWN!
+    direction: 
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_HEAVY_05
+    characterId: titan
+    category: HeavyAttack
+    subtitleText: 
+    spokenText: 
+    direction: Explosive exertion yell.
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: TITAN_GRAB_01
+    characterId: titan
+    category: Grapple
+    subtitleText: I'VE GOT YOU!
+    spokenText: I'VE GOT YOU!
+    direction: 
+    targetId: 
+    emotionalDelivery: Grapple
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_GRAB_02
+    characterId: titan
+    category: Grapple
+    subtitleText: UP YOU GO!
+    spokenText: UP YOU GO!
+    direction: 
+    targetId: 
+    emotionalDelivery: Grapple
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_GRAB_03
+    characterId: titan
+    category: Grapple
+    subtitleText: DOWN!
+    spokenText: DOWN!
+    direction: 
+    targetId: 
+    emotionalDelivery: Grapple
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_HURT_01
+    characterId: titan
+    category: Hurt
+    subtitleText: GRAH!
+    spokenText: GRAH!
+    direction: 
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_HURT_02
+    characterId: titan
+    category: Hurt
+    subtitleText: GOOD HIT!
+    spokenText: GOOD HIT!
+    direction: 
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_HURT_03
+    characterId: titan
+    category: Hurt
+    subtitleText: HAHA!
+    spokenText: HAHA!
+    direction: 
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_HURT_04
+    characterId: titan
+    category: Hurt
+    subtitleText: 
+    spokenText: 
+    direction: Strong pain grunt.
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: heavy
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: TITAN_HURT_05
+    characterId: titan
+    category: Hurt
+    subtitleText: 
+    spokenText: 
+    direction: Heavy wounded grunt.
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: heavy
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: TITAN_HURT_06
+    characterId: titan
+    category: Hurt
+    subtitleText: 
+    spokenText: 
+    direction: Exhausted gasp.
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: TITAN_LOW_01
+    characterId: titan
+    category: LowHealth
+    subtitleText: HAHA! NOW THIS IS A FIGHT!
+    spokenText: HAHA! NOW THIS IS A FIGHT!
+    direction: 
+    targetId: 
+    emotionalDelivery: LowHealth
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 55
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_LOW_02
+    characterId: titan
+    category: LowHealth
+    subtitleText: I'M STILL STANDING!
+    spokenText: I'M STILL STANDING!
+    direction: 
+    targetId: 
+    emotionalDelivery: LowHealth
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 55
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_LOW_03
+    characterId: titan
+    category: LowHealth
+    subtitleText: YOU'RE STRONG! I LIKE THAT!
+    spokenText: YOU'RE STRONG! I LIKE THAT!
+    direction: 
+    targetId: 
+    emotionalDelivery: LowHealth
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 55
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_TAUNT_01
+    characterId: titan
+    category: Taunt
+    subtitleText: IS THAT SUPPOSED TO HURT?
+    spokenText: IS THAT SUPPOSED TO HURT?
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_TAUNT_02
+    characterId: titan
+    category: Taunt
+    subtitleText: COME ON! HIT ME HARDER!
+    spokenText: COME ON! HIT ME HARDER!
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_TAUNT_03
+    characterId: titan
+    category: Taunt
+    subtitleText: HAHA! GOOD TRY!
+    spokenText: HAHA! GOOD TRY!
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_TAUNT_04
+    characterId: titan
+    category: Taunt
+    subtitleText: DON'T RUN AWAY!
+    spokenText: DON'T RUN AWAY!
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_TAUNT_05
+    characterId: titan
+    category: Taunt
+    subtitleText: SHOW ME WHAT YOU'VE GOT!
+    spokenText: SHOW ME WHAT YOU'VE GOT!
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_ROUND_WIN_01
+    characterId: titan
+    category: RoundVictory
+    subtitleText: HAHAHA! AGAIN!
+    spokenText: HAHAHA! AGAIN!
+    direction: 
+    targetId: 
+    emotionalDelivery: RoundVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_ROUND_WIN_02
+    characterId: titan
+    category: RoundVictory
+    subtitleText: WHAT A FIGHT!
+    spokenText: WHAT A FIGHT!
+    direction: 
+    targetId: 
+    emotionalDelivery: RoundVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_ROUND_WIN_03
+    characterId: titan
+    category: RoundVictory
+    subtitleText: I'M JUST GETTING STARTED!
+    spokenText: I'M JUST GETTING STARTED!
+    direction: 
+    targetId: 
+    emotionalDelivery: RoundVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_KO_01
+    characterId: titan
+    category: Knockout
+    subtitleText: HAHA... NOW THAT... WAS A FIGHT...
+    spokenText: HAHA... NOW THAT... WAS A FIGHT...
+    direction: 
+    targetId: 
+    emotionalDelivery: Knockout
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 100
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: TITAN_KO_02
+    characterId: titan
+    category: Knockout
+    subtitleText: YOU... WERE... STRONGER...
+    spokenText: YOU... WERE... STRONGER...
+    direction: 
+    targetId: 
+    emotionalDelivery: Knockout
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 100
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: TITAN_KO_03
+    characterId: titan
+    category: Knockout
+    subtitleText: THE MOUNTAIN... HAS FALLEN...
+    spokenText: THE MOUNTAIN... HAS FALLEN...
+    direction: 
+    targetId: 
+    emotionalDelivery: Knockout
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 100
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: TITAN_SPECIALACTIVATION_01
+    characterId: titan
+    category: SpecialActivation
+    subtitleText: FEEL THE WEIGHT OF THE MOUNTAIN!
+    spokenText: FEEL THE WEIGHT OF THE MOUNTAIN!
+    direction: 
+    targetId: 
+    emotionalDelivery: SpecialActivation
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 80
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_SPECIALRELEASE_01
+    characterId: titan
+    category: SpecialRelease
+    subtitleText: I'VE GOT YOU!
+    spokenText: I'VE GOT YOU!
+    direction: 
+    targetId: 
+    emotionalDelivery: SpecialRelease
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_SPECIALCONTACT_01
+    characterId: titan
+    category: SpecialContact
+    subtitleText: UP!
+    spokenText: UP!
+    direction: 
+    targetId: 
+    emotionalDelivery: SpecialContact
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_SPECIALIMPACT_01
+    characterId: titan
+    category: SpecialImpact
+    subtitleText: MOUNTAIN BREAKER!
+    spokenText: MOUNTAIN BREAKER!
+    direction: 
+    targetId: 
+    emotionalDelivery: SpecialImpact
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 85
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_SPECIALALTERNATIVE_01
+    characterId: titan
+    category: SpecialAlternative
+    subtitleText: THE MOUNTAIN FALLS!
+    spokenText: THE MOUNTAIN FALLS!
+    direction: 
+    targetId: 
+    emotionalDelivery: SpecialAlternative
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_TAGIN_01
+    characterId: titan
+    category: TagIn
+    subtitleText: MY TURN TO CRUSH!
+    spokenText: MY TURN TO CRUSH!
+    direction: 
+    targetId: 
+    emotionalDelivery: TagIn
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 55
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_TAGOUT_01
+    characterId: titan
+    category: TagOut
+    subtitleText: FINISH WHAT I STARTED!
+    spokenText: FINISH WHAT I STARTED!
+    direction: 
+    targetId: 
+    emotionalDelivery: TagOut
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 50
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_PARTNERINJURED_01
+    characterId: titan
+    category: PartnerInjured
+    subtitleText: STAND TALL, WARRIOR!
+    spokenText: STAND TALL, WARRIOR!
+    direction: 
+    targetId: 
+    emotionalDelivery: PartnerInjured
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_PARTNERKO_01
+    characterId: titan
+    category: PartnerKO
+    subtitleText: YOU WILL ANSWER FOR THAT!
+    spokenText: YOU WILL ANSWER FOR THAT!
+    direction: 
+    targetId: 
+    emotionalDelivery: PartnerKO
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_TEAMVICTORY_01
+    characterId: titan
+    category: TeamVictory
+    subtitleText: HAHA! WE ARE UNSTOPPABLE!
+    spokenText: HAHA! WE ARE UNSTOPPABLE!
+    direction: 
+    targetId: 
+    emotionalDelivery: TeamVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_FINALROUND_01
+    characterId: titan
+    category: FinalRound
+    subtitleText: ONE LAST CLASH! GIVE ME EVERYTHING!
+    spokenText: ONE LAST CLASH! GIVE ME EVERYTHING!
+    direction: 
+    targetId: 
+    emotionalDelivery: FinalRound
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_PARTNERCRITICAL_01
+    characterId: titan
+    category: PartnerCritical
+    subtitleText: HOLD STRONG! I AM HERE!
+    spokenText: HOLD STRONG! I AM HERE!
+    direction: 
+    targetId: 
+    emotionalDelivery: PartnerCritical
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_TAGCOMBOSTART_01
+    characterId: titan
+    category: TagComboStart
+    subtitleText: TOGETHER! WITH ALL OUR STRENGTH!
+    spokenText: TOGETHER! WITH ALL OUR STRENGTH!
+    direction: 
+    targetId: 
+    emotionalDelivery: TagComboStart
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_TAGCOMBOSUCCESS_01
+    characterId: titan
+    category: TagComboSuccess
+    subtitleText: HAHA! A PERFECT CLASH!
+    spokenText: HAHA! A PERFECT CLASH!
+    direction: 
+    targetId: 
+    emotionalDelivery: TagComboSuccess
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_TAGCOMBOFAIL_01
+    characterId: titan
+    category: TagComboFail
+    subtitleText: AGAIN! WE CAN DO BETTER!
+    spokenText: AGAIN! WE CAN DO BETTER!
+    direction: 
+    targetId: 
+    emotionalDelivery: TagComboFail
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_FINALSURVIVOR_01
+    characterId: titan
+    category: FinalSurvivor
+    subtitleText: I WILL FIGHT FOR US BOTH!
+    spokenText: I WILL FIGHT FOR US BOTH!
+    direction: 
+    targetId: 
+    emotionalDelivery: FinalSurvivor
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_TEAMDEFEAT_01
+    characterId: titan
+    category: TeamDefeat
+    subtitleText: A WORTHY DEFEAT! WE SHALL RETURN!
+    spokenText: A WORTHY DEFEAT! WE SHALL RETURN!
+    direction: 
+    targetId: 
+    emotionalDelivery: TeamDefeat
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_MATCHPOINT_01
+    characterId: titan
+    category: MatchPoint
+    subtitleText: ONE MORE GREAT CLASH!
+    spokenText: ONE MORE GREAT CLASH!
+    direction: 
+    targetId: 
+    emotionalDelivery: MatchPoint
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 60
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_MIRROR_01
+    characterId: titan
+    category: Mirror
+    subtitleText: HAHA! FINALLY, SOMEONE MY SIZE!
+    spokenText: HAHA! FINALLY, SOMEONE MY SIZE!
+    direction: 
+    targetId: 
+    emotionalDelivery: Mirror
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_ASSIST_01
+    characterId: titan
+    category: Assist
+    subtitleText: HERE COMES THE MOUNTAIN!
+    spokenText: HERE COMES THE MOUNTAIN!
+    direction: 
+    targetId: 
+    emotionalDelivery: Assist
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_BLOCK_01
+    characterId: titan
+    category: Block
+    subtitleText: NOT ENOUGH!
+    spokenText: NOT ENOUGH!
+    direction: 
+    targetId: 
+    emotionalDelivery: Block
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_DODGE_01
+    characterId: titan
+    category: Dodge
+    subtitleText: TRY AGAIN!
+    spokenText: TRY AGAIN!
+    direction: 
+    targetId: 
+    emotionalDelivery: Dodge
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_COUNTER_01
+    characterId: titan
+    category: Counter
+    subtitleText: MY TURN!
+    spokenText: MY TURN!
+    direction: 
+    targetId: 
+    emotionalDelivery: Counter
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_ULTIMATEACTIVATION_01
+    characterId: titan
+    category: UltimateActivation
+    subtitleText: WITH ALL THE MOUNTAIN'S STRENGTH!
+    spokenText: WITH ALL THE MOUNTAIN'S STRENGTH!
+    direction: 
+    targetId: 
+    emotionalDelivery: UltimateActivation
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 95
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_RIVAL_JADE_02
+    characterId: titan
+    category: Rival
+    subtitleText: HAHA! I ONLY NEED TO CATCH YOU ONCE!
+    spokenText: HAHA! I ONLY NEED TO CATCH YOU ONCE!
+    direction: 
+    targetId: jade
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: TITAN_RIVAL_GORATH_01
+    characterId: titan
+    category: Rival
+    subtitleText: HAHAHA! FINALLY! SOMETHING BIG ENOUGH TO WRESTLE!
+    spokenText: HAHAHA! FINALLY! SOMETHING BIG ENOUGH TO WRESTLE!
+    direction: 
+    targetId: gorath
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: TITAN_RIVAL_GORATH_03
+    characterId: titan
+    category: Rival
+    subtitleText: THEN I'LL GIVE IT A TRY!
+    spokenText: THEN I'LL GIVE IT A TRY!
+    direction: 
+    targetId: gorath
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: TITAN_RIVAL_DRAVEN_02
+    characterId: titan
+    category: Rival
+    subtitleText: HAHA! SHALL WE FIND OUT?
+    spokenText: HAHA! SHALL WE FIND OUT?
+    direction: 
+    targetId: draven
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: TITAN_RIVAL_SENJI_01
+    characterId: titan
+    category: Rival
+    subtitleText: MASTER! SHOW ME THE STRENGTH OF YOUR YEARS!
+    spokenText: MASTER! SHOW ME THE STRENGTH OF YOUR YEARS!
+    direction: 
+    targetId: senji
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: TITAN_RIVAL_SENJI_03
+    characterId: titan
+    category: Rival
+    subtitleText: HAHA! I SHALL TRY!
+    spokenText: HAHA! I SHALL TRY!
+    direction: 
+    targetId: senji
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: TITAN_TEAMINTRO_AEGIS_01
+    characterId: titan
+    category: TeamIntro
+    subtitleText: I'LL BREAK THEIR DEFENSE!
+    spokenText: I'LL BREAK THEIR DEFENSE!
+    direction: 
+    targetId: aegis
+    emotionalDelivery: TeamIntro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: TITAN_TEAMINTRO_GORATH_02
+    characterId: titan
+    category: TeamIntro
+    subtitleText: HAHA! NOW YOU'RE TALKING!
+    spokenText: HAHA! NOW YOU'RE TALKING!
+    direction: 
+    targetId: gorath
+    emotionalDelivery: TeamIntro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: TITAN_RIVALVICTORY_01
+    characterId: titan
+    category: RivalVictory
+    subtitleText: A WORTHY CLASH! GROW STRONGER!
+    spokenText: A WORTHY CLASH! GROW STRONGER!
+    direction: 
+    targetId: jade
+    emotionalDelivery: RivalVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_RIVALVICTORY_02
+    characterId: titan
+    category: RivalVictory
+    subtitleText: A WORTHY CLASH! GROW STRONGER!
+    spokenText: A WORTHY CLASH! GROW STRONGER!
+    direction: 
+    targetId: gorath
+    emotionalDelivery: RivalVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_RIVALVICTORY_03
+    characterId: titan
+    category: RivalVictory
+    subtitleText: A WORTHY CLASH! GROW STRONGER!
+    spokenText: A WORTHY CLASH! GROW STRONGER!
+    direction: 
+    targetId: draven
+    emotionalDelivery: RivalVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_RIVALVICTORY_04
+    characterId: titan
+    category: RivalVictory
+    subtitleText: A WORTHY CLASH! GROW STRONGER!
+    spokenText: A WORTHY CLASH! GROW STRONGER!
+    direction: 
+    targetId: senji
+    emotionalDelivery: RivalVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_SELECT_01
+    characterId: titan
+    category: Selection
+    subtitleText: HAHAHA! LET'S FIGHT!
+    spokenText: HAHAHA! LET'S FIGHT!
+    direction: Booming delighted challenge
+    targetId: 
+    emotionalDelivery: Booming delighted challenge
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 9c25a14745d22694fa8410da5cb08127, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_SELECT_02
+    characterId: titan
+    category: Selection
+    subtitleText: THE MOUNTAIN HAS ARRIVED!
+    spokenText: THE MOUNTAIN HAS ARRIVED!
+    direction: Proud entrance
+    targetId: 
+    emotionalDelivery: Proud entrance
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 7c78f5ed8f4f3124e971d33dfe9603f1, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_SELECT_03
+    characterId: titan
+    category: Selection
+    subtitleText: NOW THIS IS EXCITING!
+    spokenText: NOW THIS IS EXCITING!
+    direction: Genuine thrill
+    targetId: 
+    emotionalDelivery: Genuine thrill
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 26cc22378cf74437b5b373735d6299bf, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_SELECT_04
+    characterId: titan
+    category: Selection
+    subtitleText: COME! TEST YOUR STRENGTH!
+    spokenText: COME! TEST YOUR STRENGTH!
+    direction: Encouraging challenge
+    targetId: 
+    emotionalDelivery: Encouraging challenge
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 120e68ba306b79e48850078b011dd407, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_ROSTER_01
+    characterId: titan
+    category: RosterPreview
+    subtitleText: THE NAME'S TITAN! REMEMBER IT!
+    spokenText: THE NAME'S TITAN! REMEMBER IT!
+    direction: Warm, booming pride
+    targetId: 
+    emotionalDelivery: Warm, booming pride
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: dd4b2f838a3af9443aeb6ce4516b0755, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_ROSTER_02
+    characterId: titan
+    category: RosterPreview
+    subtitleText: HAHA! I'VE CRUSHED BIGGER OPPONENTS!
+    spokenText: HAHA! I'VE CRUSHED BIGGER OPPONENTS!
+    direction: Playful taunt
+    targetId: 
+    emotionalDelivery: Playful taunt
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 952efb9da80b5044ebc11dcfae0c9d00, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_ROSTER_03
+    characterId: titan
+    category: RosterPreview
+    subtitleText: A TRUE WARRIOR NEVER BACKS DOWN!
+    spokenText: A TRUE WARRIOR NEVER BACKS DOWN!
+    direction: Honorable conviction
+    targetId: 
+    emotionalDelivery: Honorable conviction
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 4565ddb74ec7bab4388be5251e661e99, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_SPRITE_01
+    characterId: titan
+    category: SpritePreview
+    subtitleText: HAHA! WATCH THIS!
+    spokenText: HAHA! WATCH THIS!
+    direction: Delighted showmanship
+    targetId: 
+    emotionalDelivery: Delighted showmanship
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 03e58b3c1cb6d3f48bfc234a8f9c5402, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_SPRITE_02
+    characterId: titan
+    category: SpritePreview
+    subtitleText: BEHOLD MY STRENGTH!
+    spokenText: BEHOLD MY STRENGTH!
+    direction: Enthusiastic pride
+    targetId: 
+    emotionalDelivery: Enthusiastic pride
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: f67af849cc3a7134c8eb06d044e544b5, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: TITAN_VICTORY_01
+    characterId: titan
+    category: MatchVictory
+    subtitleText: HAHAHA! THAT WAS GLORIOUS!
+    spokenText: HAHAHA! THAT WAS GLORIOUS!
+    direction: Triumphant laughter
+    targetId: 
+    emotionalDelivery: Triumphant laughter
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: fc5092a081f29cd46b4086f91f923f57, type: 3}
+    priority: 80
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: TITAN_VICTORY_02
+    characterId: titan
+    category: MatchVictory
+    subtitleText: THE MOUNTAIN STILL STANDS!
+    spokenText: THE MOUNTAIN STILL STANDS!
+    direction: Booming satisfaction
+    targetId: 
+    emotionalDelivery: Booming satisfaction
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: d5f83f08123144c39a0eed1337dd9746, type: 3}
+    priority: 80
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: TITAN_VICTORY_03
+    characterId: titan
+    category: MatchVictory
+    subtitleText: YOU FOUGHT WELL, WARRIOR!
+    spokenText: YOU FOUGHT WELL, WARRIOR!
+    direction: Warm respect
+    targetId: 
+    emotionalDelivery: Warm respect
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 41cebf08d52137f41a89f41a6505e54f, type: 3}
+    priority: 80
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: TITAN_VICTORY_04
+    characterId: titan
+    category: MatchVictory
+    subtitleText: WHO'S READY FOR ANOTHER ROUND?!
+    spokenText: WHO'S READY FOR ANOTHER ROUND?!
+    direction: Eager excitement
+    targetId: 
+    emotionalDelivery: Eager excitement
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 917a311a2e2bc40499c0e9931cb053b6, type: 3}
+    priority: 80
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  mixerGroup: {fileID: 0}
+  accent: {r: 0.95686275, g: 0.6313726, b: 0.30980393, a: 1}

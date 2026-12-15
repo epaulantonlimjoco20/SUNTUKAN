@@ -1,0 +1,215 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58b46fb97da2840b9a127d2ce2127a1e, type: 3}
+  m_Name: Gorath
+  m_EditorClassIdentifier: Assembly-CSharp::Suntukan.FighterData
+  fighterName: GORATH
+  description: "Void beast \u2014 brutal dark-energy power."
+  accent: {r: 0.7, g: 0.15, b: 1, a: 1}
+  portrait: {fileID: 21300000, guid: eddb808243948284396bc6a614f1ca6f, type: 3}
+  menuPortrait: {fileID: 21300000, guid: 556532dff90024691802af483fe5e569, type: 3}
+  rosterArtwork: {fileID: 21300000, guid: 5a5b09475b3d5b043a825dedc3862a5a, type: 3}
+  victoryFrames:
+  - {fileID: 21300000, guid: bb1eeaf7defbee64b8f75fab25953122, type: 3}
+  - {fileID: 21300000, guid: b531c4036b154d543885ceec19cc42f0, type: 3}
+  - {fileID: 21300000, guid: 0758bbcfef1b8bc4bb071a02af9baccd, type: 3}
+  victoryPreviewUv:
+    serializedVersion: 2
+    x: 0.24414062
+    y: 0.048611112
+    width: 0.5097656
+    height: 0.7326389
+  specialArtwork: {fileID: 21300000, guid: 74651e54dbd1ba74eae3d3bebdf3cab7, type: 3}
+  idle:
+  - {fileID: 21300000, guid: a33db1d4979b8a1448289e374357104f, type: 3}
+  - {fileID: 21300000, guid: 3779f1e86e6f2ba4f9439515d0ac9d98, type: 3}
+  - {fileID: 21300000, guid: f29a31b89557ad047b977e0b4306fbb0, type: 3}
+  - {fileID: 21300000, guid: e3d42f81cd972ae45a0893a21a1883ea, type: 3}
+  - {fileID: 21300000, guid: bf1e0176e7de9b44b89d6fbd38f9f503, type: 3}
+  - {fileID: 21300000, guid: 56308353c7fc8f340a16c0a072867505, type: 3}
+  walk:
+  - {fileID: 21300000, guid: 129657452ffed0545860bf22d0c98be6, type: 3}
+  - {fileID: 21300000, guid: 4025ee88e1c6b0649af3bb5e83b6401e, type: 3}
+  - {fileID: 21300000, guid: 85671166b36d20945b513464988c592f, type: 3}
+  - {fileID: 21300000, guid: 24013700811791f4598b0d028f445bfa, type: 3}
+  - {fileID: 21300000, guid: 25aecbe7ecdda3343b914e17acfdbdb2, type: 3}
+  - {fileID: 21300000, guid: 8c67819f5ecb09746b75ed60281099db, type: 3}
+  punch:
+  - {fileID: 21300000, guid: 3526f762a51b97a4c974696d8517e94d, type: 3}
+  - {fileID: 21300000, guid: e14c840daf7b6a9418c716792e6c34fd, type: 3}
+  - {fileID: 21300000, guid: 35a0a9aa1b71fdf4faf303db399b2b17, type: 3}
+  - {fileID: 21300000, guid: 9208138c166f9744cb4c70a4ab44231a, type: 3}
+  - {fileID: 21300000, guid: 003b174803e58b94c9d9497db542da7d, type: 3}
+  - {fileID: 21300000, guid: 699b40d52184f4b45acdf00299f7e90b, type: 3}
+  hurt:
+  - {fileID: 21300000, guid: e4220bacfee555d4fb15b3a8a71eac01, type: 3}
+  - {fileID: 21300000, guid: 9febd6831f7f7834ea6550223a4af142, type: 3}
+  - {fileID: 21300000, guid: 52e6749678852a841a57cc8a7865d4eb, type: 3}
+  ko:
+  - {fileID: 21300000, guid: 3d047485f7e38c0408bedfd6dd55911e, type: 3}
+  - {fileID: 21300000, guid: f192a806699fe184fa10c71011250f27, type: 3}
+  - {fileID: 21300000, guid: 19a9758cdcfeb0844b1045f9b1333b76, type: 3}
+  alternatePunch:
+  - {fileID: 21300000, guid: 3526f762a51b97a4c974696d8517e94d, type: 3}
+  - {fileID: 21300000, guid: a5875dd284c15fb795e69e05f754cf40, type: 3}
+  - {fileID: 21300000, guid: ff9067b9d82b5e7c9f693625ec2357a3, type: 3}
+  - {fileID: 21300000, guid: ff9067b9d82b5e7c9f693625ec2357a3, type: 3}
+  - {fileID: 21300000, guid: ecfc7aa8586b574087a4fa860276a65c, type: 3}
+  - {fileID: 21300000, guid: 699b40d52184f4b45acdf00299f7e90b, type: 3}
+  kickFrames:
+  - {fileID: 21300000, guid: 3526f762a51b97a4c974696d8517e94d, type: 3}
+  - {fileID: 21300000, guid: 083ad7df4a01574d8f18e381c1ddb967, type: 3}
+  - {fileID: 21300000, guid: ba6ca2d8fdd95305aa1a9550a4d55e1f, type: 3}
+  - {fileID: 21300000, guid: ba6ca2d8fdd95305aa1a9550a4d55e1f, type: 3}
+  - {fileID: 21300000, guid: 4a494bb340555a24838ce6915d8f4de5, type: 3}
+  - {fileID: 21300000, guid: 699b40d52184f4b45acdf00299f7e90b, type: 3}
+  visualHeight: 4.65
+  moveSpeed: 4.8
+  jumpSpeed: 10.5
+  maxHealth: 100
+  specialStyle: 4
+  specialName: ABYSSAL ROAR
+  ultimateName: ABYSSAL ROAR / VOID BURST
+  artVersion: 5
+  standingPixels: 195.5
+  previewUv:
+    serializedVersion: 2
+    x: 0.3125
+    y: 0.041666668
+    width: 0.41210938
+    height: 0.7118056
+  specialFrames:
+  - {fileID: 21300000, guid: 193e00d0bc479b34ca2d3554ac31ee81, type: 3}
+  - {fileID: 21300000, guid: c36315792d8ebd24cb562d95daa88e4f, type: 3}
+  - {fileID: 21300000, guid: bcaede94a915bf5489369a5bac38e75b, type: 3}
+  - {fileID: 21300000, guid: f906dffe2dce32646917738d0003e544, type: 3}
+  - {fileID: 21300000, guid: bcd965888c0e34b47aa49a709ebbca76, type: 3}
+  - {fileID: 21300000, guid: f3c5fecef9829474e868e5b44ce77041, type: 3}
+  guardFrames:
+  - {fileID: 21300000, guid: af49fa53396b19f479a00ea305c2a301, type: 3}
+  getUpFrames:
+  - {fileID: 21300000, guid: 19a9758cdcfeb0844b1045f9b1333b76, type: 3}
+  - {fileID: 21300000, guid: f192a806699fe184fa10c71011250f27, type: 3}
+  - {fileID: 21300000, guid: 3d047485f7e38c0408bedfd6dd55911e, type: 3}
+  jumpFrames:
+  - {fileID: 21300000, guid: 85671166b36d20945b513464988c592f, type: 3}
+  crouchFrames:
+  - {fileID: 21300000, guid: a99633fc396d26d4fb3f960250deaa62, type: 3}
+  - {fileID: 21300000, guid: f51ac48d6bcf29b4f9bbec637ffe12ea, type: 3}
+  - {fileID: 21300000, guid: 7c972ea63e627344d88a2c81eeb95e72, type: 3}
+  crouchAttackFrames:
+  - {fileID: 21300000, guid: 0227b548cbfc2cb4295d8c9fe27baa66, type: 3}
+  - {fileID: 21300000, guid: 5d1f5db5ca9d446439e949b6450dc173, type: 3}
+  - {fileID: 21300000, guid: b77f6470e7560184db9695e7d1c0f3e1, type: 3}
+  - {fileID: 21300000, guid: b0fa786d265b3c248b3272100f38ef3f, type: 3}
+  - {fileID: 21300000, guid: da562f5c3bd809b418f949a6e0eeaaa8, type: 3}
+  motionVersion: 11
+  profileArtwork: {fileID: 21300000, guid: 74651e54dbd1ba74eae3d3bebdf3cab7, type: 3}
+  attacks:
+  - kind: 0
+    damage: 6
+    range: 1.43
+    startup: 0.07
+    active: 0.11
+    recovery: 0.17
+    knockback: 2
+    hitStun: 0.18
+    knockdown: 0
+    hitHeight: 0
+    blockStun: 0.117
+    launch: 0
+  - kind: 1
+    damage: 13
+    range: 1.75
+    startup: 0.2
+    active: 0.14
+    recovery: 0.3
+    knockback: 6.1
+    hitStun: 0.36
+    knockdown: 1
+    hitHeight: 0
+    blockStun: 0.234
+    launch: 5
+  - kind: 2
+    damage: 10
+    range: 1.9
+    startup: 0.14
+    active: 0.12
+    recovery: 0.23
+    knockback: 4.4
+    hitStun: 0.28
+    knockdown: 0
+    hitHeight: 0
+    blockStun: 0.182
+    launch: 0
+  - kind: 3
+    damage: 13
+    range: 1.13
+    startup: 0.1
+    active: 0.1
+    recovery: 0.34
+    knockback: 5.5
+    hitStun: 0.47
+    knockdown: 1
+    hitHeight: 3
+    blockStun: 0.3055
+    launch: 0
+  - kind: 4
+    damage: 10
+    range: 1.65
+    startup: 0.1
+    active: 0.12
+    recovery: 0.22
+    knockback: 3.8
+    hitStun: 0.29
+    knockdown: 0
+    hitHeight: 2
+    blockStun: 0.18849999
+    launch: 0
+  - kind: 5
+    damage: 8
+    range: 1.65
+    startup: 0.09
+    active: 0.1
+    recovery: 0.22
+    knockback: 3.1
+    hitStun: 0.23
+    knockdown: 0
+    hitHeight: 1
+    blockStun: 0.1495
+    launch: 0
+  - kind: 6
+    damage: 24
+    range: 2.8
+    startup: 0.16
+    active: 0.22
+    recovery: 0.4
+    knockback: 7
+    hitStun: 0.6
+    knockdown: 0
+    hitHeight: 0
+    blockStun: 0.39000002
+    launch: 0
+  assistAttack:
+    kind: 6
+    damage: 12
+    range: 2.8
+    startup: 0.13
+    active: 0.22
+    recovery: 0.28
+    knockback: 7
+    hitStun: 0.6
+    knockdown: 0
+    hitHeight: 0
+    blockStun: 0.39000002
+    launch: 0
+  animatorController: {fileID: 9100000, guid: 4911778857c18cc43bb25f45d16ee05f, type: 2}

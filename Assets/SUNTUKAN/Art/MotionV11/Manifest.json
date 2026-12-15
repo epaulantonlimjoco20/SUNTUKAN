@@ -1,0 +1,1834 @@
+{
+  "Draven": {
+    "sourceSize": [
+      2172,
+      724
+    ],
+    "rowEdges": [
+      0,
+      390,
+      724
+    ],
+    "uniformScale": 0.5981012658227848,
+    "standingPixels": 189.0,
+    "crouchHeight": 140.55379746835442,
+    "crouchRatio": 0.7436708860759493,
+    "canvas": [
+      512,
+      288
+    ],
+    "baseline": 272,
+    "frames": {
+      "Punch": 6,
+      "Crouch": 3,
+      "CrouchAttack": 5
+    },
+    "sourceIndexes": {
+      "Punch": [
+        5,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "Crouch": [
+        6,
+        7,
+        8
+      ],
+      "CrouchAttack": [
+        8,
+        9,
+        10,
+        11,
+        8
+      ]
+    },
+    "slices": [
+      {
+        "row": 0,
+        "column": 0,
+        "source_bounds": [
+          13,
+          47,
+          318,
+          367
+        ],
+        "root": [
+          172.0,
+          366
+        ],
+        "height": 318
+      },
+      {
+        "row": 0,
+        "column": 1,
+        "source_bounds": [
+          374,
+          52,
+          714,
+          367
+        ],
+        "root": [
+          562.5,
+          366
+        ],
+        "height": 313
+      },
+      {
+        "row": 0,
+        "column": 2,
+        "source_bounds": [
+          728,
+          54,
+          1103,
+          367
+        ],
+        "root": [
+          911.5,
+          366
+        ],
+        "height": 311
+      },
+      {
+        "row": 0,
+        "column": 3,
+        "source_bounds": [
+          1111,
+          55,
+          1441,
+          367
+        ],
+        "root": [
+          1277.0,
+          366
+        ],
+        "height": 310
+      },
+      {
+        "row": 0,
+        "column": 4,
+        "source_bounds": [
+          1471,
+          54,
+          1773,
+          367
+        ],
+        "root": [
+          1637.5,
+          366
+        ],
+        "height": 311
+      },
+      {
+        "row": 0,
+        "column": 5,
+        "source_bounds": [
+          1819,
+          49,
+          2135,
+          367
+        ],
+        "root": [
+          1990.5,
+          366
+        ],
+        "height": 316
+      },
+      {
+        "row": 1,
+        "column": 0,
+        "source_bounds": [
+          23,
+          24,
+          329,
+          310
+        ],
+        "root": [
+          186.0,
+          309
+        ],
+        "height": 284
+      },
+      {
+        "row": 1,
+        "column": 1,
+        "source_bounds": [
+          371,
+          73,
+          685,
+          308
+        ],
+        "root": [
+          567.5,
+          307
+        ],
+        "height": 233
+      },
+      {
+        "row": 1,
+        "column": 2,
+        "source_bounds": [
+          730,
+          71,
+          1027,
+          308
+        ],
+        "root": [
+          914.5,
+          307
+        ],
+        "height": 235
+      },
+      {
+        "row": 1,
+        "column": 3,
+        "source_bounds": [
+          1091,
+          72,
+          1397,
+          308
+        ],
+        "root": [
+          1275.0,
+          307
+        ],
+        "height": 234
+      },
+      {
+        "row": 1,
+        "column": 4,
+        "source_bounds": [
+          1442,
+          78,
+          1813,
+          308
+        ],
+        "root": [
+          1618.5,
+          307
+        ],
+        "height": 228
+      },
+      {
+        "row": 1,
+        "column": 5,
+        "source_bounds": [
+          1848,
+          67,
+          2123,
+          308
+        ],
+        "root": [
+          2012.5,
+          307
+        ],
+        "height": 239
+      }
+    ]
+  },
+  "Shinra": {
+    "sourceSize": [
+      2172,
+      724
+    ],
+    "rowEdges": [
+      0,
+      396,
+      724
+    ],
+    "uniformScale": 0.6557377049180327,
+    "standingPixels": 200.0,
+    "crouchHeight": 147.54098360655738,
+    "crouchRatio": 0.7377049180327869,
+    "canvas": [
+      512,
+      288
+    ],
+    "baseline": 272,
+    "frames": {
+      "Punch": 6,
+      "Crouch": 3,
+      "CrouchAttack": 5
+    },
+    "sourceIndexes": {
+      "Punch": [
+        5,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "Crouch": [
+        6,
+        7,
+        8
+      ],
+      "CrouchAttack": [
+        8,
+        9,
+        10,
+        11,
+        8
+      ]
+    },
+    "slices": [
+      {
+        "row": 0,
+        "column": 0,
+        "source_bounds": [
+          25,
+          63,
+          318,
+          372
+        ],
+        "root": [
+          201.5,
+          371
+        ],
+        "height": 307
+      },
+      {
+        "row": 0,
+        "column": 1,
+        "source_bounds": [
+          368,
+          73,
+          706,
+          372
+        ],
+        "root": [
+          562.5,
+          371
+        ],
+        "height": 297
+      },
+      {
+        "row": 0,
+        "column": 2,
+        "source_bounds": [
+          731,
+          69,
+          1103,
+          372
+        ],
+        "root": [
+          917.5,
+          371
+        ],
+        "height": 301
+      },
+      {
+        "row": 0,
+        "column": 3,
+        "source_bounds": [
+          1101,
+          69,
+          1437,
+          372
+        ],
+        "root": [
+          1284.0,
+          371
+        ],
+        "height": 301
+      },
+      {
+        "row": 0,
+        "column": 4,
+        "source_bounds": [
+          1463,
+          68,
+          1769,
+          372
+        ],
+        "root": [
+          1646.5,
+          371
+        ],
+        "height": 302
+      },
+      {
+        "row": 0,
+        "column": 5,
+        "source_bounds": [
+          1824,
+          65,
+          2124,
+          372
+        ],
+        "root": [
+          2006.0,
+          371
+        ],
+        "height": 305
+      },
+      {
+        "row": 1,
+        "column": 0,
+        "source_bounds": [
+          25,
+          25,
+          320,
+          297
+        ],
+        "root": [
+          207.5,
+          296
+        ],
+        "height": 270
+      },
+      {
+        "row": 1,
+        "column": 1,
+        "source_bounds": [
+          368,
+          69,
+          673,
+          297
+        ],
+        "root": [
+          557.5,
+          296
+        ],
+        "height": 226
+      },
+      {
+        "row": 1,
+        "column": 2,
+        "source_bounds": [
+          731,
+          70,
+          1020,
+          297
+        ],
+        "root": [
+          908.5,
+          296
+        ],
+        "height": 225
+      },
+      {
+        "row": 1,
+        "column": 3,
+        "source_bounds": [
+          1068,
+          73,
+          1385,
+          297
+        ],
+        "root": [
+          1258.5,
+          296
+        ],
+        "height": 222
+      },
+      {
+        "row": 1,
+        "column": 4,
+        "source_bounds": [
+          1430,
+          69,
+          1801,
+          297
+        ],
+        "root": [
+          1631.0,
+          296
+        ],
+        "height": 226
+      },
+      {
+        "row": 1,
+        "column": 5,
+        "source_bounds": [
+          1821,
+          62,
+          2115,
+          297
+        ],
+        "root": [
+          2001.0,
+          296
+        ],
+        "height": 233
+      }
+    ]
+  },
+  "Aegis": {
+    "sourceSize": [
+      2172,
+      724
+    ],
+    "rowEdges": [
+      0,
+      392,
+      724
+    ],
+    "uniformScale": 0.7052238805970149,
+    "standingPixels": 189.0,
+    "crouchHeight": 145.27611940298507,
+    "crouchRatio": 0.7686567164179104,
+    "canvas": [
+      512,
+      288
+    ],
+    "baseline": 272,
+    "frames": {
+      "Punch": 6,
+      "Crouch": 3,
+      "CrouchAttack": 5
+    },
+    "sourceIndexes": {
+      "Punch": [
+        5,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "Crouch": [
+        6,
+        7,
+        8
+      ],
+      "CrouchAttack": [
+        8,
+        9,
+        10,
+        11,
+        8
+      ]
+    },
+    "slices": [
+      {
+        "row": 0,
+        "column": 0,
+        "source_bounds": [
+          33,
+          84,
+          311,
+          354
+        ],
+        "root": [
+          183.5,
+          353
+        ],
+        "height": 268
+      },
+      {
+        "row": 0,
+        "column": 1,
+        "source_bounds": [
+          383,
+          67,
+          691,
+          354
+        ],
+        "root": [
+          560.5,
+          353
+        ],
+        "height": 285
+      },
+      {
+        "row": 0,
+        "column": 2,
+        "source_bounds": [
+          734,
+          95,
+          1144,
+          354
+        ],
+        "root": [
+          893.5,
+          353
+        ],
+        "height": 257
+      },
+      {
+        "row": 0,
+        "column": 3,
+        "source_bounds": [
+          1109,
+          95,
+          1501,
+          354
+        ],
+        "root": [
+          1271.5,
+          353
+        ],
+        "height": 257
+      },
+      {
+        "row": 0,
+        "column": 4,
+        "source_bounds": [
+          1478,
+          87,
+          1762,
+          354
+        ],
+        "root": [
+          1643.5,
+          353
+        ],
+        "height": 265
+      },
+      {
+        "row": 0,
+        "column": 5,
+        "source_bounds": [
+          1856,
+          84,
+          2125,
+          354
+        ],
+        "root": [
+          2006.0,
+          353
+        ],
+        "height": 268
+      },
+      {
+        "row": 1,
+        "column": 0,
+        "source_bounds": [
+          34,
+          40,
+          337,
+          284
+        ],
+        "root": [
+          196.5,
+          283
+        ],
+        "height": 242
+      },
+      {
+        "row": 1,
+        "column": 1,
+        "source_bounds": [
+          406,
+          79,
+          696,
+          284
+        ],
+        "root": [
+          553.5,
+          283
+        ],
+        "height": 203
+      },
+      {
+        "row": 1,
+        "column": 2,
+        "source_bounds": [
+          749,
+          76,
+          1024,
+          284
+        ],
+        "root": [
+          899.0,
+          283
+        ],
+        "height": 206
+      },
+      {
+        "row": 1,
+        "column": 3,
+        "source_bounds": [
+          1109,
+          78,
+          1382,
+          284
+        ],
+        "root": [
+          1254.0,
+          283
+        ],
+        "height": 204
+      },
+      {
+        "row": 1,
+        "column": 4,
+        "source_bounds": [
+          1447,
+          92,
+          1857,
+          284
+        ],
+        "root": [
+          1601.0,
+          283
+        ],
+        "height": 190
+      },
+      {
+        "row": 1,
+        "column": 5,
+        "source_bounds": [
+          1849,
+          76,
+          2128,
+          284
+        ],
+        "root": [
+          1999.0,
+          283
+        ],
+        "height": 206
+      }
+    ]
+  },
+  "Jade": {
+    "sourceSize": [
+      2172,
+      724
+    ],
+    "rowEdges": [
+      0,
+      396,
+      724
+    ],
+    "uniformScale": 0.5911764705882353,
+    "standingPixels": 201.0,
+    "crouchHeight": 137.74411764705883,
+    "crouchRatio": 0.6852941176470588,
+    "canvas": [
+      512,
+      288
+    ],
+    "baseline": 272,
+    "frames": {
+      "Punch": 6,
+      "Crouch": 3,
+      "CrouchAttack": 5
+    },
+    "sourceIndexes": {
+      "Punch": [
+        5,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "Crouch": [
+        6,
+        7,
+        8
+      ],
+      "CrouchAttack": [
+        8,
+        9,
+        10,
+        11,
+        8
+      ]
+    },
+    "slices": [
+      {
+        "row": 0,
+        "column": 0,
+        "source_bounds": [
+          28,
+          37,
+          319,
+          379
+        ],
+        "root": [
+          187.5,
+          378
+        ],
+        "height": 340
+      },
+      {
+        "row": 0,
+        "column": 1,
+        "source_bounds": [
+          390,
+          54,
+          725,
+          379
+        ],
+        "root": [
+          572.5,
+          378
+        ],
+        "height": 323
+      },
+      {
+        "row": 0,
+        "column": 2,
+        "source_bounds": [
+          754,
+          51,
+          1127,
+          379
+        ],
+        "root": [
+          931.0,
+          378
+        ],
+        "height": 326
+      },
+      {
+        "row": 0,
+        "column": 3,
+        "source_bounds": [
+          1141,
+          52,
+          1454,
+          379
+        ],
+        "root": [
+          1297.0,
+          378
+        ],
+        "height": 325
+      },
+      {
+        "row": 0,
+        "column": 4,
+        "source_bounds": [
+          1492,
+          43,
+          1800,
+          379
+        ],
+        "root": [
+          1668.5,
+          378
+        ],
+        "height": 334
+      },
+      {
+        "row": 0,
+        "column": 5,
+        "source_bounds": [
+          1842,
+          37,
+          2139,
+          379
+        ],
+        "root": [
+          2009.5,
+          378
+        ],
+        "height": 340
+      },
+      {
+        "row": 1,
+        "column": 0,
+        "source_bounds": [
+          29,
+          19,
+          328,
+          306
+        ],
+        "root": [
+          207.0,
+          305
+        ],
+        "height": 285
+      },
+      {
+        "row": 1,
+        "column": 1,
+        "source_bounds": [
+          390,
+          71,
+          647,
+          306
+        ],
+        "root": [
+          542.5,
+          305
+        ],
+        "height": 233
+      },
+      {
+        "row": 1,
+        "column": 2,
+        "source_bounds": [
+          748,
+          71,
+          1005,
+          306
+        ],
+        "root": [
+          876.5,
+          305
+        ],
+        "height": 233
+      },
+      {
+        "row": 1,
+        "column": 3,
+        "source_bounds": [
+          1099,
+          63,
+          1413,
+          306
+        ],
+        "root": [
+          1284.0,
+          305
+        ],
+        "height": 241
+      },
+      {
+        "row": 1,
+        "column": 4,
+        "source_bounds": [
+          1456,
+          83,
+          1809,
+          306
+        ],
+        "root": [
+          1643.0,
+          305
+        ],
+        "height": 221
+      },
+      {
+        "row": 1,
+        "column": 5,
+        "source_bounds": [
+          1857,
+          70,
+          2125,
+          306
+        ],
+        "root": [
+          1991.0,
+          305
+        ],
+        "height": 234
+      }
+    ]
+  },
+  "Gorath": {
+    "sourceSize": [
+      2172,
+      724
+    ],
+    "rowEdges": [
+      0,
+      381,
+      724
+    ],
+    "uniformScale": 0.6326860841423948,
+    "standingPixels": 195.5,
+    "crouchHeight": 153.11003236245955,
+    "crouchRatio": 0.7831715210355987,
+    "canvas": [
+      512,
+      288
+    ],
+    "baseline": 272,
+    "frames": {
+      "Punch": 6,
+      "Crouch": 3,
+      "CrouchAttack": 5
+    },
+    "sourceIndexes": {
+      "Punch": [
+        5,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "Crouch": [
+        6,
+        7,
+        8
+      ],
+      "CrouchAttack": [
+        8,
+        9,
+        10,
+        11,
+        8
+      ]
+    },
+    "slices": [
+      {
+        "row": 0,
+        "column": 0,
+        "source_bounds": [
+          49,
+          49,
+          348,
+          359
+        ],
+        "root": [
+          188.5,
+          358
+        ],
+        "height": 308
+      },
+      {
+        "row": 0,
+        "column": 1,
+        "source_bounds": [
+          436,
+          51,
+          754,
+          361
+        ],
+        "root": [
+          575.5,
+          360
+        ],
+        "height": 308
+      },
+      {
+        "row": 0,
+        "column": 2,
+        "source_bounds": [
+          773,
+          54,
+          1210,
+          361
+        ],
+        "root": [
+          919.0,
+          360
+        ],
+        "height": 305
+      },
+      {
+        "row": 0,
+        "column": 3,
+        "source_bounds": [
+          1138,
+          74,
+          1473,
+          361
+        ],
+        "root": [
+          1280.5,
+          360
+        ],
+        "height": 285
+      },
+      {
+        "row": 0,
+        "column": 4,
+        "source_bounds": [
+          1506,
+          54,
+          1805,
+          361
+        ],
+        "root": [
+          1638.0,
+          360
+        ],
+        "height": 305
+      },
+      {
+        "row": 0,
+        "column": 5,
+        "source_bounds": [
+          1860,
+          49,
+          2158,
+          360
+        ],
+        "root": [
+          1999.0,
+          359
+        ],
+        "height": 309
+      },
+      {
+        "row": 1,
+        "column": 0,
+        "source_bounds": [
+          47,
+          22,
+          355,
+          314
+        ],
+        "root": [
+          179.5,
+          313
+        ],
+        "height": 290
+      },
+      {
+        "row": 1,
+        "column": 1,
+        "source_bounds": [
+          417,
+          71,
+          692,
+          314
+        ],
+        "root": [
+          546.0,
+          313
+        ],
+        "height": 241
+      },
+      {
+        "row": 1,
+        "column": 2,
+        "source_bounds": [
+          752,
+          70,
+          1046,
+          314
+        ],
+        "root": [
+          892.5,
+          313
+        ],
+        "height": 242
+      },
+      {
+        "row": 1,
+        "column": 3,
+        "source_bounds": [
+          1092,
+          66,
+          1401,
+          314
+        ],
+        "root": [
+          1240.0,
+          313
+        ],
+        "height": 246
+      },
+      {
+        "row": 1,
+        "column": 4,
+        "source_bounds": [
+          1455,
+          86,
+          1821,
+          314
+        ],
+        "root": [
+          1582.5,
+          313
+        ],
+        "height": 226
+      },
+      {
+        "row": 1,
+        "column": 5,
+        "source_bounds": [
+          1860,
+          63,
+          2144,
+          314
+        ],
+        "root": [
+          1992.0,
+          313
+        ],
+        "height": 249
+      }
+    ]
+  },
+  "Titan": {
+    "sourceSize": [
+      2172,
+      724
+    ],
+    "rowEdges": [
+      0,
+      376,
+      724
+    ],
+    "uniformScale": 0.6733333333333333,
+    "standingPixels": 202.0,
+    "crouchHeight": 167.66,
+    "crouchRatio": 0.83,
+    "canvas": [
+      512,
+      288
+    ],
+    "baseline": 272,
+    "frames": {
+      "Punch": 6,
+      "Crouch": 3,
+      "CrouchAttack": 5
+    },
+    "sourceIndexes": {
+      "Punch": [
+        5,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "Crouch": [
+        6,
+        7,
+        8
+      ],
+      "CrouchAttack": [
+        8,
+        9,
+        10,
+        11,
+        8
+      ]
+    },
+    "slices": [
+      {
+        "row": 0,
+        "column": 0,
+        "source_bounds": [
+          47,
+          42,
+          306,
+          344
+        ],
+        "root": [
+          185.5,
+          343
+        ],
+        "height": 300
+      },
+      {
+        "row": 0,
+        "column": 1,
+        "source_bounds": [
+          397,
+          52,
+          700,
+          344
+        ],
+        "root": [
+          547.5,
+          343
+        ],
+        "height": 290
+      },
+      {
+        "row": 0,
+        "column": 2,
+        "source_bounds": [
+          754,
+          44,
+          1112,
+          344
+        ],
+        "root": [
+          892.0,
+          343
+        ],
+        "height": 298
+      },
+      {
+        "row": 0,
+        "column": 3,
+        "source_bounds": [
+          1130,
+          50,
+          1445,
+          344
+        ],
+        "root": [
+          1274.5,
+          343
+        ],
+        "height": 292
+      },
+      {
+        "row": 0,
+        "column": 4,
+        "source_bounds": [
+          1521,
+          43,
+          1780,
+          344
+        ],
+        "root": [
+          1652.0,
+          343
+        ],
+        "height": 299
+      },
+      {
+        "row": 0,
+        "column": 5,
+        "source_bounds": [
+          1868,
+          42,
+          2125,
+          344
+        ],
+        "root": [
+          2005.5,
+          343
+        ],
+        "height": 300
+      },
+      {
+        "row": 1,
+        "column": 0,
+        "source_bounds": [
+          54,
+          32,
+          306,
+          313
+        ],
+        "root": [
+          179.0,
+          312
+        ],
+        "height": 279
+      },
+      {
+        "row": 1,
+        "column": 1,
+        "source_bounds": [
+          406,
+          65,
+          690,
+          313
+        ],
+        "root": [
+          547.5,
+          312
+        ],
+        "height": 246
+      },
+      {
+        "row": 1,
+        "column": 2,
+        "source_bounds": [
+          781,
+          62,
+          1037,
+          313
+        ],
+        "root": [
+          910.0,
+          312
+        ],
+        "height": 249
+      },
+      {
+        "row": 1,
+        "column": 3,
+        "source_bounds": [
+          1122,
+          88,
+          1405,
+          313
+        ],
+        "root": [
+          1255.5,
+          312
+        ],
+        "height": 223
+      },
+      {
+        "row": 1,
+        "column": 4,
+        "source_bounds": [
+          1476,
+          88,
+          1827,
+          313
+        ],
+        "root": [
+          1605.0,
+          312
+        ],
+        "height": 223
+      },
+      {
+        "row": 1,
+        "column": 5,
+        "source_bounds": [
+          1875,
+          86,
+          2119,
+          313
+        ],
+        "root": [
+          1996.5,
+          312
+        ],
+        "height": 225
+      }
+    ]
+  },
+  "Frost": {
+    "sourceSize": [
+      2172,
+      724
+    ],
+    "rowEdges": [
+      0,
+      380,
+      724
+    ],
+    "uniformScale": 0.6161290322580645,
+    "standingPixels": 191.0,
+    "crouchHeight": 143.55806451612904,
+    "crouchRatio": 0.7516129032258064,
+    "canvas": [
+      512,
+      288
+    ],
+    "baseline": 272,
+    "frames": {
+      "Punch": 6,
+      "Crouch": 3,
+      "CrouchAttack": 5
+    },
+    "sourceIndexes": {
+      "Punch": [
+        5,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "Crouch": [
+        6,
+        7,
+        8
+      ],
+      "CrouchAttack": [
+        8,
+        9,
+        10,
+        11,
+        8
+      ]
+    },
+    "slices": [
+      {
+        "row": 0,
+        "column": 0,
+        "source_bounds": [
+          23,
+          44,
+          297,
+          356
+        ],
+        "root": [
+          193.0,
+          355
+        ],
+        "height": 310
+      },
+      {
+        "row": 0,
+        "column": 1,
+        "source_bounds": [
+          376,
+          58,
+          687,
+          355
+        ],
+        "root": [
+          559.5,
+          354
+        ],
+        "height": 295
+      },
+      {
+        "row": 0,
+        "column": 2,
+        "source_bounds": [
+          748,
+          52,
+          1119,
+          355
+        ],
+        "root": [
+          899.0,
+          354
+        ],
+        "height": 301
+      },
+      {
+        "row": 0,
+        "column": 3,
+        "source_bounds": [
+          1088,
+          57,
+          1452,
+          357
+        ],
+        "root": [
+          1286.5,
+          356
+        ],
+        "height": 298
+      },
+      {
+        "row": 0,
+        "column": 4,
+        "source_bounds": [
+          1474,
+          53,
+          1766,
+          357
+        ],
+        "root": [
+          1646.5,
+          356
+        ],
+        "height": 302
+      },
+      {
+        "row": 0,
+        "column": 5,
+        "source_bounds": [
+          1839,
+          44,
+          2109,
+          356
+        ],
+        "root": [
+          2006.5,
+          355
+        ],
+        "height": 310
+      },
+      {
+        "row": 1,
+        "column": 0,
+        "source_bounds": [
+          19,
+          25,
+          316,
+          314
+        ],
+        "root": [
+          187.5,
+          313
+        ],
+        "height": 287
+      },
+      {
+        "row": 1,
+        "column": 1,
+        "source_bounds": [
+          390,
+          84,
+          684,
+          314
+        ],
+        "root": [
+          542.0,
+          313
+        ],
+        "height": 228
+      },
+      {
+        "row": 1,
+        "column": 2,
+        "source_bounds": [
+          736,
+          79,
+          1044,
+          314
+        ],
+        "root": [
+          893.5,
+          313
+        ],
+        "height": 233
+      },
+      {
+        "row": 1,
+        "column": 3,
+        "source_bounds": [
+          1096,
+          88,
+          1408,
+          314
+        ],
+        "root": [
+          1271.0,
+          313
+        ],
+        "height": 224
+      },
+      {
+        "row": 1,
+        "column": 4,
+        "source_bounds": [
+          1469,
+          96,
+          1834,
+          314
+        ],
+        "root": [
+          1652.0,
+          313
+        ],
+        "height": 216
+      },
+      {
+        "row": 1,
+        "column": 5,
+        "source_bounds": [
+          1813,
+          85,
+          2146,
+          314
+        ],
+        "root": [
+          1997.5,
+          313
+        ],
+        "height": 227
+      }
+    ]
+  },
+  "Senji": {
+    "sourceSize": [
+      2172,
+      724
+    ],
+    "rowEdges": [
+      0,
+      388,
+      724
+    ],
+    "uniformScale": 0.6012461059190031,
+    "standingPixels": 193.0,
+    "crouchHeight": 158.7289719626168,
+    "crouchRatio": 0.822429906542056,
+    "canvas": [
+      512,
+      288
+    ],
+    "baseline": 272,
+    "frames": {
+      "Punch": 6,
+      "Crouch": 3,
+      "CrouchAttack": 5
+    },
+    "sourceIndexes": {
+      "Punch": [
+        5,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "Crouch": [
+        6,
+        7,
+        8
+      ],
+      "CrouchAttack": [
+        8,
+        9,
+        10,
+        11,
+        8
+      ]
+    },
+    "slices": [
+      {
+        "row": 0,
+        "column": 0,
+        "source_bounds": [
+          27,
+          41,
+          325,
+          365
+        ],
+        "root": [
+          183.0,
+          364
+        ],
+        "height": 322
+      },
+      {
+        "row": 0,
+        "column": 1,
+        "source_bounds": [
+          395,
+          47,
+          721,
+          365
+        ],
+        "root": [
+          562.5,
+          364
+        ],
+        "height": 316
+      },
+      {
+        "row": 0,
+        "column": 2,
+        "source_bounds": [
+          751,
+          55,
+          1120,
+          365
+        ],
+        "root": [
+          916.5,
+          364
+        ],
+        "height": 308
+      },
+      {
+        "row": 0,
+        "column": 3,
+        "source_bounds": [
+          1125,
+          43,
+          1433,
+          365
+        ],
+        "root": [
+          1274.0,
+          364
+        ],
+        "height": 320
+      },
+      {
+        "row": 0,
+        "column": 4,
+        "source_bounds": [
+          1478,
+          49,
+          1799,
+          365
+        ],
+        "root": [
+          1641.5,
+          364
+        ],
+        "height": 314
+      },
+      {
+        "row": 0,
+        "column": 5,
+        "source_bounds": [
+          1843,
+          42,
+          2141,
+          365
+        ],
+        "root": [
+          2000.0,
+          364
+        ],
+        "height": 321
+      },
+      {
+        "row": 1,
+        "column": 0,
+        "source_bounds": [
+          38,
+          24,
+          331,
+          306
+        ],
+        "root": [
+          185.5,
+          305
+        ],
+        "height": 280
+      },
+      {
+        "row": 1,
+        "column": 1,
+        "source_bounds": [
+          401,
+          59,
+          705,
+          307
+        ],
+        "root": [
+          553.0,
+          306
+        ],
+        "height": 246
+      },
+      {
+        "row": 1,
+        "column": 2,
+        "source_bounds": [
+          772,
+          40,
+          1057,
+          306
+        ],
+        "root": [
+          914.0,
+          305
+        ],
+        "height": 264
+      },
+      {
+        "row": 1,
+        "column": 3,
+        "source_bounds": [
+          1123,
+          37,
+          1444,
+          306
+        ],
+        "root": [
+          1288.0,
+          305
+        ],
+        "height": 267
+      },
+      {
+        "row": 1,
+        "column": 4,
+        "source_bounds": [
+          1495,
+          59,
+          1835,
+          306
+        ],
+        "root": [
+          1652.0,
+          305
+        ],
+        "height": 245
+      },
+      {
+        "row": 1,
+        "column": 5,
+        "source_bounds": [
+          1867,
+          51,
+          2146,
+          306
+        ],
+        "root": [
+          2006.5,
+          305
+        ],
+        "height": 253
+      }
+    ]
+  }
+}

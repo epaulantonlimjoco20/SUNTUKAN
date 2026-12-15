@@ -1,0 +1,211 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58b46fb97da2840b9a127d2ce2127a1e, type: 3}
+  m_Name: Aegis
+  m_EditorClassIdentifier: Assembly-CSharp::Suntukan.FighterData
+  fighterName: AEGIS
+  description: "Paladin knight \u2014 heavy blade and iron defense."
+  accent: {r: 1, g: 0.7, b: 0.18, a: 1}
+  portrait: {fileID: 21300000, guid: 3709ec149a628f142ab9d8d9c7a6152a, type: 3}
+  menuPortrait: {fileID: 21300000, guid: c5a64c500e90b498a85c0c33653b5399, type: 3}
+  rosterArtwork: {fileID: 21300000, guid: ce29d96d76d1bd84bb66c0d98946540a, type: 3}
+  victoryFrames:
+  - {fileID: 21300000, guid: a8aaa2a86d7e5db41956bf2b76451062, type: 3}
+  - {fileID: 21300000, guid: e79a3479f6b69c94694d9e80d9e78086, type: 3}
+  - {fileID: 21300000, guid: 7e5abfd68c0a973489ab91e7876db6d7, type: 3}
+  victoryPreviewUv:
+    serializedVersion: 2
+    x: 0.28125
+    y: 0.048611112
+    width: 0.37304688
+    height: 0.7048611
+  specialArtwork: {fileID: 21300000, guid: 8dc39ec950a7d35499fe1e8ae6c6d37a, type: 3}
+  idle:
+  - {fileID: 21300000, guid: 118b99739e8b15b498527bdabce9bf3b, type: 3}
+  - {fileID: 21300000, guid: d08d7b71754a28543947803fc304f874, type: 3}
+  - {fileID: 21300000, guid: 046e192f34cfb53409fba6d592f6b84f, type: 3}
+  - {fileID: 21300000, guid: 2734c8cccbe2e6e419372038a66effc9, type: 3}
+  - {fileID: 21300000, guid: cb77944c18effb247af4fc68c0e18161, type: 3}
+  - {fileID: 21300000, guid: ecbdec969119ea94697ce8b6c2c3cca0, type: 3}
+  walk:
+  - {fileID: 21300000, guid: 425b8efb46082f847a52086d6b37fa09, type: 3}
+  - {fileID: 21300000, guid: 4efdc4d82fda09e458f3700d1c44acaa, type: 3}
+  - {fileID: 21300000, guid: 9a97dd7c4fc5c7747b8ca47dfa32ebb6, type: 3}
+  - {fileID: 21300000, guid: 00fc1dd521a6a6e419e0a4acc570e64a, type: 3}
+  punch:
+  - {fileID: 21300000, guid: cbd1369c3bb0b0446931a259097b176b, type: 3}
+  - {fileID: 21300000, guid: 59edc503f829d814dadf895253c2bad9, type: 3}
+  - {fileID: 21300000, guid: 3ba186d0c07bacd4fa402d41c6c7327c, type: 3}
+  - {fileID: 21300000, guid: ed69b074af6c9874ba694e19ec56cf8e, type: 3}
+  - {fileID: 21300000, guid: 037476f80fdfc134e936b37b55c40d17, type: 3}
+  - {fileID: 21300000, guid: 41e32554af83d234c910bd5375d6062d, type: 3}
+  hurt:
+  - {fileID: 21300000, guid: e3134d652d76bbd4e89c2116887831d5, type: 3}
+  - {fileID: 21300000, guid: d73accd76a904384196ed796fb3605de, type: 3}
+  - {fileID: 21300000, guid: 97b57e68137283f41836646905c69902, type: 3}
+  ko:
+  - {fileID: 21300000, guid: de8a5a631584f964c84cddde5d8fc3d5, type: 3}
+  - {fileID: 21300000, guid: 32db5d2fa9f173448ba315ddcdbb3fc5, type: 3}
+  - {fileID: 21300000, guid: 698e9518d7e1c1d4c87f9a323d7b6b98, type: 3}
+  alternatePunch:
+  - {fileID: 21300000, guid: cbd1369c3bb0b0446931a259097b176b, type: 3}
+  - {fileID: 21300000, guid: d9283c7e3c425738a1124d7f05083569, type: 3}
+  - {fileID: 21300000, guid: d64bf92f4e4c5ee5843a6a9a93639edb, type: 3}
+  - {fileID: 21300000, guid: d64bf92f4e4c5ee5843a6a9a93639edb, type: 3}
+  - {fileID: 21300000, guid: a74aa29a72795b0c8d59d9c561fd1cfd, type: 3}
+  - {fileID: 21300000, guid: 41e32554af83d234c910bd5375d6062d, type: 3}
+  kickFrames:
+  - {fileID: 21300000, guid: cbd1369c3bb0b0446931a259097b176b, type: 3}
+  - {fileID: 21300000, guid: dc515c64f9df5ddab218423114dadfd0, type: 3}
+  - {fileID: 21300000, guid: 5eac6bec881b5482beda5b02b3bbe014, type: 3}
+  - {fileID: 21300000, guid: 5eac6bec881b5482beda5b02b3bbe014, type: 3}
+  - {fileID: 21300000, guid: bf2d4ecd986951a484e0f1504dfd0559, type: 3}
+  - {fileID: 21300000, guid: 41e32554af83d234c910bd5375d6062d, type: 3}
+  visualHeight: 4.45
+  moveSpeed: 4.8
+  jumpSpeed: 10.5
+  maxHealth: 100
+  specialStyle: 2
+  specialName: DIVINE STRIKE
+  ultimateName: DIVINE STRIKE / JUDGMENT
+  artVersion: 5
+  standingPixels: 189
+  previewUv:
+    serializedVersion: 2
+    x: 0.27539062
+    y: 0.041666668
+    width: 0.37695312
+    height: 0.6875
+  specialFrames:
+  - {fileID: 21300000, guid: 9f9b37b40d030934199ff83e770842ae, type: 3}
+  - {fileID: 21300000, guid: c393511f39956cb47a1e1d314b89f7c2, type: 3}
+  - {fileID: 21300000, guid: 1a45b7b378fbb2046b884252130ba347, type: 3}
+  - {fileID: 21300000, guid: 02cc401990b43ac428e3d6742beb322f, type: 3}
+  guardFrames:
+  - {fileID: 21300000, guid: e2d90b5ef1c5df74684a31ce5a5c0550, type: 3}
+  getUpFrames:
+  - {fileID: 21300000, guid: 698e9518d7e1c1d4c87f9a323d7b6b98, type: 3}
+  - {fileID: 21300000, guid: 32db5d2fa9f173448ba315ddcdbb3fc5, type: 3}
+  - {fileID: 21300000, guid: de8a5a631584f964c84cddde5d8fc3d5, type: 3}
+  jumpFrames:
+  - {fileID: 21300000, guid: 9a97dd7c4fc5c7747b8ca47dfa32ebb6, type: 3}
+  crouchFrames:
+  - {fileID: 21300000, guid: 68cdd6083845edc498312f67283ad05e, type: 3}
+  - {fileID: 21300000, guid: f58f2fe09d94adf4086e3870fb4c7cfc, type: 3}
+  - {fileID: 21300000, guid: 2efa6630f1fe5384aa18422a08fa13f4, type: 3}
+  crouchAttackFrames:
+  - {fileID: 21300000, guid: df11bf7b94e4fa04a9453a1d3678d1f7, type: 3}
+  - {fileID: 21300000, guid: e62fe0c62f54cce4ca4da83c86543d8b, type: 3}
+  - {fileID: 21300000, guid: cb7d1716cb893894fafe473e73522537, type: 3}
+  - {fileID: 21300000, guid: 856e02676dec5f84e9d6dc6e51759609, type: 3}
+  - {fileID: 21300000, guid: db58502d6fcd32147914b08f21d373e5, type: 3}
+  motionVersion: 11
+  profileArtwork: {fileID: 21300000, guid: 8dc39ec950a7d35499fe1e8ae6c6d37a, type: 3}
+  attacks:
+  - kind: 0
+    damage: 6
+    range: 1.43
+    startup: 0.07
+    active: 0.11
+    recovery: 0.17
+    knockback: 2
+    hitStun: 0.18
+    knockdown: 0
+    hitHeight: 0
+    blockStun: 0.117
+    launch: 0
+  - kind: 1
+    damage: 13
+    range: 1.75
+    startup: 0.2
+    active: 0.14
+    recovery: 0.3
+    knockback: 6.1
+    hitStun: 0.36
+    knockdown: 1
+    hitHeight: 0
+    blockStun: 0.234
+    launch: 5
+  - kind: 2
+    damage: 10
+    range: 1.9
+    startup: 0.14
+    active: 0.12
+    recovery: 0.23
+    knockback: 4.4
+    hitStun: 0.28
+    knockdown: 0
+    hitHeight: 0
+    blockStun: 0.182
+    launch: 0
+  - kind: 3
+    damage: 13
+    range: 1.13
+    startup: 0.1
+    active: 0.1
+    recovery: 0.34
+    knockback: 5.5
+    hitStun: 0.47
+    knockdown: 1
+    hitHeight: 3
+    blockStun: 0.3055
+    launch: 0
+  - kind: 4
+    damage: 10
+    range: 1.65
+    startup: 0.1
+    active: 0.12
+    recovery: 0.22
+    knockback: 3.8
+    hitStun: 0.29
+    knockdown: 0
+    hitHeight: 2
+    blockStun: 0.18849999
+    launch: 0
+  - kind: 5
+    damage: 8
+    range: 1.65
+    startup: 0.09
+    active: 0.1
+    recovery: 0.22
+    knockback: 3.1
+    hitStun: 0.23
+    knockdown: 0
+    hitHeight: 1
+    blockStun: 0.1495
+    launch: 0
+  - kind: 6
+    damage: 24
+    range: 2.8
+    startup: 0.16
+    active: 0.22
+    recovery: 0.4
+    knockback: 7
+    hitStun: 0.6
+    knockdown: 0
+    hitHeight: 0
+    blockStun: 0.39000002
+    launch: 0
+  assistAttack:
+    kind: 6
+    damage: 12
+    range: 2.8
+    startup: 0.13
+    active: 0.22
+    recovery: 0.28
+    knockback: 7
+    hitStun: 0.6
+    knockdown: 0
+    hitHeight: 0
+    blockStun: 0.39000002
+    launch: 0
+  animatorController: {fileID: 9100000, guid: 5fd0eafaf9db75f468bfc04dea197f8a, type: 2}

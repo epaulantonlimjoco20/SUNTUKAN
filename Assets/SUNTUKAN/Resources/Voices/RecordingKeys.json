@@ -1,0 +1,2812 @@
+{
+  "entries": [
+    {
+      "id": "DRAVEN_INTRO_01",
+      "key": "2dded222d662460ad2ca101a4fc88bc34ca7132681896bfad8778e44a1a19884"
+    },
+    {
+      "id": "DRAVEN_INTRO_02",
+      "key": "27b6f3a2fabb0e3c9f6b146ab0cc21a4a882430617483f85edc10f1468baefc5"
+    },
+    {
+      "id": "DRAVEN_INTRO_03",
+      "key": "b1b8ef3c5825c8e968a77e384a3247e6c67acc1ba01631b90a031e6b695ee0b3"
+    },
+    {
+      "id": "DRAVEN_INTRO_04",
+      "key": "f3800b0abb8e9406194abb76173874dd3d981fa8b455bc75940b3983b5c2c547"
+    },
+    {
+      "id": "DRAVEN_INTRO_05",
+      "key": "ae186c2a49cf2ba6daf2647be9e8106f32beb5fcdbd54d3ffc726ab8f2446903"
+    },
+    {
+      "id": "DRAVEN_LIGHT_01",
+      "key": "dfaa95c5316016bf547b518683fdac7755ce973653f8c2e4b76c58b729470e43"
+    },
+    {
+      "id": "DRAVEN_LIGHT_02",
+      "key": "b613ad430f6c049489bce2290b4c6241714409757e093998066394aa94ced2c8"
+    },
+    {
+      "id": "DRAVEN_LIGHT_03",
+      "key": "e4b12e4826d97c88bd398c5d1116695523deddae227cc47e59042dd2d62e768d"
+    },
+    {
+      "id": "DRAVEN_LIGHT_04",
+      "key": "9605dbf5d4150f78edf1c825a8f0dca6ac4e6d09f1d7055a5317c2903bcf867f"
+    },
+    {
+      "id": "DRAVEN_LIGHT_05",
+      "key": "be4ba40bc24bced11e64a604e068c210c682459ce4fab39768ef89064fb935b7"
+    },
+    {
+      "id": "DRAVEN_LIGHT_06",
+      "key": "391c063270270f3a88a7f38a3fea5a9d7c2036240fe7a66aefce09e187c8e566"
+    },
+    {
+      "id": "DRAVEN_HEAVY_01",
+      "key": "b524636f12e6d3152118ce167a83a742ccb8a0e37d6bac9ec9043bc3dbe91a57"
+    },
+    {
+      "id": "DRAVEN_HEAVY_02",
+      "key": "1775ad329a98c0ba57bf66d3cd5749f002104e235e9a627226e5bd51ecdd5364"
+    },
+    {
+      "id": "DRAVEN_HEAVY_03",
+      "key": "5f9417e5d88338d0036121986f6f092e66e3df427cb77f0e41a97995dc315963"
+    },
+    {
+      "id": "DRAVEN_HEAVY_04",
+      "key": "2ded5b43d6f8ef53a90c125d8e3f164e41c34eda16e32e0e8d5ff4be17f2e2ab"
+    },
+    {
+      "id": "DRAVEN_HEAVY_05",
+      "key": "941c00cd8a7125caf4d91ec4559c319e27b4345c3c2cff71d4334a3e8afc755d"
+    },
+    {
+      "id": "DRAVEN_GRAB_01",
+      "key": "9d4c0fdb0eac6a7ac43172301db564a6ef907f1703e3fde176393ef27295ea49"
+    },
+    {
+      "id": "DRAVEN_GRAB_02",
+      "key": "ef68b76ff5dfced3b8a04ea3fbc4104ad785bc3ccfbac615cb9a8e178d86de5a"
+    },
+    {
+      "id": "DRAVEN_GRAB_03",
+      "key": "fc978bc4c86e712e982ad7d6cdbfa10c8264ad16812ed6ceb11bbcd6cdbd73df"
+    },
+    {
+      "id": "DRAVEN_HURT_01",
+      "key": "25d87222997eb7a599b440b0f7e8c089cd96922c878cb49a6dff0a80c20a5e40"
+    },
+    {
+      "id": "DRAVEN_HURT_02",
+      "key": "280fa6fdaffa39fcec98e66f6442db148853f5a4e398bda58be24390716a649c"
+    },
+    {
+      "id": "DRAVEN_HURT_03",
+      "key": "29714de9460aa701ebc5b696cccc408466cd684a49d6818237806ca9352abf3d"
+    },
+    {
+      "id": "DRAVEN_HURT_04",
+      "key": "cd55d57081b17068e34a24c9b0c569d707be8832a0d57421dc30c2623415acdb"
+    },
+    {
+      "id": "DRAVEN_HURT_05",
+      "key": "a2e09cea2c8e90b26732fe4e3a3d68c25c44b8d2651d0fd15e1a98b678098a19"
+    },
+    {
+      "id": "DRAVEN_HURT_06",
+      "key": "d6f0dceaa0830d46ed75bf3f57404b0fabe3d9464afd7a1e3837035a80b29653"
+    },
+    {
+      "id": "DRAVEN_LOW_01",
+      "key": "15a29f79ebe57928d495eff9a6426873408cfe91f12f26eff615c9484a26e0d1"
+    },
+    {
+      "id": "DRAVEN_LOW_02",
+      "key": "92374924e2e5c95a38235bf8a4adccc336d464dee8f971ee5acbd237d14673e7"
+    },
+    {
+      "id": "DRAVEN_LOW_03",
+      "key": "41c2bc7fa004162372e924bf186cc192d67347f86d4a0c774a1f90386b0f9bca"
+    },
+    {
+      "id": "DRAVEN_TAUNT_01",
+      "key": "07fcb9e938ca6e69aacc663f5ca72c778d2d748c1d0387c382ddd385c0d518a7"
+    },
+    {
+      "id": "DRAVEN_TAUNT_02",
+      "key": "6cd911f0c6320cc1ab7506c81345831f03696bdbb72d7e1a1a291bfab7f731a8"
+    },
+    {
+      "id": "DRAVEN_TAUNT_03",
+      "key": "4555395775f4e8221ddef94964774b6bfa0f4b9716dcc83123eed587525e627a"
+    },
+    {
+      "id": "DRAVEN_TAUNT_04",
+      "key": "d1a10c87c7553fc27c3e206b643b2ace6f7332b6522d6de850e1858686636455"
+    },
+    {
+      "id": "DRAVEN_TAUNT_05",
+      "key": "b1710bfa4c6b2fe2835641456326e71522b00f3d0174d71bcc890eb81c95fa26"
+    },
+    {
+      "id": "DRAVEN_ROUND_WIN_01",
+      "key": "09ff6d0f5ee08cc8cd24bf62414ebadd9c87f19aff672aa0ad0f6d94d0a70631"
+    },
+    {
+      "id": "DRAVEN_ROUND_WIN_02",
+      "key": "e5b09f72adeccaff643f8f86aa1f8b0b7be62a0f053465f7e93b2bd739f01eac"
+    },
+    {
+      "id": "DRAVEN_ROUND_WIN_03",
+      "key": "1a0517f08ab7e7876dc38db5262c15f0516ee22e92d613f407418a34eca5931a"
+    },
+    {
+      "id": "DRAVEN_KO_01",
+      "key": "6cf134ea6dffad6469e26e8d9257d244a948c81d0f67bb35adb68b118ca803dd"
+    },
+    {
+      "id": "DRAVEN_KO_02",
+      "key": "5dff2643976b68920944b483c9d0cae69f14873f6a8f5e46ea36a469632d94e4"
+    },
+    {
+      "id": "DRAVEN_KO_03",
+      "key": "70d80da6866bce8db011c2a2ccd53c3b530fe051e58fe7c6239dc12e63054bdf"
+    },
+    {
+      "id": "DRAVEN_SPECIALACTIVATION_01",
+      "key": "8c8f342159e0898a7b9b3e8311efcf7f896c12d083f5b4a7bf5e5f20046e49ff"
+    },
+    {
+      "id": "DRAVEN_SPECIALRELEASE_01",
+      "key": "3d7e7fd3b9b6dc9457b1ca4329b6448ac75e659fd18e1d2d5f0f1e88f6c45363"
+    },
+    {
+      "id": "DRAVEN_SPECIALCONTACT_01",
+      "key": "fda1256bebf31799bce03c4466ee36fb1407a3c34c0aea0e80edbbc9893b9c41"
+    },
+    {
+      "id": "DRAVEN_SPECIALIMPACT_01",
+      "key": "76e572f4b2b6bef50f88da8a22aa840a7146edb378fbc1a55e54eae7f1c8ef56"
+    },
+    {
+      "id": "DRAVEN_SPECIALALTERNATIVE_01",
+      "key": "6da777a672fcb5c53723f7c46b2d1475fb8f48181211bb608b38bdfb88f9f7e1"
+    },
+    {
+      "id": "DRAVEN_TAGIN_01",
+      "key": "72d88811f555b60fd8a6662acf02e3041f9a6e67f35fe2b146093c58cae9424c"
+    },
+    {
+      "id": "DRAVEN_TAGOUT_01",
+      "key": "ef374c3e83d4dc77880a0cde771f2cd349ebf0cd67971830f75154b955dec0e4"
+    },
+    {
+      "id": "DRAVEN_PARTNERINJURED_01",
+      "key": "284ba9048dd68e4b49eb0d3b723c627b99aa054beacaefbd4793627c43ac76b2"
+    },
+    {
+      "id": "DRAVEN_PARTNERKO_01",
+      "key": "6f75be8123f9c68596e0bef81a0598cdd63fbff889d81032093796d1bf9e13f6"
+    },
+    {
+      "id": "DRAVEN_TEAMVICTORY_01",
+      "key": "37699eab67bea9800fe49a34e4f82a6bef602f8d48ef37be424a57eb7ebd235f"
+    },
+    {
+      "id": "DRAVEN_FINALROUND_01",
+      "key": "79b2c71416f24c306b3017a85690fbcc168dc6ac384dc2f1757ce4d2003c50c1"
+    },
+    {
+      "id": "DRAVEN_PARTNERCRITICAL_01",
+      "key": "dd35680ed236133c6887a0c53c535736362a720367916e9ed06647dd341e2ad6"
+    },
+    {
+      "id": "DRAVEN_TAGCOMBOSTART_01",
+      "key": "ad3774773394c735672010c8b19f216491c6ab42bde5ed6f93e725ad4abb10e6"
+    },
+    {
+      "id": "DRAVEN_TAGCOMBOSUCCESS_01",
+      "key": "5319be3e15aa92305ec9e0a89eeb88c874a4467f82bcbeceeb2a6aa56ba904ff"
+    },
+    {
+      "id": "DRAVEN_TAGCOMBOFAIL_01",
+      "key": "a56f4f5a0d8d53425bd3cd9ee947dded184a4434f19861a0d26f4a163282ad2d"
+    },
+    {
+      "id": "DRAVEN_FINALSURVIVOR_01",
+      "key": "9ae781ee90194eebc440466b55bab1886c3e7a4cddb105c9e16887b67d66cd1a"
+    },
+    {
+      "id": "DRAVEN_TEAMDEFEAT_01",
+      "key": "8f08ff8337a438afcb7cc98a604fcb067447baaab8d048682f1e68ab9e383bca"
+    },
+    {
+      "id": "DRAVEN_MATCHPOINT_01",
+      "key": "748d353859abed6c5a6f4b019c2a57e37700c2f18873708cba8b0cb661609a30"
+    },
+    {
+      "id": "DRAVEN_MIRROR_01",
+      "key": "7d0ff9a47f0fb78c46467ac5333e176ebcd2c883207fd3e6f656804d365e6c57"
+    },
+    {
+      "id": "DRAVEN_ASSIST_01",
+      "key": "9e4362ee66da20b260931eb7fbbe3ca2e2c7c23ec55e7e5fe434112f3decd20c"
+    },
+    {
+      "id": "DRAVEN_BLOCK_01",
+      "key": "4473161973e587ed9a8b49bdec674c82fd194fdf780351770c6fed3d5c4e8fa6"
+    },
+    {
+      "id": "DRAVEN_DODGE_01",
+      "key": "4f9f6bd800419875581692577a69d8b8525627279e2b17a8855ecca567234242"
+    },
+    {
+      "id": "DRAVEN_COUNTER_01",
+      "key": "f5adf3258d94eaf72985376e104ae7e13c5267e9affee03d94f9e6cf0ef8d3d0"
+    },
+    {
+      "id": "DRAVEN_ULTIMATEACTIVATION_01",
+      "key": "b883ac811260f5b04b83b09519a1025a9857a1920a424eaa2e56ee04713424b4"
+    },
+    {
+      "id": "SHINRA_INTRO_01",
+      "key": "c1e4b585818231abd890bebf727d021cb3800ee78352b30417061edd3ec1a954"
+    },
+    {
+      "id": "SHINRA_INTRO_02",
+      "key": "e6eae7c0555d282c487e70be5edd7ce28265d91d11cd7fc2b63116dbb693a93e"
+    },
+    {
+      "id": "SHINRA_INTRO_03",
+      "key": "3323a7e942515bcc43a924213ca1ccd9569a02aa8511c45f24004fb114a6d530"
+    },
+    {
+      "id": "SHINRA_INTRO_04",
+      "key": "07212deaea32d6fb94fdae88464886c67bfb6fbdf99eb606ba046e95edfd2eab"
+    },
+    {
+      "id": "SHINRA_INTRO_05",
+      "key": "f7c35b6f296608adee9613064df9ea296e34d45aa16f02c1433a062744ed7770"
+    },
+    {
+      "id": "SHINRA_LIGHT_01",
+      "key": "72ef7227a1a2722a9f5056f8fbd2280849984e6eb8bc366e2b21da61c1dc52d1"
+    },
+    {
+      "id": "SHINRA_LIGHT_02",
+      "key": "26fc88bcae8e87906e1059a707523435affdc7436486f0f9e51d79f41567a006"
+    },
+    {
+      "id": "SHINRA_LIGHT_03",
+      "key": "439501e435c4f5ab642040f665784b22c44009e5ffdad42cd574bf304d4741f5"
+    },
+    {
+      "id": "SHINRA_LIGHT_04",
+      "key": "e3843c4f3538fa753806df7e3c807ce7fb4db30a9c3dc9844effeeb734603a09"
+    },
+    {
+      "id": "SHINRA_LIGHT_05",
+      "key": "857df062af377c4da155407499004891c0582c0454c99990ed116e57ce6b0290"
+    },
+    {
+      "id": "SHINRA_LIGHT_06",
+      "key": "1dd75a74473d6815818e6aae09c6b4f3f800866be78a977d67a5141379602b4d"
+    },
+    {
+      "id": "SHINRA_HEAVY_01",
+      "key": "cbe66ad23c6dd830a6298f11b866102ed28ff03f32ccfd1c966951e344c91a83"
+    },
+    {
+      "id": "SHINRA_HEAVY_02",
+      "key": "f6e1a9a7bfd7f8f615c44e300695ba640ad3f5c23881e1277c5e6717725f64e6"
+    },
+    {
+      "id": "SHINRA_HEAVY_03",
+      "key": "277803b4e4e11d47ce70e51be050f646cc37ec92c490454c554e0052bab6eef1"
+    },
+    {
+      "id": "SHINRA_HEAVY_04",
+      "key": "3014f57a10d0955bd51c1ce11e0808d9a04055e7434d683bc8d04aa8848730d8"
+    },
+    {
+      "id": "SHINRA_HEAVY_05",
+      "key": "87441d57102fb455ffc9fb83724b5d310399a86529f1747fec4b585a672c963e"
+    },
+    {
+      "id": "SHINRA_HURT_01",
+      "key": "b65b090ea137c58176df8da1c2d999c7c36b0712374e35b0b387403d346ac5d0"
+    },
+    {
+      "id": "SHINRA_HURT_02",
+      "key": "641df89e63096d84b22924443b352b0101c5c5758aaddea779052605050b7c75"
+    },
+    {
+      "id": "SHINRA_HURT_03",
+      "key": "fd39be880a17f27b8b81212cc32b277ce60e900f151ee72675ad9ecc1fc112e8"
+    },
+    {
+      "id": "SHINRA_HURT_04",
+      "key": "57ad50eaf02b89cf31efee579d9391a2e476886c2522764dbcda503cd34d51b1"
+    },
+    {
+      "id": "SHINRA_HURT_05",
+      "key": "0566c64847b29f299afd7220183ebd00c0af99bc83b13aba942f9b6f3265f68e"
+    },
+    {
+      "id": "SHINRA_HURT_06",
+      "key": "1238510b82f1e66e84bf145f301c6c6dd5981e7443f9f102beb8ca66051e4f5c"
+    },
+    {
+      "id": "SHINRA_LOW_01",
+      "key": "183b7df6fd011d9e98df2002c2061b8a20242900442a8f319164780281d8329f"
+    },
+    {
+      "id": "SHINRA_LOW_02",
+      "key": "db6bd47789f506c60b85c057db5af554a83bac07a7bf70fc256a210d975d4165"
+    },
+    {
+      "id": "SHINRA_LOW_03",
+      "key": "299a29f5a388f16cf63ac4fc0b13d5c1f33cd9cf5addc698ccf904556c7d8624"
+    },
+    {
+      "id": "SHINRA_TAUNT_01",
+      "key": "75d3c499f77ca3b5c6a6efd36eb018b7d43c154893666bfe21c86da0bd1cf52e"
+    },
+    {
+      "id": "SHINRA_TAUNT_02",
+      "key": "e5655f3ed619978440f46f3e446ff6d813a20888eee71fb36019c5f5773078d9"
+    },
+    {
+      "id": "SHINRA_TAUNT_03",
+      "key": "fd50a7d4621df87a15d7fcd5e25e61287cba171ea254cfad90fb5c83c999b7f9"
+    },
+    {
+      "id": "SHINRA_TAUNT_04",
+      "key": "6d8bee277669446e048102ab6e30c0ad1c97bdf0e8e28c6da404537ee4d01e70"
+    },
+    {
+      "id": "SHINRA_TAUNT_05",
+      "key": "989dc383b351db1be5422f25941fc75f6ad35de973aa67b464c7b2fe858e0a57"
+    },
+    {
+      "id": "SHINRA_ROUND_WIN_01",
+      "key": "0a15b17a23b9fb0537f893f0d4bba16e66ddc12dcaa8274e04eec9ecda8147c3"
+    },
+    {
+      "id": "SHINRA_ROUND_WIN_02",
+      "key": "d8116062d21a9c191df9069d8fcb05de84ecf49038159a3821ac3b0cb67a95f0"
+    },
+    {
+      "id": "SHINRA_ROUND_WIN_03",
+      "key": "90bd59e44ab378dabd5519903fcc3f67611004de8ff2692fc2655b6071a88c80"
+    },
+    {
+      "id": "SHINRA_KO_01",
+      "key": "f1ca872e4c4410bc2d60f2d539a58a20f100205f472d1ce04bc82094044a6611"
+    },
+    {
+      "id": "SHINRA_KO_02",
+      "key": "d65cd9803a596e07187291cfcdca457b6ef38af7cad17598c8774b0a850de04e"
+    },
+    {
+      "id": "SHINRA_KO_03",
+      "key": "fa42e22127d5d0516209658f5c2f8356cbe8838bff313040aed1106069ac572c"
+    },
+    {
+      "id": "SHINRA_SPECIALACTIVATION_01",
+      "key": "203325bf5616facaf091215f48c7f787afb86a91612511a19da4b66ba2970cb7"
+    },
+    {
+      "id": "SHINRA_SPECIALRELEASE_01",
+      "key": "5005c574c4d61a8556c106698659e34c4eaeb551af8135de47c9c2573ef4db65"
+    },
+    {
+      "id": "SHINRA_SPECIALCONTACT_01",
+      "key": "43c6ad96c923df544a89f645893a79609bda5535762addc6cbab37b6c8c94b9e"
+    },
+    {
+      "id": "SHINRA_SPECIALIMPACT_01",
+      "key": "0e0a471a8a49d9bf68ad4da12af12267a01b8c8ace406e6e599953d4d0eb79eb"
+    },
+    {
+      "id": "SHINRA_SPECIALALTERNATIVE_01",
+      "key": "bff0c793e6cdf23b5c196f52a4d7e67bb9572c1c7929eac3f65b3e42997e06da"
+    },
+    {
+      "id": "SHINRA_TAGIN_01",
+      "key": "e88a875ff6a9dbf6565057e9cbedbd69e8eeda278cb0f5095a1c0b55d8480b51"
+    },
+    {
+      "id": "SHINRA_TAGOUT_01",
+      "key": "fe276158c41dfd234b6de78a32f62ff2d3dc03a0907ef05b98346b36a24539cd"
+    },
+    {
+      "id": "SHINRA_PARTNERINJURED_01",
+      "key": "d24285d4a688b837dbe4fa33191402f5bd8d3ac6896da84beae8b366a10ecb0e"
+    },
+    {
+      "id": "SHINRA_PARTNERKO_01",
+      "key": "dbb47c75b653b770fbbd95514ed50ef7ce54c92a39494897e9b7c36fb0de2853"
+    },
+    {
+      "id": "SHINRA_TEAMVICTORY_01",
+      "key": "f13e8df1269c136659eff3f98ca07a47aa202b4a3eee21663d14dae81f68decb"
+    },
+    {
+      "id": "SHINRA_FINALROUND_01",
+      "key": "74c30b92c03d5deaf4bdd509ce1e5ce6547bda5b1695184c6623cf4653a0d9e6"
+    },
+    {
+      "id": "SHINRA_PARTNERCRITICAL_01",
+      "key": "72df27f98ab0ace919f02a03892255803e6308828769d31efb1850ed1b38b32a"
+    },
+    {
+      "id": "SHINRA_TAGCOMBOSTART_01",
+      "key": "68561e4acd6f017ef7e210b6f931ca5d634e0ca3f36010a3f908049a974a3115"
+    },
+    {
+      "id": "SHINRA_TAGCOMBOSUCCESS_01",
+      "key": "943605cbb09208f4f7f982eb9aa7eeb08d519596a41128d157dd29165688955a"
+    },
+    {
+      "id": "SHINRA_TAGCOMBOFAIL_01",
+      "key": "ff2f768118f809582c007eeb083270cb9e921695509bd0859b7031555cfb763a"
+    },
+    {
+      "id": "SHINRA_FINALSURVIVOR_01",
+      "key": "e8c2b78896c187991dc6798e49f6262a0eb3869ec720b78f85962ea33d155b46"
+    },
+    {
+      "id": "SHINRA_TEAMDEFEAT_01",
+      "key": "5515c0bc4166b40ac31e282903d9840fada3247d0661c5b6828f2b43fb7ab672"
+    },
+    {
+      "id": "SHINRA_MATCHPOINT_01",
+      "key": "e92ef3dd346c498ac0bf407aec04f0e2d6e5f2230b7ad0fa131f44ae79d9367e"
+    },
+    {
+      "id": "SHINRA_MIRROR_01",
+      "key": "4e7ac5a351f9f94a64e580746355c896e0746e9640166774d066158c6d8c31f2"
+    },
+    {
+      "id": "SHINRA_ASSIST_01",
+      "key": "31142c1bf32d51599cc226a72d2b132e0bb6d935d83cb4ae321783c8372b0bdf"
+    },
+    {
+      "id": "SHINRA_GRAB_01",
+      "key": "ff4fb2e099066b6a851523f977567705245f4eb6a41cebd1bdff03d53b8ebf99"
+    },
+    {
+      "id": "SHINRA_BLOCK_01",
+      "key": "a8eb24ac49d87f84bcab1767efdf4987785e3e28f2249db02ae7617a6f9df409"
+    },
+    {
+      "id": "SHINRA_DODGE_01",
+      "key": "b5b48296bb2b9d8fbbf89362e4a763e2f59c0560f51f61a7a96846a53a388d27"
+    },
+    {
+      "id": "SHINRA_COUNTER_01",
+      "key": "4d618d17f445548c19fb7ed2f5c937d8203b9e748c0ad5e587575b2f8cbd6d31"
+    },
+    {
+      "id": "SHINRA_ULTIMATEACTIVATION_01",
+      "key": "aa2e6a9ebacccc959e3ad9e7f1beef0344c7cbc4d5993b390684e16854032503"
+    },
+    {
+      "id": "AEGIS_INTRO_01",
+      "key": "75dee7adf71f9302969d18b777725aa6d887683350c993ff40aee802902cde46"
+    },
+    {
+      "id": "AEGIS_INTRO_02",
+      "key": "4f2a31244bb2d155b5c4d4ac1122b9f1fc9f8cb0245dea2dbf42d14847821154"
+    },
+    {
+      "id": "AEGIS_INTRO_03",
+      "key": "1f77bc187d0ebc48a6491376f323bee09e4c33cf94a025c3139add9471409826"
+    },
+    {
+      "id": "AEGIS_INTRO_04",
+      "key": "9ceae236a3ae14ee7289394312c43778c1812ec25c464c6f638f67f3ec4552f7"
+    },
+    {
+      "id": "AEGIS_INTRO_05",
+      "key": "8657871971732744d59d5654b47b9046a41a5961aea1f5301f521b37087497ad"
+    },
+    {
+      "id": "AEGIS_LIGHT_01",
+      "key": "914520535a1deb60fba9e127d76e68fd0d21b315754b7eec2123c193082b08d3"
+    },
+    {
+      "id": "AEGIS_LIGHT_02",
+      "key": "2a7b16c3b407832db525b7d5d7dc68f3cc54713fb7d05e4c92a9ebefe4afedf9"
+    },
+    {
+      "id": "AEGIS_LIGHT_03",
+      "key": "b9ef6a26440c034f2d2245a819492d323a15b8ea54cb649ac2d7df8d430d8167"
+    },
+    {
+      "id": "AEGIS_LIGHT_04",
+      "key": "c579b06e68dbd934d5c77b6a2d53803a6975a679825264855717e354fa766f37"
+    },
+    {
+      "id": "AEGIS_LIGHT_05",
+      "key": "82c2d521444bca75160877a69d110cc960053141ad5a9bd64bcafa97b2a02eda"
+    },
+    {
+      "id": "AEGIS_LIGHT_06",
+      "key": "240a1306f1a0b01cda719c5d2bba3590942ae83c2e26c862205920c424f19970"
+    },
+    {
+      "id": "AEGIS_HEAVY_01",
+      "key": "540c1a6800a6d7b22ec5ee52ca6ddbcb5529631bb51808f0360820699d8301be"
+    },
+    {
+      "id": "AEGIS_HEAVY_02",
+      "key": "41e3019d423dcaab4d56eeb36307aeb0b7c0957af92e4663494faeb70ab296a8"
+    },
+    {
+      "id": "AEGIS_HEAVY_03",
+      "key": "9b19f69f31a5b90ce1d0172fd7d99a578427f21464971a739db17e4c541359b4"
+    },
+    {
+      "id": "AEGIS_HEAVY_04",
+      "key": "45b6fcd08737a7241bd88109c71de6e87da7ec36857451a99fcb3e07e9b55cfa"
+    },
+    {
+      "id": "AEGIS_HEAVY_05",
+      "key": "4fa64514e1ba57dfa5c614cc350731b5c1c29549542a276b3c32e51b5184a674"
+    },
+    {
+      "id": "AEGIS_BLOCK_01",
+      "key": "457035223527d6f29d5e6cf2f979a1a2b5a6377c19517fbe41ec14d4a0e43551"
+    },
+    {
+      "id": "AEGIS_BLOCK_02",
+      "key": "6d9692392c8d485141b541a1e50a3d1791fdb48e0a078e9ad47e19915e6b3cd4"
+    },
+    {
+      "id": "AEGIS_BLOCK_03",
+      "key": "00ca27abd320df11b7434eec1ec1b9b84cebc896412f8c9ca1a46072485527f5"
+    },
+    {
+      "id": "AEGIS_HURT_01",
+      "key": "7fe73c0ff6bd1444cffb99faab70bee740f17b9b822b416654f5e01c7513866f"
+    },
+    {
+      "id": "AEGIS_HURT_02",
+      "key": "ed77997723a7eb0d480bd16404c8acf2d301c9c9b2a6a085fe157deedca51176"
+    },
+    {
+      "id": "AEGIS_HURT_03",
+      "key": "bedac29c2a98c2466b89f423fdb005fecfa566287c96369f0c4cfeaec9ece980"
+    },
+    {
+      "id": "AEGIS_HURT_04",
+      "key": "5b4e3f29e637ec670df0ca9de8672d0e252c877a97676d363022b082483034d6"
+    },
+    {
+      "id": "AEGIS_HURT_05",
+      "key": "73cf785af574741637c436dc013165781a575f02bdd61c5e8f55133c87f39bb5"
+    },
+    {
+      "id": "AEGIS_HURT_06",
+      "key": "72618cc4b1ce5136ce3214601d98e3f77317f33278e8a6d25793f0ef74ab9589"
+    },
+    {
+      "id": "AEGIS_LOW_01",
+      "key": "f423d6f7255db7418008ab86643def71aba11b61c0353774fc80854c486e7d87"
+    },
+    {
+      "id": "AEGIS_LOW_02",
+      "key": "59af763afc5de9fae6080477957da93cecdc8fb761d6adf0af4d2a32d3167e75"
+    },
+    {
+      "id": "AEGIS_LOW_03",
+      "key": "9982ff008b30c6530dba95b6dc6f12006d4aa11fc94480baaca71796bc4a2297"
+    },
+    {
+      "id": "AEGIS_TAUNT_01",
+      "key": "80f6d0f516948b908c1c3e7a8ffe37c52018844be528ea2bc92ff2991ecf8312"
+    },
+    {
+      "id": "AEGIS_TAUNT_02",
+      "key": "4faa335bfdf02cac188e2b6541df92e0f8c8c17ddb4ce32fb2562adca8a3d49d"
+    },
+    {
+      "id": "AEGIS_TAUNT_03",
+      "key": "d19606d21cfb1880f26bcc642007815dea833201cdf91ad1a955e12c72245f72"
+    },
+    {
+      "id": "AEGIS_TAUNT_04",
+      "key": "90bf2248eff4a993235a504a0fc3caf86c12a91cf8b9a59a24dbf8ce247e0d99"
+    },
+    {
+      "id": "AEGIS_TAUNT_05",
+      "key": "56d20639289275531d52306ba939ff54ecdf70a5c2ea06f8485aaac2105714f3"
+    },
+    {
+      "id": "AEGIS_ROUND_WIN_01",
+      "key": "bba074f110f6c4e7964c189d2706e5509bfa00a1f7aea177122073fda8754225"
+    },
+    {
+      "id": "AEGIS_ROUND_WIN_02",
+      "key": "9e323dda810478018495aed36b4948d7768457f2cdb6b7c9eaccba0380447c0e"
+    },
+    {
+      "id": "AEGIS_ROUND_WIN_03",
+      "key": "31c5c6db0cd000c2be7ab9cc00467d19943eaff895f5c45d6eac06d23c91390e"
+    },
+    {
+      "id": "AEGIS_KO_01",
+      "key": "6650ef7eb645b6e51f28da15260ad3728fe23761fd2137c4c20d5e31719f200f"
+    },
+    {
+      "id": "AEGIS_KO_02",
+      "key": "1e6d8b8ffd4f693df56d0ef481804e34a29d0352249a69602db238e1466b13f0"
+    },
+    {
+      "id": "AEGIS_KO_03",
+      "key": "e2223728dbb91e2f4ffd4b3c2b802e2bab025f6bee861559105d82abfad5f42e"
+    },
+    {
+      "id": "AEGIS_SPECIALACTIVATION_01",
+      "key": "f6da9ca936b639601a3f9ee1d0f9935116fe19152b282000bfa7e52b95d7b6ad"
+    },
+    {
+      "id": "AEGIS_SPECIALRELEASE_01",
+      "key": "e6c67e6053f1dfdd3c10367696751b351e892caa1b580f7690d64fbc57ef4223"
+    },
+    {
+      "id": "AEGIS_SPECIALIMPACT_01",
+      "key": "947992ff24d1a3ca3fcd778cc0b7d8923cdae5b208b1e601f1055ea94b4d8830"
+    },
+    {
+      "id": "AEGIS_SPECIALALTERNATIVE_01",
+      "key": "90d150b48acbe027f271981c1310bb97cc53a0a310bc1eed6d4e61e3db59bddd"
+    },
+    {
+      "id": "AEGIS_TAGIN_01",
+      "key": "04c86b71208fba9964b1062fd3f48bb632c5a5ec32810e5d3e6ac1ad22f406da"
+    },
+    {
+      "id": "AEGIS_TAGOUT_01",
+      "key": "8c9b1cad485a0b536d62c46c3a5720ca4232a12cee2d546d014a962bc60c8c1d"
+    },
+    {
+      "id": "AEGIS_PARTNERINJURED_01",
+      "key": "f801a9e8bfd854cf62d6f978923b68d424e0eb15950e247ea4f52966d08d19ad"
+    },
+    {
+      "id": "AEGIS_PARTNERKO_01",
+      "key": "332f36ada01e11b20d215f441f55f927ab15f5a51b84fc4e11f7d625099f1e28"
+    },
+    {
+      "id": "AEGIS_TEAMVICTORY_01",
+      "key": "1756380cd58247758aadffee67774927aa3b381ba8dcdc961c50ebd2d23f92b4"
+    },
+    {
+      "id": "AEGIS_FINALROUND_01",
+      "key": "394ac2a91d04fe6baba229701f0f341191405706d77f301ddd217dcfd10b02cf"
+    },
+    {
+      "id": "AEGIS_PARTNERCRITICAL_01",
+      "key": "09884ecb7d36c219e545f3dc7bdada3928de709824b99eda2633f523df3dec9f"
+    },
+    {
+      "id": "AEGIS_TAGCOMBOSTART_01",
+      "key": "fd12625535b970c57fa62a8c23fed1b1bf1ce251ea4383fc365d87e83e42bbdd"
+    },
+    {
+      "id": "AEGIS_TAGCOMBOSUCCESS_01",
+      "key": "6c84cb1bc9e328176798166255fdb662c42415185672cbd025968c86f54a35d5"
+    },
+    {
+      "id": "AEGIS_TAGCOMBOFAIL_01",
+      "key": "69434cb76b5e56cde3096f6d4d54818677c7d9593380c4f8ccaf6414292dfbf9"
+    },
+    {
+      "id": "AEGIS_FINALSURVIVOR_01",
+      "key": "79d6cba0601873fc186ad5d497ff83af42aa60ddca5af3fca9e963fcad3fdb81"
+    },
+    {
+      "id": "AEGIS_TEAMDEFEAT_01",
+      "key": "342ba9cd05ec382a768ab7146963c93a768ccc44f1f029c2d1d4671e2f7936be"
+    },
+    {
+      "id": "AEGIS_MATCHPOINT_01",
+      "key": "3215df7fac64e80dde61d50394c143d8a8228a4149fced43b61563eac1272354"
+    },
+    {
+      "id": "AEGIS_MIRROR_01",
+      "key": "bfabc5c5e1eaed15cd6370b6a952cc4de9409f59d76445b988375854a0ea3fe4"
+    },
+    {
+      "id": "AEGIS_ASSIST_01",
+      "key": "82ba9926dfa4fb44c377b3742ea0d5c1e5b740d5bf7928ce9d8f3b416b9d2365"
+    },
+    {
+      "id": "AEGIS_GRAB_01",
+      "key": "65376f5a542c6c059bb9760d8c5588e5e57104d21459dba86ff5477078ff7b04"
+    },
+    {
+      "id": "AEGIS_DODGE_01",
+      "key": "3c55b43a0069475024277356de813e2cf6f878a92f6bbcb12797f46f78979a9c"
+    },
+    {
+      "id": "AEGIS_COUNTER_01",
+      "key": "0c7d2e2b3531e71dd3aee34084002dc91441aacc377c554d35bcec63bdb5fa64"
+    },
+    {
+      "id": "AEGIS_ULTIMATEACTIVATION_01",
+      "key": "feb0721f73a38c86d4bdf4ee48a79c7a2abcf7d251fc6253a55d2d6ee2c76e96"
+    },
+    {
+      "id": "JADE_INTRO_01",
+      "key": "ca87f95ca0a905d95b8cf248c2e833138238849655577366ce1fd6f697a00e5e"
+    },
+    {
+      "id": "JADE_INTRO_02",
+      "key": "1f2c3119a3e4f28a87c603c7853586dbfcd48f99ed8486210dd086e89792d299"
+    },
+    {
+      "id": "JADE_INTRO_03",
+      "key": "de9e5d4c2f64b7520dc5058cd3359b4f306d16b4a81ea3aa51a597f0f6960616"
+    },
+    {
+      "id": "JADE_INTRO_04",
+      "key": "2042b46174a3036a3c7320b9e39b420b6f91f80cf11fd94c582dd9a5ff119126"
+    },
+    {
+      "id": "JADE_INTRO_05",
+      "key": "3da0964804abb883897624c2f6f678ab44f0625817a336c1577ffcfd5a4f75f4"
+    },
+    {
+      "id": "JADE_LIGHT_01",
+      "key": "19e23beb1ced40515c46411378464f4a5d667764050c0516374ce806bf520572"
+    },
+    {
+      "id": "JADE_LIGHT_02",
+      "key": "464d207bf73fcea6d7d1cd6fa174dad9a43dde236ea7707954c6de81971846e8"
+    },
+    {
+      "id": "JADE_LIGHT_03",
+      "key": "8834d0100e45fcfdc01be06a2eea68ff7ba3563f1d40d30964e2c1a7e04d0cb9"
+    },
+    {
+      "id": "JADE_LIGHT_04",
+      "key": "b811240f00aa9a415a504ec0da6ec2fe150e5bf584ac43e0fbd2280f85230a21"
+    },
+    {
+      "id": "JADE_LIGHT_05",
+      "key": "efdb5072a0bc1cd79e7965af6315c714a251b2e9ffe69006a4b5c7913ed1bf7f"
+    },
+    {
+      "id": "JADE_LIGHT_06",
+      "key": "5f3915e36cd74dfbcafc91b122446c68d96933e62ce8069e23b47ff38d0153ab"
+    },
+    {
+      "id": "JADE_HEAVY_01",
+      "key": "7a12709ba3b45d4c4536060bf8bc32d3d9c7d2fc78381f51cb7c3ab04fa84000"
+    },
+    {
+      "id": "JADE_HEAVY_02",
+      "key": "c538cfda9cde68c05e4e2937ac7c12f03d5c03ccffbf7d35949d21de8085737f"
+    },
+    {
+      "id": "JADE_HEAVY_03",
+      "key": "1e7d3c92b2ef97725d5c0a2423c2f0b8bea96a8afd418aea866732789d325cb7"
+    },
+    {
+      "id": "JADE_HEAVY_04",
+      "key": "4d6748164bf89caef1366836eaa852cdf84abbf5845ff73907243cd0819f6747"
+    },
+    {
+      "id": "JADE_HEAVY_05",
+      "key": "dae82ef8f99485e36772f3eef120499e89dda7587f3e61c1b83c4fd8c8dfbac7"
+    },
+    {
+      "id": "JADE_DODGE_01",
+      "key": "044535bce6eaf6fa0b62e0eab4139f2b9811cf80c8ec23940d88dff416b08e85"
+    },
+    {
+      "id": "JADE_DODGE_02",
+      "key": "f15cf4ca0fae413f1659e1d550c4d0644210c601208eedbe1ce9e1c4e3c6ff69"
+    },
+    {
+      "id": "JADE_DODGE_03",
+      "key": "3f85e87fd6270db2c47c0c28609d96b638945d245ae450da62d881a22be1fb4d"
+    },
+    {
+      "id": "JADE_HURT_01",
+      "key": "7367dc871c014cca96878d7466294480e359808d97ef3b571de4bd61285daf34"
+    },
+    {
+      "id": "JADE_HURT_02",
+      "key": "a3309c2831f5e14325bc545c986f701ccac5918eb4ad0fe7cb3e36f004d7db90"
+    },
+    {
+      "id": "JADE_HURT_03",
+      "key": "c758996dd6018b7cdd1960dabbc186544fce75e11ff54e400dbc9e9a15e95a7f"
+    },
+    {
+      "id": "JADE_HURT_04",
+      "key": "5b0e04f5e1db074326bffa1449fa9acf06f2582cd9fc2160a1458ae2fc3fb4ae"
+    },
+    {
+      "id": "JADE_HURT_05",
+      "key": "0f8fc063782ff34213dfa381275e94433ff056aae6ba810585ea5bfafbad30ce"
+    },
+    {
+      "id": "JADE_HURT_06",
+      "key": "68ef0772cdabb82f0a0407a425466cf801d627eee0d329f44c59e4a85b0da9a1"
+    },
+    {
+      "id": "JADE_LOW_01",
+      "key": "c150481eb69022cce0e271bab139b3bea90da8be53b7990411ea9dd36d3525cc"
+    },
+    {
+      "id": "JADE_LOW_02",
+      "key": "96dae2ebe56bff763fb804991904bbdb7d873be3ddb4316b6b3e5039702f0a4b"
+    },
+    {
+      "id": "JADE_LOW_03",
+      "key": "3f52504a969c17a5f0d671117d64d566c0868c806baa4f908b01586def011139"
+    },
+    {
+      "id": "JADE_TAUNT_01",
+      "key": "4affba4f29a95aabe85923c4251285d0a550fc8afb66b2f82ac3d4d6d1ca2f11"
+    },
+    {
+      "id": "JADE_TAUNT_02",
+      "key": "85cf51f67d79fdc379cfd465d76b052981eed29de19e0357c53bf6e265f3c187"
+    },
+    {
+      "id": "JADE_TAUNT_03",
+      "key": "4937fd318881f5001d5c1729a7a003050d0d99368a76cb08b0918cf561c50d49"
+    },
+    {
+      "id": "JADE_TAUNT_04",
+      "key": "ccdf65d7c8f9e0cbbe5e637400d469274e57c83c820f68de1c34b0b22e0e488c"
+    },
+    {
+      "id": "JADE_TAUNT_05",
+      "key": "d8425d07f4198dfd46e3efb94ac1886705ad5695166579a164de9cf978d9ab62"
+    },
+    {
+      "id": "JADE_ROUND_WIN_01",
+      "key": "047f66667307fa6f641b7079e7707bb4dcf08fbcc5469c04c7d272e4b63ad55d"
+    },
+    {
+      "id": "JADE_ROUND_WIN_02",
+      "key": "e90cec083dd402c30030ecd813e1011a06f40b2d1adb387a5d9814d368fdf9ea"
+    },
+    {
+      "id": "JADE_ROUND_WIN_03",
+      "key": "d039725a580f0befea67cde4587633d6490017216a6a52ea837f2f206c4fd9dc"
+    },
+    {
+      "id": "JADE_KO_01",
+      "key": "0988466d781c2225f9f909106c076487681263f407dfa1d9caba610b4f6a849a"
+    },
+    {
+      "id": "JADE_KO_02",
+      "key": "bbe3510cffee55e6a8499a65ef36c67b7945b9a3617fa1d4783e69d3e65d4df5"
+    },
+    {
+      "id": "JADE_KO_03",
+      "key": "61a99a8696c8d4c0720ade5856b8d81caf73a97c2b9445ba56f957a1a1989b5b"
+    },
+    {
+      "id": "JADE_SPECIALACTIVATION_01",
+      "key": "c1e1e0a3f261a3530b996ddc10327ee6d7d7750df1fbd8c4ad672dc1605b2562"
+    },
+    {
+      "id": "JADE_SPECIALRELEASE_01",
+      "key": "de42b34dc8d318c7f749b9ba8b426165b875f75aeb66233b02fb01e15af57d37"
+    },
+    {
+      "id": "JADE_SPECIALCONTACT_01",
+      "key": "531217bd843af95a274f2a46d6d1c59bd84b197df40b4f09ab4f1d72a1709c31"
+    },
+    {
+      "id": "JADE_SPECIALIMPACT_01",
+      "key": "de99bf8e8fd4445f5130db1a0127ae3245d080dfdebba2d5ab457df8d45a9d59"
+    },
+    {
+      "id": "JADE_SPECIALALTERNATIVE_01",
+      "key": "e16531331e3fc41e22f5b5fcd3bf87b8b83af66e99febac64655a63c1885301a"
+    },
+    {
+      "id": "JADE_TAGIN_01",
+      "key": "2be33a3896dad44939beabd308bfdfcde5be111281789ae54f8cc6349f739d44"
+    },
+    {
+      "id": "JADE_TAGOUT_01",
+      "key": "f40f637c3cdb6c1865a4474b9ad9ad19657eff0b17c61e26550df661487d7e56"
+    },
+    {
+      "id": "JADE_PARTNERINJURED_01",
+      "key": "bd46a55e03e58e44afafba1e5a028c2f513664ab7dca8b0d4590e0211c8461ee"
+    },
+    {
+      "id": "JADE_PARTNERKO_01",
+      "key": "29915a625677e5bd6cd8f07b1baf587ca1a9b32089b89f58a24382f41d531d34"
+    },
+    {
+      "id": "JADE_TEAMVICTORY_01",
+      "key": "d2007b693b6177df6ad81986c43a9a75085f469e310538c0cd3c45d1df1781a8"
+    },
+    {
+      "id": "JADE_FINALROUND_01",
+      "key": "e92e601b492dd6c948f439c2c8b94d94d6666cde89e3b10fccea64ccc15ba722"
+    },
+    {
+      "id": "JADE_PARTNERCRITICAL_01",
+      "key": "80b5e704bce9fac715b67bcd4e5bec2ed0bd651403aa2901f6d6c53d60505a51"
+    },
+    {
+      "id": "JADE_TAGCOMBOSTART_01",
+      "key": "cf7b2c3a0197e284b43cddcb0fdf5e4850f1f2ecf1c81858b164826c8f7fd5de"
+    },
+    {
+      "id": "JADE_TAGCOMBOSUCCESS_01",
+      "key": "b7d1d3fce46faef9a88978baccc367ba4030979eb42a4283c92ea3031b8854d9"
+    },
+    {
+      "id": "JADE_TAGCOMBOFAIL_01",
+      "key": "2ebc259a6163cb312c7aa50d872b0b1ad7f428bc228308decd008e5e0fbd99e3"
+    },
+    {
+      "id": "JADE_FINALSURVIVOR_01",
+      "key": "bf2d16a50da04f9fcdf8b281521d19013df910ef433808bcdfe6112fe5866c45"
+    },
+    {
+      "id": "JADE_TEAMDEFEAT_01",
+      "key": "65f2e0f5cfe7390f120a7fc0a626fb72279cd697510cc77173eaaa686eba81b8"
+    },
+    {
+      "id": "JADE_MATCHPOINT_01",
+      "key": "3cee6076b6b0f1467055858896fda623df0f551999411b7c4a4cdc7dbaa574c4"
+    },
+    {
+      "id": "JADE_MIRROR_01",
+      "key": "0f3560a7c50a28afe46cfb5746e043bc0cf4d412ea839ea54f233fc770725568"
+    },
+    {
+      "id": "JADE_ASSIST_01",
+      "key": "631a55113256e4d77ca1ffa3c03e41992cfff6e4c75f98630c5a5fe9c3d617af"
+    },
+    {
+      "id": "JADE_GRAB_01",
+      "key": "eaf503af2a698a89886fcc0392389c2e04b32e438fb9ef04fd55c91190586b41"
+    },
+    {
+      "id": "JADE_BLOCK_01",
+      "key": "9d3f9c8e7a863be0391c8a0b9fb3296c747e7e05bee7652f676adedc8af38051"
+    },
+    {
+      "id": "JADE_COUNTER_01",
+      "key": "68d0751bf9be2e864f042eebc3c4a106da0e85f2d3c39f47bb2eede9a4817893"
+    },
+    {
+      "id": "JADE_ULTIMATEACTIVATION_01",
+      "key": "f717ab01ce61f38283b87e605c0535152b5271cb347dcd7876d0a7b6382f5f28"
+    },
+    {
+      "id": "GORATH_INTRO_01",
+      "key": "f91d4b95adcd65f80f8c2c6df244a5af963569bb629e11a98b8a01d0a0798dfa"
+    },
+    {
+      "id": "GORATH_INTRO_02",
+      "key": "b5d884fcb03d60e98a38ee00e8cf01d63ab942a38c3cf225e060a053898c1e8d"
+    },
+    {
+      "id": "GORATH_INTRO_03",
+      "key": "c0a3c40445279973519c413a47b0f7076d3bb03b071ec8bd45c1c8895c9baa78"
+    },
+    {
+      "id": "GORATH_INTRO_04",
+      "key": "9b3012e52c478cc8713e390afe701a737916b6321f95a977a2a5cb383fe334c7"
+    },
+    {
+      "id": "GORATH_INTRO_05",
+      "key": "70483de34cae31bca9551a766f37ad91dc5920dd44188f3b088e358523c081ad"
+    },
+    {
+      "id": "GORATH_LIGHT_01",
+      "key": "865070d3c9b20d2cc06db078add47c7500f6855fac74a9f5ca62f4f896e2c8c5"
+    },
+    {
+      "id": "GORATH_LIGHT_02",
+      "key": "6ac8854fe30c628f56284455fa054b2060ead1f91189e826613987330a968efd"
+    },
+    {
+      "id": "GORATH_LIGHT_03",
+      "key": "a6fefc3969ddd6ed07fd736c509a9086c88f4b49ebdeed7d3efbf7820a5a0df3"
+    },
+    {
+      "id": "GORATH_LIGHT_04",
+      "key": "ec9d8f06bd5bb55f1ffd1dfae55bd030f8d9b4b0bde9c3ab8dc7f8a799762c20"
+    },
+    {
+      "id": "GORATH_LIGHT_05",
+      "key": "c476b65379d8be26957299b6f98cb5834e27f758c21f36fd1e7028db7da72d80"
+    },
+    {
+      "id": "GORATH_LIGHT_06",
+      "key": "3e8721b2a9b90c3fba936c5e0ba714fcddc84633bdc1c7c8cda39eca60791415"
+    },
+    {
+      "id": "GORATH_HEAVY_01",
+      "key": "d59e9d5701e20195e25f75bdc7be002d562cdae5e2e1963c00569ff4505d448e"
+    },
+    {
+      "id": "GORATH_HEAVY_02",
+      "key": "31d42824805511f05cf16f95e271b5900d47a784a7194fae75a8c3fc996f7d37"
+    },
+    {
+      "id": "GORATH_HEAVY_03",
+      "key": "a8d283d6162d3abd43dc5d44b1d4fbf23598774fbdc69b54424ed96a133b333c"
+    },
+    {
+      "id": "GORATH_HEAVY_04",
+      "key": "fdd068cac0fd7af3c60a68aca1ef997b693d5476d30bd9682f2b3c37a33decb7"
+    },
+    {
+      "id": "GORATH_HEAVY_05",
+      "key": "5426f212cfcb612c2ed0bb9aaabcdcb9357c1ba55947ddeca2f80c419e7d6bbc"
+    },
+    {
+      "id": "GORATH_GRAB_01",
+      "key": "42a2e8f4cc7a187ab143963c2b9b6a35e45740ed26ce7d8413f02b15985d8e22"
+    },
+    {
+      "id": "GORATH_GRAB_02",
+      "key": "a07f9f8c1cf43f0c7a666e345920c42d5a9b34bd8ed02f9dd022067baf6a4f31"
+    },
+    {
+      "id": "GORATH_GRAB_03",
+      "key": "94905c12ec6bc42f3a1b7f82b499a5892048e2e3cee468b470d9f843784d20ec"
+    },
+    {
+      "id": "GORATH_HURT_01",
+      "key": "8c2a6b3f530ce9af0e27aac3d941be2abbac6a798d55d11e76f4ce97b9a30c26"
+    },
+    {
+      "id": "GORATH_HURT_02",
+      "key": "bbb2789f6603fd83ecde7181d00de6cab6dbb0cc5f6fe5406253154cbd22a24b"
+    },
+    {
+      "id": "GORATH_HURT_03",
+      "key": "4e6b9e5226e5333fd5f7820743f12dbc82709a6c8986bc0941a182949ecd4218"
+    },
+    {
+      "id": "GORATH_HURT_04",
+      "key": "9158621690c2acfa672907e7a0c1e418dd0b26efd31b6c8c9ded8399ea17fd41"
+    },
+    {
+      "id": "GORATH_HURT_05",
+      "key": "2566b300d2d3d32e2d6a8557ac5032795eb18a1fb44a0827a33d427703f79e6a"
+    },
+    {
+      "id": "GORATH_HURT_06",
+      "key": "4c11d75331b59cb1286cd8031141421b76c35bad9cba02fe4d5a5675c4f8ff70"
+    },
+    {
+      "id": "GORATH_LOW_01",
+      "key": "4a2e387480008cac7b328e5e5c7d8c9c40c2194b1b174257a83753e004959e48"
+    },
+    {
+      "id": "GORATH_LOW_02",
+      "key": "2faa8a244a593e32edb849c922a960f8c1cdee5577e4cf7e4742e8fe1c60421b"
+    },
+    {
+      "id": "GORATH_LOW_03",
+      "key": "0839564bca5ef4aaa41081c9cdaac71a3ed18f42ef44218d4ec1cb1f5f68c5e4"
+    },
+    {
+      "id": "GORATH_TAUNT_01",
+      "key": "2d81c594d436b48226a58915b94d906c622cf8070b978c33d857455e9f7a93c1"
+    },
+    {
+      "id": "GORATH_TAUNT_02",
+      "key": "43eecb7fa31fa020087ed5b297164e3a1a7ecaa7a4fe0ed0357fec89968ba838"
+    },
+    {
+      "id": "GORATH_TAUNT_03",
+      "key": "8c95ebb6f828e2f629ac0c91418bf07e53c9f174087f9cf810ce57fbbcf6f0c3"
+    },
+    {
+      "id": "GORATH_TAUNT_04",
+      "key": "e06bb9fc024f4fc9621ff1c0b7f243b58056b3f603eae3ceb2f94afdd67c3bde"
+    },
+    {
+      "id": "GORATH_TAUNT_05",
+      "key": "3961593e19cef4756012594988f243e6f20162e3a83f19d1a44485bdde693048"
+    },
+    {
+      "id": "GORATH_ROUND_WIN_01",
+      "key": "a0c0ddd3481cc7e21068086ed5a7847e597c9579a916076727dda80e7d9d2e83"
+    },
+    {
+      "id": "GORATH_ROUND_WIN_02",
+      "key": "ffa77fba99d14f98da2438a47b2f72a61996f478191539c2d944eb7d5201316e"
+    },
+    {
+      "id": "GORATH_ROUND_WIN_03",
+      "key": "a4c02b7d2ef91e75f7beaf02527d7268f45e46998e0c64cd44de28e97e7460b7"
+    },
+    {
+      "id": "GORATH_KO_01",
+      "key": "db5891cfac8f1ecf0694672d76e7e480aba0ed3fe1e770dede9a577ab0a05cb0"
+    },
+    {
+      "id": "GORATH_KO_02",
+      "key": "26dab332002b14d4d0372f83789f43ac7676d9ff96e1b97c6d778aeef2300e68"
+    },
+    {
+      "id": "GORATH_KO_03",
+      "key": "25f77473d68da4ba75ebd43e102b9bc8eb1eb4840aa179ab3fba7bea747fb232"
+    },
+    {
+      "id": "GORATH_SPECIALACTIVATION_01",
+      "key": "9f3ae3df53b6e2d636bc7aad7159c4cac41a301b01f908041d8ff62c3f401f9d"
+    },
+    {
+      "id": "GORATH_SPECIALRELEASE_01",
+      "key": "aa72b2e4088006bfd91d7360b444bd85afcc9de7b2cb3f9dfd1c5540c9b4bcef"
+    },
+    {
+      "id": "GORATH_SPECIALIMPACT_01",
+      "key": "fe889956fbc25c0ab04985b10baabadeb390d62b9e1e427ea410c1adb7f5019a"
+    },
+    {
+      "id": "GORATH_SPECIALALTERNATIVE_01",
+      "key": "58a15baab896b1bfc47ea2b82a11abb3ad1aebb3122dfd3c3d43638e25dd1a65"
+    },
+    {
+      "id": "GORATH_TAGIN_01",
+      "key": "67eacf3c498c4603bf2ea70842baefdf499d191450354784a5e37880dbf99c79"
+    },
+    {
+      "id": "GORATH_TAGOUT_01",
+      "key": "c25f52ac25570e59d4d23ba919584cb8ccd5b2f12e94e7118381e6d2f8b860f6"
+    },
+    {
+      "id": "GORATH_PARTNERINJURED_01",
+      "key": "2d8a62b729abb8a76e2022a2532a02a84bc1f9a38945406b35fd7a9108cf51b8"
+    },
+    {
+      "id": "GORATH_PARTNERKO_01",
+      "key": "239601437ce63de07e9bb14a09488f8e9ef2ea63d815502e87af50ca4c535d7a"
+    },
+    {
+      "id": "GORATH_TEAMVICTORY_01",
+      "key": "0d73809a6ef50040bdb635c830fee908be16dbd04112b630792a86a79b8deb32"
+    },
+    {
+      "id": "GORATH_FINALROUND_01",
+      "key": "00ca88717e5b791c4ac22177f9269af6bacbea239c5c53e4a9be24b05ff07490"
+    },
+    {
+      "id": "GORATH_PARTNERCRITICAL_01",
+      "key": "6fb00afd4417252e4ec75a183eb218404f0306ea0acea37752888a7e5b544b23"
+    },
+    {
+      "id": "GORATH_TAGCOMBOSTART_01",
+      "key": "0ea70d57e2816cb78f7c12fdc606f23c2f811fa6576497d78e54ee21a859d4d8"
+    },
+    {
+      "id": "GORATH_TAGCOMBOSUCCESS_01",
+      "key": "b48e08bda3a8af23e14939befc1b650746ca6addab751989755f3dc410f87ab0"
+    },
+    {
+      "id": "GORATH_TAGCOMBOFAIL_01",
+      "key": "7fb560a22afcb16ebdad75117f1f29c7fa8d34f8e497487880f43fbfd676a4cd"
+    },
+    {
+      "id": "GORATH_FINALSURVIVOR_01",
+      "key": "ae594fdce512061380c2d88e20c32c211015feb0efe8dbcd28ee039bf03ed383"
+    },
+    {
+      "id": "GORATH_TEAMDEFEAT_01",
+      "key": "2f29fd8f6d418ec58d0bd98f9f8fbf685d0f28a612242e58ce8a6f8fbc26218e"
+    },
+    {
+      "id": "GORATH_MATCHPOINT_01",
+      "key": "5fd9170ab16efb552732538b0afb7b71ab6c53ff4918002815b6607b35b24d06"
+    },
+    {
+      "id": "GORATH_MIRROR_01",
+      "key": "835098427e8d6333ec220cc283d9866990873d253cf5fdaa8229817778880adc"
+    },
+    {
+      "id": "GORATH_ASSIST_01",
+      "key": "719c19518b7572e9dc7aef0680ae7f1e25c45ec4c383759a8a8cb875d1265f39"
+    },
+    {
+      "id": "GORATH_BLOCK_01",
+      "key": "ac3f301bc692a2881ec99b922d931cbf4743c4a25125ec641aeff1de15461764"
+    },
+    {
+      "id": "GORATH_DODGE_01",
+      "key": "8a22e3c33ca778f35e677cd9b83fc6d756a27bfdab72d0bbe8fbdccef15fd15b"
+    },
+    {
+      "id": "GORATH_COUNTER_01",
+      "key": "da1fd4dc3c04b9b9b8ce6226e3eed27d5da117e8a6671809bb22187c347587ea"
+    },
+    {
+      "id": "GORATH_ULTIMATEACTIVATION_01",
+      "key": "7020846d9e52d5c8501d7e8f13ba6d1d03f4e42a0dd7bd9f0a4b43280aa2447a"
+    },
+    {
+      "id": "TITAN_INTRO_01",
+      "key": "bbe876f05b662d7c1e752637b99a903b0868a078280dae98dbfe22222ca15492"
+    },
+    {
+      "id": "TITAN_INTRO_02",
+      "key": "78f97cec0e483df95ba4c550845720bb9032ec058953fa5ba1ca4514614662b0"
+    },
+    {
+      "id": "TITAN_INTRO_03",
+      "key": "078bb3d2f4c1c7418575540dc58cbac4cdca3519a7af3b4e3daf4bed11abc6fd"
+    },
+    {
+      "id": "TITAN_INTRO_04",
+      "key": "593b20a889ad9f8a0f5e9437879fe85defd5de3600f80f722eba73f552bd42de"
+    },
+    {
+      "id": "TITAN_INTRO_05",
+      "key": "43ac37d2a42e6847fbfb9f76d627a327e35ec15d94df67a90a30b1ecd8c5fbda"
+    },
+    {
+      "id": "TITAN_LIGHT_01",
+      "key": "eab0dac581c93e126faa320ac6bc0cd147efc5fb8a9b3672dfa120cb03666eea"
+    },
+    {
+      "id": "TITAN_LIGHT_02",
+      "key": "7bfbeb1208ff2b4fd7ba4ce5b829d24ffbff5f50a8dd7d2631afd13da548c609"
+    },
+    {
+      "id": "TITAN_LIGHT_03",
+      "key": "1c5265cb3e87ac064d14c3c850d16319f50a992338a2d23e1bf5c46b016a8aef"
+    },
+    {
+      "id": "TITAN_LIGHT_04",
+      "key": "fc5eaba82f2a9da0c7866fab810b9f7bd75ae6fa585dbb5f6462981a3d61cf89"
+    },
+    {
+      "id": "TITAN_LIGHT_05",
+      "key": "018dfebed6f0ac76dc0b456357656f717af30217483ac5ae8d15dd16aeb9636f"
+    },
+    {
+      "id": "TITAN_LIGHT_06",
+      "key": "a0020e679dc3df69929b75f7adf3620977f4333ec11818bb17c7dbfd8a9d9d82"
+    },
+    {
+      "id": "TITAN_HEAVY_01",
+      "key": "b8bd5219f6fd1118a82d80426ca8a6fa85fabe81302906d27b586fb99aa05e89"
+    },
+    {
+      "id": "TITAN_HEAVY_02",
+      "key": "5b9d1f32cc71a5251633f2841d6a9e803bd8f9fe0efe46e8be3b6ef9284a90ad"
+    },
+    {
+      "id": "TITAN_HEAVY_03",
+      "key": "9d4a5807940b2d3ea2e9a9d50c4a9659050e13cdf8b0286bedfeb35ff60b2769"
+    },
+    {
+      "id": "TITAN_HEAVY_04",
+      "key": "9af684d10aef45f41e1da796ea0196101638476e7f21dc10a02a8b620c482519"
+    },
+    {
+      "id": "TITAN_HEAVY_05",
+      "key": "35e88c2c75c18dd13b5e0a0051710df941165a89d21cc21186f6ba278da8530b"
+    },
+    {
+      "id": "TITAN_GRAB_01",
+      "key": "f991adc200a2282f5b2e4d8cda185ce0e30542517a861c1fde544956b01fdd73"
+    },
+    {
+      "id": "TITAN_GRAB_02",
+      "key": "e5dcd186d7ca8365530b2aaa4c1dd355d0bf2aaea57ce215a323d0fc167639e8"
+    },
+    {
+      "id": "TITAN_GRAB_03",
+      "key": "9394d32ea47cfe7d303a92228704df94319e44bbab77f74aa4385eca94853a18"
+    },
+    {
+      "id": "TITAN_HURT_01",
+      "key": "775658ff4c79af130743b72962021c0860c538db675850aaf20eb0d67804969d"
+    },
+    {
+      "id": "TITAN_HURT_02",
+      "key": "64299a9f8f1014d99bc79641110db73ed36b72f24a2c5131fd24e62ecb438090"
+    },
+    {
+      "id": "TITAN_HURT_03",
+      "key": "212aef2dc2fcd666b6b4075c8d88ccf816a9bfa7b819a2c75dfd72200df0807c"
+    },
+    {
+      "id": "TITAN_HURT_04",
+      "key": "a601c219974966e30c525010225794821a5e285691de8f66c72ec56cf85b5c04"
+    },
+    {
+      "id": "TITAN_HURT_05",
+      "key": "5fa1e52149ff5efd4dacc00e92df3a7d33de10a1c3945d1eb626781a2a79135a"
+    },
+    {
+      "id": "TITAN_HURT_06",
+      "key": "29d5b0403286eafe843ce69449520400e005e550d02b51468737a780f5821c71"
+    },
+    {
+      "id": "TITAN_LOW_01",
+      "key": "806e11b786d74f154260b967ef59affc00f04db8cea8162ddde888a025e5e352"
+    },
+    {
+      "id": "TITAN_LOW_02",
+      "key": "2a06557bedb19ba07fd6f335a2a8c7429296c62da7bf2675885d04e591939898"
+    },
+    {
+      "id": "TITAN_LOW_03",
+      "key": "d7fde05c46cff3e18f6efefbcb6bd6fb457712d0956d454ff0596584a8229180"
+    },
+    {
+      "id": "TITAN_TAUNT_01",
+      "key": "9c028c9073f89786ed160b0ff21829c96bd1df32253240e92ad8db4c59433db3"
+    },
+    {
+      "id": "TITAN_TAUNT_02",
+      "key": "1635a6b035431901c10ebde99af267c14d5472a9aae128201e05ea1d263d674d"
+    },
+    {
+      "id": "TITAN_TAUNT_03",
+      "key": "a61fb77341c238898d68858409221aab8f6f5b65bc518d54a57c4d17a8aa22f8"
+    },
+    {
+      "id": "TITAN_TAUNT_04",
+      "key": "f8ee4e8814be9d7e05db346c80b704753fccb4fee3141b5e43485630953e75a3"
+    },
+    {
+      "id": "TITAN_TAUNT_05",
+      "key": "d37948ddc2c7d5e7a8fb76566760a98b4e99df01e5a587ea8ed6febac9a9a3c6"
+    },
+    {
+      "id": "TITAN_ROUND_WIN_01",
+      "key": "842bd63efb8e3319a0296b1bccf7e7a9e503438a06e9f241b5c4e640b54e783e"
+    },
+    {
+      "id": "TITAN_ROUND_WIN_02",
+      "key": "63c37b32311d3bc85acb4a6381a98f16846c2b0704d94f15c4c01e20c74832a8"
+    },
+    {
+      "id": "TITAN_ROUND_WIN_03",
+      "key": "7020ed1393e816548808564a2064038f8738ee4c3c77d721c9796488a9ccc2b2"
+    },
+    {
+      "id": "TITAN_KO_01",
+      "key": "b24dec059ca3b0dae75f9019ef54d04b9eb97600f3dfb5a963014649e12081f1"
+    },
+    {
+      "id": "TITAN_KO_02",
+      "key": "144296d3999e3d6183f34f5d1cdf273d9cc4c63b5691ee602c088d4cd97d7e8b"
+    },
+    {
+      "id": "TITAN_KO_03",
+      "key": "fc7dbe7667601143e6d7175eb447ef7a93de2d0fb607ea0e001299aeb632aba1"
+    },
+    {
+      "id": "TITAN_SPECIALACTIVATION_01",
+      "key": "3713edf82c3da4649654fd107f1aedd6483e79203f921773a0718dced7ef6e43"
+    },
+    {
+      "id": "TITAN_SPECIALRELEASE_01",
+      "key": "4f51b1bde7b781fcd52288fd68a6fdb589a24e92478a534a1365fb07597eb815"
+    },
+    {
+      "id": "TITAN_SPECIALCONTACT_01",
+      "key": "de0d174c012d1f546c317b00fde04f6cc471ee1fc7ed2c7d558427e47e6c1778"
+    },
+    {
+      "id": "TITAN_SPECIALIMPACT_01",
+      "key": "32bc31b3680349d0c24691c3b086bab0955b442aa9cc09d956ba7651ee75e481"
+    },
+    {
+      "id": "TITAN_SPECIALALTERNATIVE_01",
+      "key": "b704dc9f81b27b5cba1d517b59f6b2af15df8b6a48f7d50957d054ce4976d0bb"
+    },
+    {
+      "id": "TITAN_TAGIN_01",
+      "key": "ac6a665893cdea8577774f79fbaaa0530e78c2df10a8cd9bc76d0b40b2c4f872"
+    },
+    {
+      "id": "TITAN_TAGOUT_01",
+      "key": "49516bcd1c83093ba30bb997e75eb93298e126f1d7e8e51dd54871139c67bff5"
+    },
+    {
+      "id": "TITAN_PARTNERINJURED_01",
+      "key": "758ceb8a026f996b41faf291ddc7eb86c80028ba8cc5ce91ddf9fd141d208f9e"
+    },
+    {
+      "id": "TITAN_PARTNERKO_01",
+      "key": "923952db293125deb88f2a7771998028fba5ed27c17ede28dbd984ee1c180ae5"
+    },
+    {
+      "id": "TITAN_TEAMVICTORY_01",
+      "key": "e53c9995fa5ac8a868875cf868a7b2ee166ff203e511bb90a89f3bf3d13dbb70"
+    },
+    {
+      "id": "TITAN_FINALROUND_01",
+      "key": "96332229d5cffcdef73c9d9d77bab10208285661ea63890558dcc88ef9bb601e"
+    },
+    {
+      "id": "TITAN_PARTNERCRITICAL_01",
+      "key": "bf8949fd5dba2076f9695f3b3989213206b9c5772531f634616f60ae68d96792"
+    },
+    {
+      "id": "TITAN_TAGCOMBOSTART_01",
+      "key": "a606fd3f304c3df800898985a21188069cdd2427a25ea8f1340ea82efdef0c97"
+    },
+    {
+      "id": "TITAN_TAGCOMBOSUCCESS_01",
+      "key": "cc8a4cc93bdb47a52c07fe9d039423ae8d1ceeecd9c62a96283bed78059e89d2"
+    },
+    {
+      "id": "TITAN_TAGCOMBOFAIL_01",
+      "key": "6f0f098e9ae905107176190635b7e6e487a57406ad38397ec47ad86a59c4fb85"
+    },
+    {
+      "id": "TITAN_FINALSURVIVOR_01",
+      "key": "86d040a69e1aa583bdc5ed9bbab4a23a405ebbcc530d7ec4f9a1dbe3fc55f2ba"
+    },
+    {
+      "id": "TITAN_TEAMDEFEAT_01",
+      "key": "2a2815323a64da08891ea2299131eeb06adb0e32e562cf71a98b2222ed20ceba"
+    },
+    {
+      "id": "TITAN_MATCHPOINT_01",
+      "key": "3ef990459b1b2957b51c7b6246d4ea1de1736774237b931b3bd428b1b55bb18f"
+    },
+    {
+      "id": "TITAN_MIRROR_01",
+      "key": "2dcb375f069f876b036c2da0761937aa8e54570910ef7c6bfb1be96dbe0418bc"
+    },
+    {
+      "id": "TITAN_ASSIST_01",
+      "key": "5bd1f17aa08ecaec328c8175dd02d08476ac2afd0c4e83e78f80bf50b20789b2"
+    },
+    {
+      "id": "TITAN_BLOCK_01",
+      "key": "334dd9bdc15fea3ecdd878c97f8b5a104670d6029810fd609bead890be5d3f05"
+    },
+    {
+      "id": "TITAN_DODGE_01",
+      "key": "a1e19123c51653d4e12050624561b06ff2e7b90ea69b866240a7888c383f6431"
+    },
+    {
+      "id": "TITAN_COUNTER_01",
+      "key": "e8462e97770c74a63bc5e564b6788c950c9d09d97600d75640b71f8c2c94ff06"
+    },
+    {
+      "id": "TITAN_ULTIMATEACTIVATION_01",
+      "key": "a98b304afadec65b87f44b55b31dc4663604f7397942f893ce0939e108076f09"
+    },
+    {
+      "id": "FROST_INTRO_01",
+      "key": "cfa9aa8ac96461885a292cb1d0f5b4cd9a9cd5c1791abd0cb85430a8001c6bc3"
+    },
+    {
+      "id": "FROST_INTRO_02",
+      "key": "984f180213a6d8e5080eb70348876dd79b8896a0dff386c8496be7c83d6fb040"
+    },
+    {
+      "id": "FROST_INTRO_03",
+      "key": "b797c10069314ceb8704918fc668366f49ebdcacd11208bffd1cabcc340d23b1"
+    },
+    {
+      "id": "FROST_INTRO_04",
+      "key": "18b47b235d37e27b730de6013faf2a0ada042a35ddfa1fba144098201834ef56"
+    },
+    {
+      "id": "FROST_INTRO_05",
+      "key": "5474f854bd0cdf7765d3021a81aa8789442e2b37419be9f8dd48d1335f219525"
+    },
+    {
+      "id": "FROST_LIGHT_01",
+      "key": "41b2aa34a44aed10e3ffb2e81cbfecc51d7a83ce94dd191ae4a44c6d7249868e"
+    },
+    {
+      "id": "FROST_LIGHT_02",
+      "key": "5dad16d387a8ceddf903362916ec34285521576abf630ef819b498b4e8bad4d8"
+    },
+    {
+      "id": "FROST_LIGHT_03",
+      "key": "3127587e1f56f0eeeb52b72b6011d7688bc4b72702477934f86390009f3e0048"
+    },
+    {
+      "id": "FROST_LIGHT_04",
+      "key": "ccca19eef540f63c6997d8fd081de6c344ec8402f48e86b17aecda48aa857738"
+    },
+    {
+      "id": "FROST_LIGHT_05",
+      "key": "b05d3650477a7347e31397794f99be366eb7c8e1e99bce0dcbb36e002caa0c31"
+    },
+    {
+      "id": "FROST_LIGHT_06",
+      "key": "b5675404c20cf4bbc900c42426847868ce429ca8661a3b31de9c335854b4a6d7"
+    },
+    {
+      "id": "FROST_HEAVY_01",
+      "key": "f40a8a8bc569a0cc8a4abd8435161df8050e2f68b2172f3aa45171c2eef67abb"
+    },
+    {
+      "id": "FROST_HEAVY_02",
+      "key": "60095ddb45ab5522d0ebb1321f8df068bd6fe45f052488dae611020ee05a2ff6"
+    },
+    {
+      "id": "FROST_HEAVY_03",
+      "key": "e2b7ca91b9866a1da9482d8d81fd2426c4a268e0167491c4d3fc4c52400380cd"
+    },
+    {
+      "id": "FROST_HEAVY_04",
+      "key": "5b25da66acfc3f486b2567eb42071a53a8242eaf1a6b189b3fbe79396d2bb889"
+    },
+    {
+      "id": "FROST_HEAVY_05",
+      "key": "eeb17c22a32f0eca475afb2d40f13f0299da549e46f9c9b4a4ad55336808a5c8"
+    },
+    {
+      "id": "FROST_HURT_01",
+      "key": "70504380aa006eeb6c6dfdeb9b9fdc1e74499a6e74a10388aa1c73a9f5ba148c"
+    },
+    {
+      "id": "FROST_HURT_02",
+      "key": "ead1fd2f33600cf40f4f605f74d8480bd854b9fb4c802d9c1ac5b5fd38ba4841"
+    },
+    {
+      "id": "FROST_HURT_03",
+      "key": "8bce403f7d29065e469ed48214ddb77928e26d2bcc6db722b25685751e742b06"
+    },
+    {
+      "id": "FROST_HURT_04",
+      "key": "7c3af91c08d87b1d745f17932ddb7e632f93089cef0bfc9b6b6abc3e24375bf4"
+    },
+    {
+      "id": "FROST_HURT_05",
+      "key": "7bd511f00e7482d549b10bbce6a0f52044dc2a3b285fb6ef540de379605122e1"
+    },
+    {
+      "id": "FROST_HURT_06",
+      "key": "26daa5c99f52a0359514f4a5c9c138773b29b5c7ec81cefcd3e1d7ef73801168"
+    },
+    {
+      "id": "FROST_LOW_01",
+      "key": "8974054689794735dd577f1374ebf2a798fbbb53958d72ce07111672a6edff8a"
+    },
+    {
+      "id": "FROST_LOW_02",
+      "key": "da4694f6ea7f781c1f11ac3f378805810e75939c86ccbde7140ef7f7a7a0feb7"
+    },
+    {
+      "id": "FROST_LOW_03",
+      "key": "a51a8b8122b0482ca0c7a19a08523b7e93e5c4a303bd11fa06f1becf37486e68"
+    },
+    {
+      "id": "FROST_TAUNT_01",
+      "key": "57cd36434f0b8856d2874e4f4038a6ed07c36e84bbec49a845d09ae75d2239e4"
+    },
+    {
+      "id": "FROST_TAUNT_02",
+      "key": "02a3b8b94c5f60fcb21208e167cfd6d93d832adbb87c59454f6841fbbe2c3cd9"
+    },
+    {
+      "id": "FROST_TAUNT_03",
+      "key": "cb1f72736357beab86e82ee4e716981084224b1239a007272740a1052eba33a5"
+    },
+    {
+      "id": "FROST_TAUNT_04",
+      "key": "fad1b2e84409ebc2eb6235896f6c51baa7b7baf1be20eb44d7840a4513bc62a0"
+    },
+    {
+      "id": "FROST_TAUNT_05",
+      "key": "f3e15c37c4b92457072e61c4ddb422400b0f31277f22eaa5a4749a55052236a0"
+    },
+    {
+      "id": "FROST_ROUND_WIN_01",
+      "key": "eddc204c37e5fa62847a38a39848c2edebfe414ef6ef985b0d462d81fe08b3a0"
+    },
+    {
+      "id": "FROST_ROUND_WIN_02",
+      "key": "a50f8b885a62394b9a21585459bc2e68741cc03914de234792fa26c6dc70e5ef"
+    },
+    {
+      "id": "FROST_ROUND_WIN_03",
+      "key": "22b3495ea029735b104c8788959f2b246780ac6179df9415386223c5e70c0f6b"
+    },
+    {
+      "id": "FROST_KO_01",
+      "key": "893c7d3ed021d09528f8c1ad61f862de0bc225dfb08d526686761c3ab140e38a"
+    },
+    {
+      "id": "FROST_KO_02",
+      "key": "0fd53dae733dac1b0b988a245165599bb96dc12178ab554d44320f6ae3e17b39"
+    },
+    {
+      "id": "FROST_KO_03",
+      "key": "326d7546450e4799e14b70d1bded8895dd307e10061ca67806abe891236fc925"
+    },
+    {
+      "id": "FROST_SPECIALACTIVATION_01",
+      "key": "450396120b8cace87628db416d3388fa5a850c38d4f257c5e348a2fc58afd6c7"
+    },
+    {
+      "id": "FROST_SPECIALRELEASE_01",
+      "key": "cbfa884ea8a277c04106418a20aae929c220b7db5d17ef158894108c43897e39"
+    },
+    {
+      "id": "FROST_SPECIALIMPACT_01",
+      "key": "204d7c37e5232af12276e4318a4eb6a62da998c40c729947379b404c70f861a5"
+    },
+    {
+      "id": "FROST_SPECIALALTERNATIVE_01",
+      "key": "75243f65c215a06b8f6e659c66b053d90778c2e2fe1159f70062b3333ade12bb"
+    },
+    {
+      "id": "FROST_TAGIN_01",
+      "key": "fa7709c506f80fdae7f28a8cb831c761483267ee291d6cb550b0a505a1433257"
+    },
+    {
+      "id": "FROST_TAGOUT_01",
+      "key": "8253615ed7e321b85177bacfc38f0b78d21fb25e4374d40631fb2f2621cf22cf"
+    },
+    {
+      "id": "FROST_PARTNERINJURED_01",
+      "key": "8cc1a8482999d937c3a5295863b3c0fda832ab24147bbaeac77372403e1a9ef4"
+    },
+    {
+      "id": "FROST_PARTNERKO_01",
+      "key": "66488699fa953e9538132281d87993b06532d667471c645aaf1b3ce642be3074"
+    },
+    {
+      "id": "FROST_TEAMVICTORY_01",
+      "key": "57225604d3db1f3284c3451fece8f84717038bb1fc566bdd65cc75cf77156862"
+    },
+    {
+      "id": "FROST_FINALROUND_01",
+      "key": "95d0da896c9617725b5fdb77f33f43b678caf5b6c72a54c6d21fc860c240b822"
+    },
+    {
+      "id": "FROST_PARTNERCRITICAL_01",
+      "key": "9c9bdcd313a0ec5f0e4bc0f0fc96ac182dc63b5cfa38b6f3f8b5f0e44e507d92"
+    },
+    {
+      "id": "FROST_TAGCOMBOSTART_01",
+      "key": "6f0ba3ed5bc13f6f49b89fb4b119d15089179faea250488f8738d1d729ed33d8"
+    },
+    {
+      "id": "FROST_TAGCOMBOSUCCESS_01",
+      "key": "407602352ac1863012120f4e95ec7402b654b434721d8a90c8a943ab4d6e272c"
+    },
+    {
+      "id": "FROST_TAGCOMBOFAIL_01",
+      "key": "a0cc41da69703af508b1bc4645afff0e3d569e5c4b9d9337206c5dec5d4511f3"
+    },
+    {
+      "id": "FROST_FINALSURVIVOR_01",
+      "key": "fd4d81b2e39edb817e27d6378d184ab820a9c9b720610c390ec667f21505a4d8"
+    },
+    {
+      "id": "FROST_TEAMDEFEAT_01",
+      "key": "654e9b9786ec741b2de3760d868cb7fbbf3802ec2c316b6c836a73129801ce7a"
+    },
+    {
+      "id": "FROST_MATCHPOINT_01",
+      "key": "41cf129abf0907112ac05d3d6cf09420b739707d1c135a4bcbfd970a2a06d4ba"
+    },
+    {
+      "id": "FROST_MIRROR_01",
+      "key": "d00501ac067a0b50602d3e5e3acfcc27a8aea2f506e835f2207762e6354d21d6"
+    },
+    {
+      "id": "FROST_ASSIST_01",
+      "key": "e33618592b37e547b4ca53923acbd743d2982111e59d949cca3035e4ee9aeb2a"
+    },
+    {
+      "id": "FROST_GRAB_01",
+      "key": "190e83cf7492d15a69d971c95f4e23e71b2753067a18b66a32183fa0d3e9ce05"
+    },
+    {
+      "id": "FROST_BLOCK_01",
+      "key": "3ad1b58b339218d08330dd3b2fc3df479bf675621212c89a072419f1421be5f4"
+    },
+    {
+      "id": "FROST_DODGE_01",
+      "key": "4621e3f1895c508e22310cc77a5450ff968e4d1540f3f276701ae6ec8d525c0d"
+    },
+    {
+      "id": "FROST_COUNTER_01",
+      "key": "ba7b978e3ee89864f38a79010f6151f0f9e921cf564939afddd7d12595e03fe5"
+    },
+    {
+      "id": "FROST_ULTIMATEACTIVATION_01",
+      "key": "203fafe80c529ec012f8ae350f046d8cffb557a730c64fa2807787ea05f98396"
+    },
+    {
+      "id": "SENJI_INTRO_01",
+      "key": "2b5bdaa621c8920b3aad8f58d8ee3a0263bd394e2e74613f9a1aa9ea4d03dda2"
+    },
+    {
+      "id": "SENJI_INTRO_02",
+      "key": "f44d74bbf4e03c74ef1e70991f7f04fab2af7295d427f6ef742e1bcad6c2859a"
+    },
+    {
+      "id": "SENJI_INTRO_03",
+      "key": "fc5e71f4d545965d95f92249f45a0b3de465c454277ba6e58615eedeb9f54fba"
+    },
+    {
+      "id": "SENJI_INTRO_04",
+      "key": "5e367083cb6ad9e61814aab39a2a8861db733729c744488c89a0584510813ee5"
+    },
+    {
+      "id": "SENJI_INTRO_05",
+      "key": "b902d0517cc861c39044783863e096300a4b19d436556c7a6d36c4cb0c5dd4f6"
+    },
+    {
+      "id": "SENJI_LIGHT_01",
+      "key": "fe9ff5270d43f4142df91ad69e26d674c550388bc44163671e15858871e92990"
+    },
+    {
+      "id": "SENJI_LIGHT_02",
+      "key": "82c970ecff21600eb90afe32969f2ae67e08dc606fd6ef9f68b28eb58cb75a7a"
+    },
+    {
+      "id": "SENJI_LIGHT_03",
+      "key": "285811dbc17b635cf08a66a9fcda64642d921f2dfc777fc0f6fc1023291333f4"
+    },
+    {
+      "id": "SENJI_LIGHT_04",
+      "key": "8c92356ace03e1f2c6ae4a02e2543523cabb3dcaa7e16d34eb27fe210f74b202"
+    },
+    {
+      "id": "SENJI_LIGHT_05",
+      "key": "c168d5037eee1260549fd8b0678b76a952daaef3e30b6dba0c026a33ae119acf"
+    },
+    {
+      "id": "SENJI_LIGHT_06",
+      "key": "7be1fb8bd4c33fe35c75f7726d5de5662145ce11142ba62a78f63534ddf0ff68"
+    },
+    {
+      "id": "SENJI_HEAVY_01",
+      "key": "a20006a51de3c919bf6c13e7c7cea9c07a53b1876c8f7e54c11e56f2cac05b3a"
+    },
+    {
+      "id": "SENJI_HEAVY_02",
+      "key": "71de2955c145b1a861bc665aefe040c5b1960940f9cb7f4805a50396c18e8948"
+    },
+    {
+      "id": "SENJI_HEAVY_03",
+      "key": "16cffa1ac84f582a920d46f4d360bd92312c67f1e69fff0086c955a0cb628155"
+    },
+    {
+      "id": "SENJI_HEAVY_04",
+      "key": "e51c5a1d7ce04e592dc5a7b78e5bf4ca6a2d7822cef6ebde177d6c3df9950d6f"
+    },
+    {
+      "id": "SENJI_HEAVY_05",
+      "key": "12bba0d4f8722c28bb8d6cb11ffc7d9a31ac77ff94605db3c7996800ce3a6051"
+    },
+    {
+      "id": "SENJI_COUNTER_01",
+      "key": "9896ea6e9fd578ca824d5932334da4f5f3ea78a6ed6d4b12e4a37d5d7245e771"
+    },
+    {
+      "id": "SENJI_COUNTER_02",
+      "key": "cbf7a5fef98829b0add1e871146adb7cd7be12b7d5f0adc5d3cde8cb042dcd05"
+    },
+    {
+      "id": "SENJI_COUNTER_03",
+      "key": "5aa385fef4b531b06e05e3bf4c66eb1d061fb6170718d2c85359a3f4393bf5a6"
+    },
+    {
+      "id": "SENJI_HURT_01",
+      "key": "bc8a36fe818ef34758b514caf6dfc017deaf306c7b0f4aeab109c732fa36aaad"
+    },
+    {
+      "id": "SENJI_HURT_02",
+      "key": "887aca8082efa3258ddc641deba1becd9648e5c7a49d2b4ecdfabbc60b47b81e"
+    },
+    {
+      "id": "SENJI_HURT_03",
+      "key": "f24b39044abf09fbd9a4e4be9c58668d82fd7fb535271ede66454b1d961a8aaf"
+    },
+    {
+      "id": "SENJI_HURT_04",
+      "key": "380a7a58b3a3dfb3f8ae3c3aa4e8c426b832499c5dab4d5c4881629a1b3d0de0"
+    },
+    {
+      "id": "SENJI_HURT_05",
+      "key": "64f652dd14cdf414fb68704b8b066e573e043c595bd7c58ba60677cada771f8a"
+    },
+    {
+      "id": "SENJI_HURT_06",
+      "key": "e01f42941488698cc22fb001c2454e49f80b6727b1bdb78af8007ded9b003ed5"
+    },
+    {
+      "id": "SENJI_LOW_01",
+      "key": "891dafd539a3ab5b795d7721ab3c1e8cb7f8c3045149fabb60a0157779b3f3e0"
+    },
+    {
+      "id": "SENJI_LOW_02",
+      "key": "7f046c9a03f3fbd64c490af2f91b856a28e662689933f29c3fe684a3d4560b5e"
+    },
+    {
+      "id": "SENJI_LOW_03",
+      "key": "c58fb9f27bdd95a21e858c63e9f163a78dcfa15132c12c6361d16a31b0f3c820"
+    },
+    {
+      "id": "SENJI_TAUNT_01",
+      "key": "052b1943ece114a7cb542b20490f6026dd4304fd82f81ccf2e88314bba9728ef"
+    },
+    {
+      "id": "SENJI_TAUNT_02",
+      "key": "b7826bfdf164f91af184025bea4658aa61ccbfd554927c3a821673956bfbb7c5"
+    },
+    {
+      "id": "SENJI_TAUNT_03",
+      "key": "e1ec01698b661b3852a68a0391d88f84a2146c186a83c87f06f265e56a0f47aa"
+    },
+    {
+      "id": "SENJI_TAUNT_04",
+      "key": "74dabc50bd3f408a3ec79703f48a4be0839e374d9e8494493ccd946e74bab725"
+    },
+    {
+      "id": "SENJI_TAUNT_05",
+      "key": "4a28f69d03d74ebe1638c7835830b6431eee3759c04de01648ef27b9b76bbeb2"
+    },
+    {
+      "id": "SENJI_ROUND_WIN_01",
+      "key": "d171e89bd4a708893706ea2800af091b1f0b2633bae590efb7dae1845807e8d9"
+    },
+    {
+      "id": "SENJI_ROUND_WIN_02",
+      "key": "89f2a42004d1e16a66360d4719ec1698980016b32d4bcb2cc8f2118c7533c853"
+    },
+    {
+      "id": "SENJI_ROUND_WIN_03",
+      "key": "c484b5f7c00401dcfcf5557e4d0eb07731adac71bd73b6599beacc5533a60085"
+    },
+    {
+      "id": "SENJI_KO_01",
+      "key": "1570b1f035a93ce6dfd2baf7c56d903548a750d512b17932404f398077c03ec8"
+    },
+    {
+      "id": "SENJI_KO_02",
+      "key": "057aa8830282ab9d50167d58300ad0fba6f2d4822fb5a20a1fd4fb71c98413df"
+    },
+    {
+      "id": "SENJI_KO_03",
+      "key": "a991352cb25d3c441b4c65a401f10d9b01e05757b776f266dfd57aacb242f531"
+    },
+    {
+      "id": "SENJI_SPECIALACTIVATION_01",
+      "key": "7ad0050dfbb135fecb3553558b1fc8e5d3ffcf6bfbece874f53c7317156d31ee"
+    },
+    {
+      "id": "SENJI_SPECIALRELEASE_01",
+      "key": "ba2995bb4aeca71b67593a3bd3fae7fd79de47140bfb61d2df273706daff7f69"
+    },
+    {
+      "id": "SENJI_SPECIALIMPACT_01",
+      "key": "485c5f45eb93bc5fb296539e49622a660ce60eaec445f874d467e7086510b79e"
+    },
+    {
+      "id": "SENJI_SPECIALALTERNATIVE_01",
+      "key": "d6cca5504194e81061a142bd25fd72e1422d8d5abd26437df6f72100320cdac0"
+    },
+    {
+      "id": "SENJI_TAGIN_01",
+      "key": "97ee69c59ee5ba615e255dab5327ce8bfa4982e8a150f6ceb81abb34402ab168"
+    },
+    {
+      "id": "SENJI_TAGOUT_01",
+      "key": "6851fd683ae156a0e928721ef5064d0bb35aeec20cf24212078379adc12caaa7"
+    },
+    {
+      "id": "SENJI_PARTNERINJURED_01",
+      "key": "2423f7ce3700bc428bc56185d27efe2194a00312be9f945c7dd2ac82a4381313"
+    },
+    {
+      "id": "SENJI_PARTNERKO_01",
+      "key": "80dcc47058b58c0aa54b72b309c0bc87b66c1177f51fe71fee1a99a300e58b29"
+    },
+    {
+      "id": "SENJI_TEAMVICTORY_01",
+      "key": "1e7f18f0875439741303ba7218c32689b6f9535689d11f649c8580b84c0ec8a3"
+    },
+    {
+      "id": "SENJI_FINALROUND_01",
+      "key": "d551b58105cf49eca8e26b78ced3bbaf05017d6711a6a94ff38b8efc0b612504"
+    },
+    {
+      "id": "SENJI_PARTNERCRITICAL_01",
+      "key": "2fbf6a25e23af9a3e16e1af098acb4578c162cf221a28f55e9fbb5574ceab423"
+    },
+    {
+      "id": "SENJI_TAGCOMBOSTART_01",
+      "key": "40360f4e0c1a1f30876698ca2aa3b3bc54a73e0af5feb3f2d53d6fdcec05bfc2"
+    },
+    {
+      "id": "SENJI_TAGCOMBOSUCCESS_01",
+      "key": "78bdc9ab07d6e8086ed746d6a47a28cc73e4032031a71c2899959aea2b07fe22"
+    },
+    {
+      "id": "SENJI_TAGCOMBOFAIL_01",
+      "key": "e2fd9e41f417640ec4ce975e3615587a50a230f8a1f7f46891d75835ce64a5d0"
+    },
+    {
+      "id": "SENJI_FINALSURVIVOR_01",
+      "key": "8035cfb539f86a5cf74ae0aba99c48ede1c6c4fec07a7b2117207c179a3c7a43"
+    },
+    {
+      "id": "SENJI_TEAMDEFEAT_01",
+      "key": "dc81bfcb07cb9caf152b81569cf172220ec54670513360e3bf861075b4f5680d"
+    },
+    {
+      "id": "SENJI_MATCHPOINT_01",
+      "key": "6d5ca901cbeebec29b4e8989c6c9a2dcc0771149c48970c34e1f9b46c28c45b9"
+    },
+    {
+      "id": "SENJI_MIRROR_01",
+      "key": "ac24b258adcb6db0c4944ef8eeb088bef8b755d64119e8d894efba1b82b388cc"
+    },
+    {
+      "id": "SENJI_ASSIST_01",
+      "key": "67f2d9801f60bb61112f6d61d28e0e6de36d558944253a8dd450758c00795c7f"
+    },
+    {
+      "id": "SENJI_GRAB_01",
+      "key": "087775242ed8c19699f00ff5ae32f31e241de1500dfc3c8f34516fa3f875252e"
+    },
+    {
+      "id": "SENJI_BLOCK_01",
+      "key": "6866ed9bff72ed6c3649fabd75d12189de25ff742446cc0cd2be92c7b24539f7"
+    },
+    {
+      "id": "SENJI_DODGE_01",
+      "key": "10d70e60fd398635b501ca1e82792d6bb620fce1a61647f583914208dcd87af2"
+    },
+    {
+      "id": "SENJI_ULTIMATEACTIVATION_01",
+      "key": "6a2ab9e8b96ccb0f866a1fc10515fb95eda2b1147732fc4d99957ce4643acf19"
+    },
+    {
+      "id": "AEGIS_SPECIALIMPACT_02",
+      "key": "bd7ee4e79531f04abcf4d8f6cbc3c7bfaecdaee4a172e33f3816866f30e888e1"
+    },
+    {
+      "id": "FROST_SPECIALIMPACT_02",
+      "key": "9bd65029a516b0257aef6f732a2532fffff9de846bd200f34ba875e90c7f665c"
+    },
+    {
+      "id": "GORATH_SPECIALIMPACT_02",
+      "key": "a9000a687f7a21ec5cd33faec7bba42b50e3896cddeb5142c9ef253be9f72d6b"
+    },
+    {
+      "id": "SENJI_SPECIALIMPACT_02",
+      "key": "a4e8b561b6bbac29912d9d59d1a685335bf7bae9557bc5d1f1ea2925184090b1"
+    },
+    {
+      "id": "DRAVEN_RIVAL_AEGIS_01",
+      "key": "c33433281a33ad4275317666f26680e4e191163adbd435770cf4b05318f15d73"
+    },
+    {
+      "id": "AEGIS_RIVAL_DRAVEN_02",
+      "key": "5c7e03e55f534c276698ca92950685e621495a512b90102ffe4d8bb87fd10b44"
+    },
+    {
+      "id": "DRAVEN_RIVAL_AEGIS_03",
+      "key": "2966808daa293377c94eb3ce22b31dadfa48b7f6320cfb499fa89fb59c3f7aa2"
+    },
+    {
+      "id": "FROST_RIVAL_SHINRA_01",
+      "key": "60f4e8351b056cdce5755ffb73c466a9f172fec1b08dbe1ec2a9ed41800f33a2"
+    },
+    {
+      "id": "SHINRA_RIVAL_FROST_02",
+      "key": "870c0e7f2415dcace0a93a76c3ba5b8557862ab8c7ff3d084a2ed0668f0b53b5"
+    },
+    {
+      "id": "FROST_RIVAL_SHINRA_03",
+      "key": "b97af41cc871aa67fec1c296a592527e6aae4b58923ec4375e7445a88515a0b4"
+    },
+    {
+      "id": "JADE_RIVAL_TITAN_01",
+      "key": "2c39e450fa6b1e1390b96a4218c56c4664f334add0da4a79187fe3adf3bf023b"
+    },
+    {
+      "id": "TITAN_RIVAL_JADE_02",
+      "key": "6bf1a1c4e3237ac2fb29bbaef35a3765c3394fba5948747434e64dbd821f8784"
+    },
+    {
+      "id": "JADE_RIVAL_TITAN_03",
+      "key": "8ebaf1f968d7e8b606a47aca7804fd65aa5932fe31fd8abb4ebfa67a92ae7701"
+    },
+    {
+      "id": "GORATH_RIVAL_SENJI_01",
+      "key": "ce1422c3f8c3a99fa082f33132ca0ae00358bc6ee69162f3835459493643ec34"
+    },
+    {
+      "id": "SENJI_RIVAL_GORATH_02",
+      "key": "0cde4f4621f9dc3735569f329178a8674e636558fe49488f56e95afb69748a78"
+    },
+    {
+      "id": "GORATH_RIVAL_SENJI_03",
+      "key": "87794460cad45b0b4b76cb143474243564b801ac805e344ce5ca24b37c40aeea"
+    },
+    {
+      "id": "DRAVEN_RIVAL_SHINRA_01",
+      "key": "086de7f8423760e02436ae74042a5718c4de13a92f0b0ea3631167a9943185f3"
+    },
+    {
+      "id": "SHINRA_RIVAL_DRAVEN_02",
+      "key": "39f46c92abd6ebbe26fb5effb304ca5d65d1f2296297cd413ee835884134ccba"
+    },
+    {
+      "id": "DRAVEN_RIVAL_SHINRA_03",
+      "key": "37d45030e5027ee97de4e42ee2920c914145190bd845a751897812c62d294776"
+    },
+    {
+      "id": "JADE_RIVAL_FROST_01",
+      "key": "2dfc06e29057fcdccfe356f95e84ae6f7ce4d476b324dbf34f83fc29d03769a6"
+    },
+    {
+      "id": "FROST_RIVAL_JADE_02",
+      "key": "c15f4290045b3a94945f0030a9b0ff18ff33dd944a7e57a4aab8094d8b7354ae"
+    },
+    {
+      "id": "JADE_RIVAL_FROST_03",
+      "key": "45f9832607b002f5c028fa480295d6a7e0bde6c7528f4407ed3ee7f8ce6e611a"
+    },
+    {
+      "id": "AEGIS_RIVAL_SENJI_01",
+      "key": "964d6e234bec8ee63745f7261ac892ee44d468b8753f9ccf77eca7f4d18ef566"
+    },
+    {
+      "id": "SENJI_RIVAL_AEGIS_02",
+      "key": "72eceeae7cb72059f4fed0802fdcd802cfcf78b3e0f91d661cdf7dc49f77e9a6"
+    },
+    {
+      "id": "AEGIS_RIVAL_SENJI_03",
+      "key": "2a4601f7863cdedb2597409ea9bbd6580857063b17cdc7763a08ca3944832f73"
+    },
+    {
+      "id": "SENJI_RIVAL_AEGIS_04",
+      "key": "8805f7b353075f3da6dc601cfffe86a8a1654e8bb9ad9db2a43424f34aa4817b"
+    },
+    {
+      "id": "TITAN_RIVAL_GORATH_01",
+      "key": "6ce511dc072a429f940b2b37573330c42f4afaf4a221b7fd0b2d2b169630b40a"
+    },
+    {
+      "id": "GORATH_RIVAL_TITAN_02",
+      "key": "ab05cedb39e7b41c836f5670be3a890fd532e4af268b747bf7b92e32a140178f"
+    },
+    {
+      "id": "TITAN_RIVAL_GORATH_03",
+      "key": "8239efa284dd2888a60a3b96d285110efe87ffafa0b340b0856fc93b9b030b4e"
+    },
+    {
+      "id": "DRAVEN_RIVAL_TITAN_01",
+      "key": "8e307b3aab750b098fd4aedaab0f930585d38936228a59547b9f2c1ac37faca7"
+    },
+    {
+      "id": "TITAN_RIVAL_DRAVEN_02",
+      "key": "9e316ffca2c00d46fb797afae75f2b5f3bafde5c4c5c2adcfc5669ed205df009"
+    },
+    {
+      "id": "DRAVEN_RIVAL_TITAN_03",
+      "key": "104d83d91209de71e4a783141a51c1d0964c883098d0b8bcabfa069f16a8491d"
+    },
+    {
+      "id": "AEGIS_RIVAL_GORATH_01",
+      "key": "e37f9d0ec3ce1a418afdf017a1b6c06910814d8bc33b1f230999f03386ae2407"
+    },
+    {
+      "id": "GORATH_RIVAL_AEGIS_02",
+      "key": "fa0a7c35bcade0e7f4cb6d0ba75939f2974af4ac1fdedd8d950536cc5af9cecd"
+    },
+    {
+      "id": "AEGIS_RIVAL_GORATH_03",
+      "key": "d4c37c29c0383939d0506faf142d0b828cbdfc9e030e99426d67d08b80abe202"
+    },
+    {
+      "id": "FROST_RIVAL_GORATH_01",
+      "key": "6ef3c90f8fe2c962586196f4a691c79813c7163e3dc717a426d43c042ae79eea"
+    },
+    {
+      "id": "GORATH_RIVAL_FROST_02",
+      "key": "b112adc47f5821915054057bb9d4aa0420bfa70bd63efb502dcd31d0281718b7"
+    },
+    {
+      "id": "FROST_RIVAL_GORATH_03",
+      "key": "99215753205e7bd1bf66d604c950bbfe03b6343bd1169f60e0abaad3c184f1dd"
+    },
+    {
+      "id": "SHINRA_RIVAL_SENJI_01",
+      "key": "167a240d097b97f66d36c50ef543a29d350e54df103e6536f4441a4d6af35264"
+    },
+    {
+      "id": "SENJI_RIVAL_SHINRA_02",
+      "key": "df2a34ed54878ab9dcce881853c764c198037610ca0e2bcaa8502a99ab1083d8"
+    },
+    {
+      "id": "SHINRA_RIVAL_SENJI_03",
+      "key": "f60367ada6bc1e8295f896f1fee809125eefbc37d362b3284391acfd2d563ca4"
+    },
+    {
+      "id": "JADE_RIVAL_SHINRA_01",
+      "key": "eff144655aa0991d2d8bf83e231a58f6c2d72ae1f46e770fb5d4bc0f05d0c688"
+    },
+    {
+      "id": "SHINRA_RIVAL_JADE_02",
+      "key": "6f421b959fcea357984467d5c6f267111ea6fad69dbbebca7867e68c7b5964f1"
+    },
+    {
+      "id": "JADE_RIVAL_SHINRA_03",
+      "key": "75f5dd45ec08614dc7afc89b7526d9bfccf4a4b179cba58acc5e3b39451523f8"
+    },
+    {
+      "id": "TITAN_RIVAL_SENJI_01",
+      "key": "fe13b42f314cd35f2edb1e5c9a49317ea17bb327015757cbb69e54540ef4382b"
+    },
+    {
+      "id": "SENJI_RIVAL_TITAN_02",
+      "key": "703439b35b9814e5902c367ec4189aead0839fda9abbaef667263473fadd70a0"
+    },
+    {
+      "id": "TITAN_RIVAL_SENJI_03",
+      "key": "8b10c20080c9cc27c4edec870b7a5c0b1b85f175aacb74377c32805e96450945"
+    },
+    {
+      "id": "DRAVEN_RIVAL_JADE_01",
+      "key": "bbc1cc9cd08aeb8c1ad0e5bdefd3a85c25c94bde0b25d35f320173694a117bc6"
+    },
+    {
+      "id": "JADE_RIVAL_DRAVEN_02",
+      "key": "6444b48e2f996b19cef71596a18837be8a60b4afce197d4a5f6e85f1fb3df526"
+    },
+    {
+      "id": "DRAVEN_RIVAL_JADE_03",
+      "key": "fadec8ebb086c56efb539ee5d31d42b571de681955a99e56bc8556c6cf66c67f"
+    },
+    {
+      "id": "AEGIS_RIVAL_FROST_01",
+      "key": "8b3a880e4b6427950c24cb97223a148f036cbf2e322fe23d9acde1959bdcf367"
+    },
+    {
+      "id": "FROST_RIVAL_AEGIS_02",
+      "key": "f8b83dbaacf97824eceea47257b6e0809c6b7795086152b5600c7abdc82fee65"
+    },
+    {
+      "id": "AEGIS_RIVAL_FROST_03",
+      "key": "20dc432fbc548840cfa01a99ffa856f05693948c3197480ad0a922d3ad3cd411"
+    },
+    {
+      "id": "DRAVEN_TEAMINTRO_SHINRA_01",
+      "key": "05de3ed9d480c76055d1712986d7e0ed81daa85985c371b66d8331e4418cc97f"
+    },
+    {
+      "id": "SHINRA_TEAMINTRO_DRAVEN_02",
+      "key": "61c0feb8d9de997a0ea9bdb18253c891d3cf6cf516d49fa27ead5cb61f39db7a"
+    },
+    {
+      "id": "JADE_TEAMINTRO_FROST_01",
+      "key": "f5ab20fed8658395172d19ac89db47685ac28b0daf7e6ab3b3d7a946a0e1f9fc"
+    },
+    {
+      "id": "FROST_TEAMINTRO_JADE_02",
+      "key": "4057cf54b05f8a86ce2a67a378c7d1c950d5700a64e273cdc74ef2ade055d835"
+    },
+    {
+      "id": "TITAN_TEAMINTRO_AEGIS_01",
+      "key": "5f59f878eb7998a3fa28da41d4df02d28372b2a823ad755a80cfc379e99a5caa"
+    },
+    {
+      "id": "AEGIS_TEAMINTRO_TITAN_02",
+      "key": "ed70dfab201e779ee0746c7b3596040de66c495dd545a80160a43c5b90badc77"
+    },
+    {
+      "id": "SENJI_TEAMINTRO_JADE_01",
+      "key": "9562bdd1ebe6e4b7639b0f8f4cb06d37423317dbb13afeb86440b555536da95c"
+    },
+    {
+      "id": "JADE_TEAMINTRO_SENJI_02",
+      "key": "965f0be5d0c6ea22da15fc18ba034a93c052c3a20dbc3ba8a8e97cb351caccb8"
+    },
+    {
+      "id": "GORATH_TEAMINTRO_TITAN_01",
+      "key": "382c6d870963fb55b99c339322311f65ad9e17369d5711dddcc36aad7573d4b0"
+    },
+    {
+      "id": "TITAN_TEAMINTRO_GORATH_02",
+      "key": "fe893fdfd83395741e59ebc6f2a2fd1b7974a1c9eff7fff52e1bdfaf8372d8f1"
+    },
+    {
+      "id": "DRAVEN_TEAMINTRO_SENJI_01",
+      "key": "c791c601a1e512c0c013c1d94bc8c9fc725b66b4fbda213f5a5bf45a863db4dd"
+    },
+    {
+      "id": "SENJI_TEAMINTRO_DRAVEN_02",
+      "key": "e03b55053fe13da8ac1d4d9c391ed9329325c861c7c00bdb479775959aaf6399"
+    },
+    {
+      "id": "SHINRA_TEAMINTRO_FROST_01",
+      "key": "e21b4f6bf29bdc8c8aedfabd201d405c1f78f062071d0bd55af035c78a43cb5d"
+    },
+    {
+      "id": "FROST_TEAMINTRO_SHINRA_02",
+      "key": "a397de5506be6e42087845fa0a6417884bdc59df809d4bd96f54fcdcfcaa3bca"
+    },
+    {
+      "id": "AEGIS_TEAMINTRO_GORATH_01",
+      "key": "984792d63a300049e487c443eddbb7d372449a7213e395581610900b7b60e949"
+    },
+    {
+      "id": "GORATH_TEAMINTRO_AEGIS_02",
+      "key": "ecf351b612bbc7957608d1df6fadd9a5413a085d0a5593185ee3f692df3e0805"
+    },
+    {
+      "id": "DRAVEN_RIVALVICTORY_01",
+      "key": "010c690e44cb59e189fa88ca3c34cce9c630f6cb2fefdf335c9a4f1e4efd16df"
+    },
+    {
+      "id": "AEGIS_RIVALVICTORY_01",
+      "key": "23c6ee6ea846b5a749d89a485c16bb9d1b573751a99f27cd1d7389e3b5141e52"
+    },
+    {
+      "id": "SHINRA_RIVALVICTORY_01",
+      "key": "9832aff00d2dbd98509b1da2d46a25b6acd7c5bc08a9e0ca26067b172c40fb1f"
+    },
+    {
+      "id": "FROST_RIVALVICTORY_01",
+      "key": "ca686f8ca1f1983b88cfdd549f7e2259e47c651bd0756680446e92a9fc12a804"
+    },
+    {
+      "id": "JADE_RIVALVICTORY_01",
+      "key": "7cc9fa68efe8bbdf5184a59039ca87dabda8092dc4492bc8bb85d8397ad2ea97"
+    },
+    {
+      "id": "TITAN_RIVALVICTORY_01",
+      "key": "a4c4fe095cdbcff6114170772a9375bff8d320ab054a046650f8534852e9dae1"
+    },
+    {
+      "id": "SENJI_RIVALVICTORY_01",
+      "key": "57a391c84f74d65aa0449d2464f4803c60d73cc69c2a692ff7182d8dff00727d"
+    },
+    {
+      "id": "GORATH_RIVALVICTORY_01",
+      "key": "8ddff06e3f4257f7c6a2db91907e8f336228e53166d9ca292ab1dfbb269a9ab2"
+    },
+    {
+      "id": "DRAVEN_RIVALVICTORY_02",
+      "key": "2b7bcf149b662b898dc0460e159a1e50a3a17435d075e43634351a7dfbe3e32f"
+    },
+    {
+      "id": "SHINRA_RIVALVICTORY_02",
+      "key": "141538c582f1e95f78ee0b832bdd286f0dddb0f710d04f64ff25e8be16624859"
+    },
+    {
+      "id": "JADE_RIVALVICTORY_02",
+      "key": "026a86735f8163baccf139ed4831759122e51ce56e7048e9b6de37d374dacf7e"
+    },
+    {
+      "id": "FROST_RIVALVICTORY_02",
+      "key": "bcf532656ba173ed89eaba0c61839f33c555c74ebe2adb72b09c95f543725a4a"
+    },
+    {
+      "id": "AEGIS_RIVALVICTORY_02",
+      "key": "1d49546cee6b0b3cceb132cd7ffe68e8f70743780574cc3a7e0903be321c5c47"
+    },
+    {
+      "id": "SENJI_RIVALVICTORY_02",
+      "key": "910f280608c202cee6335e2cb294647d886e81d8932208dc40e20c615704f242"
+    },
+    {
+      "id": "TITAN_RIVALVICTORY_02",
+      "key": "5a566251c0381ce9cfd4f5112ac64d996f6d0b383f22f509ded7c3b3b2284edf"
+    },
+    {
+      "id": "GORATH_RIVALVICTORY_02",
+      "key": "5c0e16ec07726bd7ea06a8e29ddfadbd3c7231eb19248ec9c79938247e4ca0a6"
+    },
+    {
+      "id": "DRAVEN_RIVALVICTORY_03",
+      "key": "90cb538d4319b6654c68fddfd95ec0a60e5356092e169ab96832989b2b90949f"
+    },
+    {
+      "id": "TITAN_RIVALVICTORY_03",
+      "key": "9bf0bbd258d24114d512c9a1a25e27ce292a71c7f6da34dc862ce243098ab41d"
+    },
+    {
+      "id": "AEGIS_RIVALVICTORY_03",
+      "key": "dfabb56ee54f4cc2b3244f85183bdf30bae8eb1930588e2419c283259af5a778"
+    },
+    {
+      "id": "GORATH_RIVALVICTORY_03",
+      "key": "2e596d45f08b8131059a70846e3fbd269098afb653b668fa0412e0fbd11b7859"
+    },
+    {
+      "id": "FROST_RIVALVICTORY_03",
+      "key": "d489338ba82dd7f0e4403735222b53c511209e55c5ca8d3ba0ae9b5500ad5db0"
+    },
+    {
+      "id": "GORATH_RIVALVICTORY_04",
+      "key": "91eeeec6ab8209a677107bb7d412eec6ca0f438d251e1fe4fd6e948204fc33a7"
+    },
+    {
+      "id": "SHINRA_RIVALVICTORY_03",
+      "key": "9c7904c05982ab1963324e660c24dc01ad58ac34d1487cc07592f3d7adfb7f25"
+    },
+    {
+      "id": "SENJI_RIVALVICTORY_03",
+      "key": "871d5f9c6db7a158b5633ef676f2f91289fed233c88430731ece93fa449ef858"
+    },
+    {
+      "id": "JADE_RIVALVICTORY_03",
+      "key": "8dd8a207e0beae7f1b9bd6a36c5460d914a5c22d3b4226f5cf64c54fdfcb2527"
+    },
+    {
+      "id": "SHINRA_RIVALVICTORY_04",
+      "key": "ae9f14fce6a8714117ae7687fe7a641c6d522569e76bbe7bc9042ace78867b88"
+    },
+    {
+      "id": "TITAN_RIVALVICTORY_04",
+      "key": "512bffc2047a4e066325d89718e20156765ab4880d1cb6bbe40b186f5e8563ef"
+    },
+    {
+      "id": "SENJI_RIVALVICTORY_04",
+      "key": "4dcd33f2f8b5f788242108525ef8fb2534212456a1404b5042d4c70ac30e3312"
+    },
+    {
+      "id": "DRAVEN_RIVALVICTORY_04",
+      "key": "00ab60e8fea8ad86c80dd19987e8e42a52f242fa5ab10e00957a81114ce288da"
+    },
+    {
+      "id": "JADE_RIVALVICTORY_04",
+      "key": "0b4485cf73d6adbd4f29668e1236429efe58d35b4a51e5d85ea0f34a05d8b674"
+    },
+    {
+      "id": "AEGIS_RIVALVICTORY_04",
+      "key": "4003d38e4fb5109f9e40cdcebe3ed155382f8ba92045cf0931928c2100112e0f"
+    },
+    {
+      "id": "FROST_RIVALVICTORY_04",
+      "key": "15b0a4f0ad7059fbe33432cb0029ef94013c287b2c06a88bb0da9d591124f72c"
+    },
+    {
+      "id": "DRAVEN_SELECT_01",
+      "key": "e20b7382a3faacc4c7f4df907df5b13f6d3b6e0e6933580acc9fa63eac97b116"
+    },
+    {
+      "id": "DRAVEN_SELECT_02",
+      "key": "0619e8c77414294502dd44d7ac525c2127b95002eba078cc8eb80064bd29ea0d"
+    },
+    {
+      "id": "DRAVEN_SELECT_03",
+      "key": "7096649146b3c03559e10f680f205cd9fdf8a756bb3c994545b928173cdbe850"
+    },
+    {
+      "id": "DRAVEN_SELECT_04",
+      "key": "bdcd6e8871a360fd2d4acf8d7fdee9bc4cd80b0909983b7737db51cbeed4c6a6"
+    },
+    {
+      "id": "DRAVEN_ROSTER_01",
+      "key": "18a9ebdb8be09e1165c18654f6aa72094e17348a154edfca889f42bccb11a0dd"
+    },
+    {
+      "id": "DRAVEN_ROSTER_02",
+      "key": "c74aec76d10bc7a1f7fadd2fb3231cf3c56b431c264d2f3ea40556f8083dfc2d"
+    },
+    {
+      "id": "DRAVEN_ROSTER_03",
+      "key": "0b456f31794ac9f32f0e4b54dc832daf07cc7b6cbaa9c19e18a6c092643927d1"
+    },
+    {
+      "id": "DRAVEN_SPRITE_01",
+      "key": "0a3ff57b78e27cce255b37b8271cd2ba3466bff3b1d6b8ada2fb83b6b3c18ade"
+    },
+    {
+      "id": "DRAVEN_SPRITE_02",
+      "key": "ad6ac951161cf7eac3681ba52e1cc3b72b92035971b884781195386cdbe50325"
+    },
+    {
+      "id": "DRAVEN_VICTORY_01",
+      "key": "9e71cefa76ac802460fa70f344c217bdf56a89ef8844efc4c324bd6c271fbcf9"
+    },
+    {
+      "id": "DRAVEN_VICTORY_02",
+      "key": "e892d1538d298325da2ee61f2564143e59b27756e7bff3a7e311a5366c8e3ffd"
+    },
+    {
+      "id": "DRAVEN_VICTORY_03",
+      "key": "da8297250053ba9131d4374e381678829b259f28594396216d5744fe91b1fa64"
+    },
+    {
+      "id": "DRAVEN_VICTORY_04",
+      "key": "d81a370fd27421f615617555e3d9ee41f03adb547de6ff7a332bdfd1c8d19e79"
+    },
+    {
+      "id": "SHINRA_SELECT_01",
+      "key": "0fe4fa73f5c8078930f1e0ee5d4d9ef84e2d9dcf1c73fb73ae155c84fda018be"
+    },
+    {
+      "id": "SHINRA_SELECT_02",
+      "key": "32b4283f0b47d7be56e8567f377e9b26ae0e612db9394160c72a2b9eb01f5156"
+    },
+    {
+      "id": "SHINRA_SELECT_03",
+      "key": "bcdc8a9bb41de82364c1a711bb2c665cbf483590fcbb602061d05221b56b25ff"
+    },
+    {
+      "id": "SHINRA_SELECT_04",
+      "key": "9482b8ed99631de8b9f4d180dcbe7a34cf4a44189facd8254978ff136afcbf6b"
+    },
+    {
+      "id": "SHINRA_ROSTER_01",
+      "key": "48880ae162c93c215c4cabd3aafa563ab46ca8ba9a766e4d5ce06c49436109c6"
+    },
+    {
+      "id": "SHINRA_ROSTER_02",
+      "key": "73ce626c656fbf36aa638cd80eb3992a900f257d03ea34b286978cee4c8a277a"
+    },
+    {
+      "id": "SHINRA_ROSTER_03",
+      "key": "bd3e328b51b6a02c4f938e2727d8a7264820355361683645f01e2fae36732ab2"
+    },
+    {
+      "id": "SHINRA_SPRITE_01",
+      "key": "a7dcc3b3114f9585d57896d7af9a85fefe95d34614df5e6d5ab8bd3311de8c16"
+    },
+    {
+      "id": "SHINRA_SPRITE_02",
+      "key": "a134c179f1d6da1797361d9d5df3941d6718ab7d2e0df7fd9fbd3ec71770c6c0"
+    },
+    {
+      "id": "SHINRA_VICTORY_01",
+      "key": "54b5f950f097eb0cddc0b8cb69984e8c50ea805797d5e4d351ae812afbb17b95"
+    },
+    {
+      "id": "SHINRA_VICTORY_02",
+      "key": "a97a1b39bf17aa2c853a8c142c451398555f4164cf4fc5c64d014e17146d19e2"
+    },
+    {
+      "id": "SHINRA_VICTORY_03",
+      "key": "03ac978a43f0e62e7b2deb709da0c9455eac0e3526f94c6396d4066fa277c8f0"
+    },
+    {
+      "id": "SHINRA_VICTORY_04",
+      "key": "ff8d0c61aabdb814d22c21097eb8aea2df524ec160968b769dd4d235a784f4fd"
+    },
+    {
+      "id": "AEGIS_SELECT_01",
+      "key": "0dc340d803082a0d98d6d412116948bbcf873684bd0800846259f2ade3cc2854"
+    },
+    {
+      "id": "AEGIS_SELECT_02",
+      "key": "e3c194968a91aced180f0834de6f0c816a35f9525dc90228ed58b03904c5ffcb"
+    },
+    {
+      "id": "AEGIS_SELECT_03",
+      "key": "23e55bc7f92a3b1655430bc83b8bedf426d374f28c3ca4a0256c407981e2e4e0"
+    },
+    {
+      "id": "AEGIS_SELECT_04",
+      "key": "a0c18bff6524b5945f06fa94301601df426aaf0acaedc0c93549189c3332bcdb"
+    },
+    {
+      "id": "AEGIS_ROSTER_01",
+      "key": "ca76e57379b1042c82d4b86cced6b3559c34cffecad426bd76fc2d415cd74db6"
+    },
+    {
+      "id": "AEGIS_ROSTER_02",
+      "key": "035110988892d90260097b129a3572798e81a9c420641cc4e6ac9ad50b1a4427"
+    },
+    {
+      "id": "AEGIS_ROSTER_03",
+      "key": "9eef01f34db24236fb4f0fccaac77ef2ed69265faff574d6117cef9ffda4274e"
+    },
+    {
+      "id": "AEGIS_SPRITE_01",
+      "key": "3c6f3ad74d3137966165283c197d3be4d9c91b09aaeaca614f2960afc3975748"
+    },
+    {
+      "id": "AEGIS_SPRITE_02",
+      "key": "a89209893c2c548e14fa49e959cdbfa7baf54f02c490abf36f2fa3e4e07f8eaa"
+    },
+    {
+      "id": "AEGIS_VICTORY_01",
+      "key": "6d2dac5df929890c2f7abd1a8e9f433d99909ce6e451d912097bf2c97a10be07"
+    },
+    {
+      "id": "AEGIS_VICTORY_02",
+      "key": "87576862af02da7b32b8471620bba13f2c0de03e8a12e94cf9a41ed725d12b04"
+    },
+    {
+      "id": "AEGIS_VICTORY_03",
+      "key": "a7e81d0d7fddc6a78c05a6c3769539d62ebcfebd2e5b5a7af8c5194288b511e1"
+    },
+    {
+      "id": "AEGIS_VICTORY_04",
+      "key": "be1efbbd738f35b44c7750d5c656c9a040ae01f210126b8f647bf1419a489d23"
+    },
+    {
+      "id": "JADE_SELECT_01",
+      "key": "b990cc11ab87a8e85d6bac28afdb8221aafb5f31441aa7e9cf9ca11890bb4505"
+    },
+    {
+      "id": "JADE_SELECT_02",
+      "key": "70bf00acfb0ec18ee65bb32a1f2afb2a358bd6959789d6e784573de08e3e42d3"
+    },
+    {
+      "id": "JADE_SELECT_03",
+      "key": "f16b367d315c760dc6337aed1d7f5dc9e039e7cabfc2a90a7ded994c41ef5358"
+    },
+    {
+      "id": "JADE_SELECT_04",
+      "key": "8bbce2c6d1014886bac10e0a21d9719dff78a53f66b9c2805b7a2415bbdfb372"
+    },
+    {
+      "id": "JADE_ROSTER_01",
+      "key": "3c259ca7e156817c5b6755f7c4676ebbce50dbd9fa00fec445a866ec3de5f0ed"
+    },
+    {
+      "id": "JADE_ROSTER_02",
+      "key": "559660ad12761c8d7d8c1fa78d29307e43cd916a1694d9166eec4cbdd57cdabf"
+    },
+    {
+      "id": "JADE_ROSTER_03",
+      "key": "c09360bd7df25284dddf780eadc750eaa44c19a8d65cfdc8062d09d1c31bd467"
+    },
+    {
+      "id": "JADE_SPRITE_01",
+      "key": "9caccbb4dfcb91589fd28e5d2197f0b4602b1e7d52547e2d573c110de597d53f"
+    },
+    {
+      "id": "JADE_SPRITE_02",
+      "key": "04faf56125598bd99b7c0f2e0136bd4aa546bcd29aacbf4943050bc20c668f61"
+    },
+    {
+      "id": "JADE_VICTORY_01",
+      "key": "34705b4767c5fbdee8b38c1373b92e3df1f242b71c7c251795d95c074ce46c0e"
+    },
+    {
+      "id": "JADE_VICTORY_02",
+      "key": "54f42706ce25147da045645934d4652850bdfe4de7f57144196cc6476ac928b8"
+    },
+    {
+      "id": "JADE_VICTORY_03",
+      "key": "d9907e2ac5d87f8fac6bbd93adecb24d0b76a5c9348c0cac54cfdecdf3588326"
+    },
+    {
+      "id": "JADE_VICTORY_04",
+      "key": "7f959aad210c331daec118c4e1421a47d96e7661ca183aa75d6c4b2eca912871"
+    },
+    {
+      "id": "GORATH_SELECT_01",
+      "key": "d2e52581758e50058e973ccd28a8178c34a2c328d2146e33c0ed18bf84de78f2"
+    },
+    {
+      "id": "GORATH_SELECT_02",
+      "key": "bef6a22ca67c44c401ff9e9183f08302179935b7923cb32100f17b5416dade0b"
+    },
+    {
+      "id": "GORATH_SELECT_03",
+      "key": "d930ebfae207d3a2a73f892aa40b593c8cef8eb53b569f96425d51d413c5af28"
+    },
+    {
+      "id": "GORATH_ROSTER_01",
+      "key": "2c6ec536adf4bb26207716f5ec0c01c486a45e6ac35d760191a46746949fe645"
+    },
+    {
+      "id": "GORATH_ROSTER_02",
+      "key": "dae23acd07772e7a7d5f8c5edb1f08e9c969f7f4612a516e7a2349920d8ca91e"
+    },
+    {
+      "id": "GORATH_ROSTER_03",
+      "key": "e4e8ff1246c7329d66706debac0dd49cca251342ba7266887ceebcd58ed76cbf"
+    },
+    {
+      "id": "GORATH_SPRITE_01",
+      "key": "1aba375fb45b03bc8fdeaf0b9472dde6176dcc53acd8b4e5c3764b7912b3f5af"
+    },
+    {
+      "id": "GORATH_SPRITE_02",
+      "key": "412181a53fccd74dcfc84c5b43ae39fb90f3d8c29ef91c9de22c6d7268f0330b"
+    },
+    {
+      "id": "GORATH_VICTORY_01",
+      "key": "a5a9ee2264d6267054b1c97e4e162dc2cbf3f71b1e8a376d914da53f4bffbf1f"
+    },
+    {
+      "id": "GORATH_VICTORY_02",
+      "key": "a95ec992999a1e44a071eb18668251bde5b531c433170482d63e21261a330e4d"
+    },
+    {
+      "id": "GORATH_VICTORY_03",
+      "key": "357f3240141bf7668f976f3476ad5e446fb00a4b352d7b9608ab4a4d40f50571"
+    },
+    {
+      "id": "GORATH_VICTORY_04",
+      "key": "546b0b4b3c66da9b0f1aaf4d12bca57eb6f0aae014da56ee6a0ebed386c9919f"
+    },
+    {
+      "id": "TITAN_SELECT_01",
+      "key": "8f3e8bb4b82105481b0de7f4a83b4c86d8d740dc07847df69cd2c44ee0160849"
+    },
+    {
+      "id": "TITAN_SELECT_02",
+      "key": "f5faa79b885c50130c82535ae150debcd0d13ea455740131b367251816fa2fc7"
+    },
+    {
+      "id": "TITAN_SELECT_03",
+      "key": "271a29b5a3cb35018254177b1029e9330b331ddfb2f52440c11aea7feb5d041d"
+    },
+    {
+      "id": "TITAN_SELECT_04",
+      "key": "4a71bb2a4dde39b1fb29e11911577927528cd6d3548067e187f70616ad6f8896"
+    },
+    {
+      "id": "TITAN_ROSTER_01",
+      "key": "b331fc6e6d45b52a5c0747fb9dc8b42977384252e33fd97962e17335e17cd2d5"
+    },
+    {
+      "id": "TITAN_ROSTER_02",
+      "key": "20c91515f32212924b3fde0d1364fc2f4d774c1d7f254ee357bde1525e090645"
+    },
+    {
+      "id": "TITAN_ROSTER_03",
+      "key": "6cf1c39aeddf9095bbe53c03bd6eca6420280b00252a24e72ccf81ea11d33f57"
+    },
+    {
+      "id": "TITAN_SPRITE_01",
+      "key": "687691a5b6d02b824be3ae3b783fa4792b64988f4a7542ed7365e24d986bf988"
+    },
+    {
+      "id": "TITAN_SPRITE_02",
+      "key": "6bac424479b57e1db60c301a1df55520e73f90a6f4c7300a63fa771c54472240"
+    },
+    {
+      "id": "TITAN_VICTORY_01",
+      "key": "17d3731e1d0ad72ba59f6572518be250b55e6ee198936d488897519c84356366"
+    },
+    {
+      "id": "TITAN_VICTORY_02",
+      "key": "903e0e73183702bca34dd6e30dc30cd7e9bacf550004efd2a58aff02aa02e345"
+    },
+    {
+      "id": "TITAN_VICTORY_03",
+      "key": "ecd63699d37a073c64343fc3559498b7d317929bc1fb722cf6116c936febdd9c"
+    },
+    {
+      "id": "TITAN_VICTORY_04",
+      "key": "7868717bedc0c51854a405337ff66fa4606312053f75a5402d02727c77fdedaf"
+    },
+    {
+      "id": "FROST_SELECT_01",
+      "key": "109544f42be2aab04d772b23de168ae64c435d44b0405387609efad608b4b455"
+    },
+    {
+      "id": "FROST_SELECT_02",
+      "key": "134529d593175df60683e8ca0e426aea731245233edb2a1231ed41c052f90d09"
+    },
+    {
+      "id": "FROST_SELECT_03",
+      "key": "71ce12e9d74d1d9840acaa2157fee22ab4e4ce96e0f3f8b77f6490925ab75afd"
+    },
+    {
+      "id": "FROST_SELECT_04",
+      "key": "88a0189983bc0e25bbbca8510e1ac837e633596f2b9a1e56174f699871fc2d4a"
+    },
+    {
+      "id": "FROST_ROSTER_01",
+      "key": "74c26f63193d0d15a9863f5c83abdf3faadcadbd3bd2caf09524381ba006367a"
+    },
+    {
+      "id": "FROST_ROSTER_02",
+      "key": "79407a7052bd75c4acc269ad25c103fd209d686f926295d7160e2df899ef417a"
+    },
+    {
+      "id": "FROST_ROSTER_03",
+      "key": "ea55e50aed72aa4c5bbba60bbddab6f605df84dcdf121ff72ec2d2a2582beafb"
+    },
+    {
+      "id": "FROST_ROSTER_04",
+      "key": "e1a0232ec3ea83259964a7273895e97dcfdef243d33a6b1cb9de7e8d1bf991f5"
+    },
+    {
+      "id": "FROST_SPRITE_01",
+      "key": "8820159a3da83ca41343052ab4596b2c8b21faad9bfcdea0350ab3f0cda69c2e"
+    },
+    {
+      "id": "FROST_SPRITE_02",
+      "key": "f546d9d815f72c77ef6d33505baee5d695176f12f5e2f0836f6f085ad2a042f3"
+    },
+    {
+      "id": "FROST_VICTORY_01",
+      "key": "8afed65d8f325a4590c56b771d9ab95b33a7dd3bb29f727727c01fda7362e458"
+    },
+    {
+      "id": "FROST_VICTORY_02",
+      "key": "915f16c30de053acf3f650533d9a19c7220815c0bbd060e24f6970f369978317"
+    },
+    {
+      "id": "FROST_VICTORY_03",
+      "key": "2b9d13047a03ff16b81232758f0f2406012fc7f20e9a6b154726f4574abd79f5"
+    },
+    {
+      "id": "FROST_VICTORY_04",
+      "key": "5021cf16f441e0ceb67ffffbbf0699bb2de619f6c7ec7c3c53f9da95ea75acf5"
+    },
+    {
+      "id": "FROST_VICTORY_05",
+      "key": "22c9ae84a2d04a466b047cf27ffd2c93cab1dc87eeca1ecdd8ea3be155f5f675"
+    },
+    {
+      "id": "SENJI_SELECT_01",
+      "key": "a12bfc6dba1d5b24fb0b17ea848e1c03532cc33ec5838bb6e3c74d2bc3247e05"
+    },
+    {
+      "id": "SENJI_SELECT_02",
+      "key": "ec55dd570209fc71a44a89618fe93b0381643de67d0d46890ad2455efdec1f81"
+    },
+    {
+      "id": "SENJI_SELECT_03",
+      "key": "b52188f0b9d6da0311053e7a8bc8629763690e9e294b034d1456c186ae69bbf3"
+    },
+    {
+      "id": "SENJI_SELECT_04",
+      "key": "d14a48f4df4e4315257357dc00670762455d52a2e7d02b2ecf2dfaf1b2e9b63f"
+    },
+    {
+      "id": "SENJI_ROSTER_01",
+      "key": "0a9c587c830093c90dbea1b8de6328b4a0e57a4e3267f47e59cc9e889b1098b4"
+    },
+    {
+      "id": "SENJI_ROSTER_02",
+      "key": "8a5ed03036725cb6711159f88dbccda9e77fde61d0256eab6f14720952036317"
+    },
+    {
+      "id": "SENJI_ROSTER_03",
+      "key": "e8739fa2c41b6ac6c672c7b42a697ae302940d87fe0d14590b31ac6166131474"
+    },
+    {
+      "id": "SENJI_SPRITE_01",
+      "key": "a7202ea94b0480ded353b25be91de3ac1b72fa424ba7ae459eb4afbba92b9478"
+    },
+    {
+      "id": "SENJI_SPRITE_02",
+      "key": "b13edbd26fd5bf523fcaafbf52ab2bc2ac0a2bc3d5e56c282010362afc17824e"
+    },
+    {
+      "id": "SENJI_VICTORY_01",
+      "key": "ea5eef5dbd40feff571e4a72318dcc467f3d4000532aaf30dc7142d5314a0f8d"
+    },
+    {
+      "id": "SENJI_VICTORY_02",
+      "key": "5d296c3a66049ebd8e7f73ad9484ca828b32cbe75b71eb995cd9623df04f8cd1"
+    },
+    {
+      "id": "SENJI_VICTORY_03",
+      "key": "19e78fb954717b4e1d7f8fbe480a9fdeb4839ba8ce2112d9d6d08759fa98d3db"
+    },
+    {
+      "id": "SENJI_VICTORY_04",
+      "key": "6ef030807fe3fb96ebaecb9d892edd453f4cf3af1b3e297775ce48b3b730babe"
+    }
+  ]
+}

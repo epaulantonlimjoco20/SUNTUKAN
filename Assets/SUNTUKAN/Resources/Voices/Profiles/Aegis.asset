@@ -1,0 +1,1654 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2244bb84b215b264981193d63376f307, type: 3}
+  m_Name: Aegis
+  m_EditorClassIdentifier: Assembly-CSharp::Suntukan.CharacterVoiceProfile
+  identity:
+    characterId: aegis
+    displayName: Aegis
+    title: The Last Oath
+    fightingStyle: Paladin Knight
+    specialMove: Divine Strike
+    voiceId: pNInz6obpgDQGcFmaJgB
+    voiceName: Adam - Dominant, Firm
+    source: premade
+    description: Noble, protective and principled. Mature commanding baritone; formal, respectful language and controlled heroic cries. Optional subtle helmet resonance.
+    backstory: A former royal champion who left a corrupt knightly order to defend the innocent. Aegis measures honor through actions and carries the memory of those he could not save.
+    modelId: eleven_flash_v2_5
+    deliveryStyle: Noble, protective and principled. Mature commanding baritone; formal, respectful language and controlled heroic cries. Optional subtle helmet resonance.
+    approvalStatus: approved
+    configuredAt: 2026-10-25
+    notes: User waived additional approval after V20 auditions; accepted technically validated audition AEGIS_SELECT_02.
+    accentHex: '#E9C567'
+    processing: helmet
+    version: 2
+    defaultVolume: 1
+    combatFrequency: 0.55
+    settings:
+      stability: 0.6
+      similarity_boost: 0.75
+      speed: 1
+    categoryModels:
+    - category: Selection
+      modelId: eleven_v4
+    - category: RosterPreview
+      modelId: eleven_v4
+    - category: SpritePreview
+      modelId: eleven_v4
+    - category: MatchVictory
+      modelId: eleven_v4
+    pronunciationDictionaries: []
+  dialogue:
+  - id: AEGIS_INTRO_01
+    characterId: aegis
+    category: Intro
+    subtitleText: Stand and face me.
+    spokenText: Stand and face me.
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_INTRO_02
+    characterId: aegis
+    category: Intro
+    subtitleText: I shall not retreat.
+    spokenText: I shall not retreat.
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_INTRO_03
+    characterId: aegis
+    category: Intro
+    subtitleText: Let our actions decide.
+    spokenText: Let our actions decide.
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_INTRO_04
+    characterId: aegis
+    category: Intro
+    subtitleText: An oath is measured by what it costs to keep.
+    spokenText: An oath is measured by what it costs to keep.
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_INTRO_05
+    characterId: aegis
+    category: Intro
+    subtitleText: May this battle be honorable.
+    spokenText: May this battle be honorable.
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_LIGHT_01
+    characterId: aegis
+    category: LightAttack
+    subtitleText: Hah!
+    spokenText: Hah!
+    direction: 
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_LIGHT_02
+    characterId: aegis
+    category: LightAttack
+    subtitleText: Hup!
+    spokenText: Hup!
+    direction: 
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_LIGHT_03
+    characterId: aegis
+    category: LightAttack
+    subtitleText: Stand firm!
+    spokenText: Stand firm!
+    direction: 
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_LIGHT_04
+    characterId: aegis
+    category: LightAttack
+    subtitleText: 
+    spokenText: 
+    direction: Strong short grunt.
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: AEGIS_LIGHT_05
+    characterId: aegis
+    category: LightAttack
+    subtitleText: There!
+    spokenText: There!
+    direction: 
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_LIGHT_06
+    characterId: aegis
+    category: LightAttack
+    subtitleText: Hrah!
+    spokenText: Hrah!
+    direction: 
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_HEAVY_01
+    characterId: aegis
+    category: HeavyAttack
+    subtitleText: BEGONE!
+    spokenText: BEGONE!
+    direction: 
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_HEAVY_02
+    characterId: aegis
+    category: HeavyAttack
+    subtitleText: STAND ASIDE!
+    spokenText: STAND ASIDE!
+    direction: 
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_HEAVY_03
+    characterId: aegis
+    category: HeavyAttack
+    subtitleText: FACE ME!
+    spokenText: FACE ME!
+    direction: 
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_HEAVY_04
+    characterId: aegis
+    category: HeavyAttack
+    subtitleText: YAAH!
+    spokenText: YAAH!
+    direction: 
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_HEAVY_05
+    characterId: aegis
+    category: HeavyAttack
+    subtitleText: 
+    spokenText: 
+    direction: Powerful exertion shout.
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: AEGIS_BLOCK_01
+    characterId: aegis
+    category: Block
+    subtitleText: Not enough.
+    spokenText: Not enough.
+    direction: 
+    targetId: 
+    emotionalDelivery: Block
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_BLOCK_02
+    characterId: aegis
+    category: Block
+    subtitleText: My guard holds.
+    spokenText: My guard holds.
+    direction: 
+    targetId: 
+    emotionalDelivery: Block
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_BLOCK_03
+    characterId: aegis
+    category: Block
+    subtitleText: I endure!
+    spokenText: I endure!
+    direction: 
+    targetId: 
+    emotionalDelivery: Block
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_HURT_01
+    characterId: aegis
+    category: Hurt
+    subtitleText: Grrh!
+    spokenText: Grrh!
+    direction: 
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_HURT_02
+    characterId: aegis
+    category: Hurt
+    subtitleText: Ngh!
+    spokenText: Ngh!
+    direction: 
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_HURT_03
+    characterId: aegis
+    category: Hurt
+    subtitleText: I endure!
+    spokenText: I endure!
+    direction: 
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_HURT_04
+    characterId: aegis
+    category: Hurt
+    subtitleText: 
+    spokenText: 
+    direction: Armor-impact grunt.
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: heavy
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: AEGIS_HURT_05
+    characterId: aegis
+    category: Hurt
+    subtitleText: 
+    spokenText: 
+    direction: Heavy pain reaction.
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: heavy
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: AEGIS_HURT_06
+    characterId: aegis
+    category: Hurt
+    subtitleText: 
+    spokenText: 
+    direction: Exhausted breath.
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: AEGIS_LOW_01
+    characterId: aegis
+    category: LowHealth
+    subtitleText: My oath... remains.
+    spokenText: My oath... remains.
+    direction: 
+    targetId: 
+    emotionalDelivery: LowHealth
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 55
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_LOW_02
+    characterId: aegis
+    category: LowHealth
+    subtitleText: I will not fall.
+    spokenText: I will not fall.
+    direction: 
+    targetId: 
+    emotionalDelivery: LowHealth
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 55
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_LOW_03
+    characterId: aegis
+    category: LowHealth
+    subtitleText: There is still hope.
+    spokenText: There is still hope.
+    direction: 
+    targetId: 
+    emotionalDelivery: LowHealth
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 55
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_TAUNT_01
+    characterId: aegis
+    category: Taunt
+    subtitleText: Do not mistake restraint for weakness.
+    spokenText: Do not mistake restraint for weakness.
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_TAUNT_02
+    characterId: aegis
+    category: Taunt
+    subtitleText: Is this truly your resolve?
+    spokenText: Is this truly your resolve?
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_TAUNT_03
+    characterId: aegis
+    category: Taunt
+    subtitleText: You must stand stronger.
+    spokenText: You must stand stronger.
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_TAUNT_04
+    characterId: aegis
+    category: Taunt
+    subtitleText: Show me your conviction.
+    spokenText: Show me your conviction.
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_TAUNT_05
+    characterId: aegis
+    category: Taunt
+    subtitleText: Your courage is being tested.
+    spokenText: Your courage is being tested.
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_ROUND_WIN_01
+    characterId: aegis
+    category: RoundVictory
+    subtitleText: Honor prevails.
+    spokenText: Honor prevails.
+    direction: 
+    targetId: 
+    emotionalDelivery: RoundVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_ROUND_WIN_02
+    characterId: aegis
+    category: RoundVictory
+    subtitleText: I remain standing.
+    spokenText: I remain standing.
+    direction: 
+    targetId: 
+    emotionalDelivery: RoundVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_ROUND_WIN_03
+    characterId: aegis
+    category: RoundVictory
+    subtitleText: Well fought.
+    spokenText: Well fought.
+    direction: 
+    targetId: 
+    emotionalDelivery: RoundVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_KO_01
+    characterId: aegis
+    category: Knockout
+    subtitleText: Forgive me... my duty...
+    spokenText: Forgive me... my duty...
+    direction: 
+    targetId: 
+    emotionalDelivery: Knockout
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 100
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: AEGIS_KO_02
+    characterId: aegis
+    category: Knockout
+    subtitleText: I have... failed...
+    spokenText: I have... failed...
+    direction: 
+    targetId: 
+    emotionalDelivery: Knockout
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 100
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: AEGIS_KO_03
+    characterId: aegis
+    category: Knockout
+    subtitleText: My oath... remains...
+    spokenText: My oath... remains...
+    direction: 
+    targetId: 
+    emotionalDelivery: Knockout
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 100
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: AEGIS_SPECIALACTIVATION_01
+    characterId: aegis
+    category: SpecialActivation
+    subtitleText: BY MY OATH!
+    spokenText: BY MY OATH!
+    direction: 
+    targetId: 
+    emotionalDelivery: SpecialActivation
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 80
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_SPECIALRELEASE_01
+    characterId: aegis
+    category: SpecialRelease
+    subtitleText: THE LIGHT ANSWERS!
+    spokenText: THE LIGHT ANSWERS!
+    direction: 
+    targetId: 
+    emotionalDelivery: SpecialRelease
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_SPECIALIMPACT_01
+    characterId: aegis
+    category: SpecialImpact
+    subtitleText: DIVINE STRIKE!
+    spokenText: DIVINE STRIKE!
+    direction: 
+    targetId: 
+    emotionalDelivery: SpecialImpact
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 85
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_SPECIALALTERNATIVE_01
+    characterId: aegis
+    category: SpecialAlternative
+    subtitleText: FOR THOSE I PROTECT!
+    spokenText: FOR THOSE I PROTECT!
+    direction: 
+    targetId: 
+    emotionalDelivery: SpecialAlternative
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_TAGIN_01
+    characterId: aegis
+    category: TagIn
+    subtitleText: You have my shield!
+    spokenText: You have my shield!
+    direction: 
+    targetId: 
+    emotionalDelivery: TagIn
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 55
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_TAGOUT_01
+    characterId: aegis
+    category: TagOut
+    subtitleText: The battle is yours!
+    spokenText: The battle is yours!
+    direction: 
+    targetId: 
+    emotionalDelivery: TagOut
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 50
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_PARTNERINJURED_01
+    characterId: aegis
+    category: PartnerInjured
+    subtitleText: Stand strong, ally!
+    spokenText: Stand strong, ally!
+    direction: 
+    targetId: 
+    emotionalDelivery: PartnerInjured
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_PARTNERKO_01
+    characterId: aegis
+    category: PartnerKO
+    subtitleText: I will carry our duty!
+    spokenText: I will carry our duty!
+    direction: 
+    targetId: 
+    emotionalDelivery: PartnerKO
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_TEAMVICTORY_01
+    characterId: aegis
+    category: TeamVictory
+    subtitleText: Together, we prevailed.
+    spokenText: Together, we prevailed.
+    direction: 
+    targetId: 
+    emotionalDelivery: TeamVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_FINALROUND_01
+    characterId: aegis
+    category: FinalRound
+    subtitleText: This is where I make my stand.
+    spokenText: This is where I make my stand.
+    direction: 
+    targetId: 
+    emotionalDelivery: FinalRound
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_PARTNERCRITICAL_01
+    characterId: aegis
+    category: PartnerCritical
+    subtitleText: Hold on, my friend!
+    spokenText: Hold on, my friend!
+    direction: 
+    targetId: 
+    emotionalDelivery: PartnerCritical
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_TAGCOMBOSTART_01
+    characterId: aegis
+    category: TagComboStart
+    subtitleText: Strike as one!
+    spokenText: Strike as one!
+    direction: 
+    targetId: 
+    emotionalDelivery: TagComboStart
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_TAGCOMBOSUCCESS_01
+    characterId: aegis
+    category: TagComboSuccess
+    subtitleText: Our resolve is united!
+    spokenText: Our resolve is united!
+    direction: 
+    targetId: 
+    emotionalDelivery: TagComboSuccess
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_TAGCOMBOFAIL_01
+    characterId: aegis
+    category: TagComboFail
+    subtitleText: Regroup. Stay vigilant.
+    spokenText: Regroup. Stay vigilant.
+    direction: 
+    targetId: 
+    emotionalDelivery: TagComboFail
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_FINALSURVIVOR_01
+    characterId: aegis
+    category: FinalSurvivor
+    subtitleText: I shall stand for us both.
+    spokenText: I shall stand for us both.
+    direction: 
+    targetId: 
+    emotionalDelivery: FinalSurvivor
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_TEAMDEFEAT_01
+    characterId: aegis
+    category: TeamDefeat
+    subtitleText: We shall rise again.
+    spokenText: We shall rise again.
+    direction: 
+    targetId: 
+    emotionalDelivery: TeamDefeat
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_MATCHPOINT_01
+    characterId: aegis
+    category: MatchPoint
+    subtitleText: One final duty remains.
+    spokenText: One final duty remains.
+    direction: 
+    targetId: 
+    emotionalDelivery: MatchPoint
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 60
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_MIRROR_01
+    characterId: aegis
+    category: Mirror
+    subtitleText: Then let us test our conviction.
+    spokenText: Then let us test our conviction.
+    direction: 
+    targetId: 
+    emotionalDelivery: Mirror
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_ASSIST_01
+    characterId: aegis
+    category: Assist
+    subtitleText: I stand with you!
+    spokenText: I stand with you!
+    direction: 
+    targetId: 
+    emotionalDelivery: Assist
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_GRAB_01
+    characterId: aegis
+    category: Grapple
+    subtitleText: Yield!
+    spokenText: Yield!
+    direction: 
+    targetId: 
+    emotionalDelivery: Grapple
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_DODGE_01
+    characterId: aegis
+    category: Dodge
+    subtitleText: Your strike passes.
+    spokenText: Your strike passes.
+    direction: 
+    targetId: 
+    emotionalDelivery: Dodge
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_COUNTER_01
+    characterId: aegis
+    category: Counter
+    subtitleText: Your guard falters!
+    spokenText: Your guard falters!
+    direction: 
+    targetId: 
+    emotionalDelivery: Counter
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_ULTIMATEACTIVATION_01
+    characterId: aegis
+    category: UltimateActivation
+    subtitleText: MY OATH WILL NOT BREAK!
+    spokenText: MY OATH WILL NOT BREAK!
+    direction: 
+    targetId: 
+    emotionalDelivery: UltimateActivation
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 95
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_SPECIALIMPACT_02
+    characterId: aegis
+    category: SpecialImpact
+    subtitleText: JUDGMENT!
+    spokenText: JUDGMENT!
+    direction: 
+    targetId: 
+    emotionalDelivery: SpecialImpact
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 85
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_RIVAL_DRAVEN_02
+    characterId: aegis
+    category: Rival
+    subtitleText: Rules can be broken. Principles cannot.
+    spokenText: Rules can be broken. Principles cannot.
+    direction: 
+    targetId: draven
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: AEGIS_RIVAL_SENJI_01
+    characterId: aegis
+    category: Rival
+    subtitleText: Master Senji. It is an honor.
+    spokenText: Master Senji. It is an honor.
+    direction: 
+    targetId: senji
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: AEGIS_RIVAL_SENJI_03
+    characterId: aegis
+    category: Rival
+    subtitleText: I shall fight with everything I possess.
+    spokenText: I shall fight with everything I possess.
+    direction: 
+    targetId: senji
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: AEGIS_RIVAL_GORATH_01
+    characterId: aegis
+    category: Rival
+    subtitleText: You will harm no one while I stand.
+    spokenText: You will harm no one while I stand.
+    direction: 
+    targetId: gorath
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: AEGIS_RIVAL_GORATH_03
+    characterId: aegis
+    category: Rival
+    subtitleText: You may try.
+    spokenText: You may try.
+    direction: 
+    targetId: gorath
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: AEGIS_RIVAL_FROST_01
+    characterId: aegis
+    category: Rival
+    subtitleText: You carry a heavy burden, mage.
+    spokenText: You carry a heavy burden, mage.
+    direction: 
+    targetId: frost
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: AEGIS_RIVAL_FROST_03
+    characterId: aegis
+    category: Rival
+    subtitleText: Then accept my respect.
+    spokenText: Then accept my respect.
+    direction: 
+    targetId: frost
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: AEGIS_TEAMINTRO_TITAN_02
+    characterId: aegis
+    category: TeamIntro
+    subtitleText: And I shall cover you!
+    spokenText: And I shall cover you!
+    direction: 
+    targetId: titan
+    emotionalDelivery: TeamIntro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: AEGIS_TEAMINTRO_GORATH_01
+    characterId: aegis
+    category: TeamIntro
+    subtitleText: Control your destruction, beast!
+    spokenText: Control your destruction, beast!
+    direction: 
+    targetId: gorath
+    emotionalDelivery: TeamIntro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: AEGIS_RIVALVICTORY_01
+    characterId: aegis
+    category: RivalVictory
+    subtitleText: Let this defeat strengthen your resolve.
+    spokenText: Let this defeat strengthen your resolve.
+    direction: 
+    targetId: draven
+    emotionalDelivery: RivalVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_RIVALVICTORY_02
+    characterId: aegis
+    category: RivalVictory
+    subtitleText: Let this defeat strengthen your resolve.
+    spokenText: Let this defeat strengthen your resolve.
+    direction: 
+    targetId: senji
+    emotionalDelivery: RivalVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_RIVALVICTORY_03
+    characterId: aegis
+    category: RivalVictory
+    subtitleText: Let this defeat strengthen your resolve.
+    spokenText: Let this defeat strengthen your resolve.
+    direction: 
+    targetId: gorath
+    emotionalDelivery: RivalVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_RIVALVICTORY_04
+    characterId: aegis
+    category: RivalVictory
+    subtitleText: Let this defeat strengthen your resolve.
+    spokenText: Let this defeat strengthen your resolve.
+    direction: 
+    targetId: frost
+    emotionalDelivery: RivalVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_SELECT_01
+    characterId: aegis
+    category: Selection
+    subtitleText: For honor and duty.
+    spokenText: For honor and duty.
+    direction: Deep, solemn conviction
+    targetId: 
+    emotionalDelivery: Deep, solemn conviction
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: f0742dca50a7a62498c5a944972496bb, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_SELECT_02
+    characterId: aegis
+    category: Selection
+    subtitleText: My oath remains unbroken.
+    spokenText: My oath remains unbroken.
+    direction: Steady power
+    targetId: 
+    emotionalDelivery: Steady power
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: e387ec19b2b817e48bbb15714e5a2a8c, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_SELECT_03
+    characterId: aegis
+    category: Selection
+    subtitleText: Let justice be served.
+    spokenText: Let justice be served.
+    direction: Commanding
+    targetId: 
+    emotionalDelivery: Commanding
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: c58bfe772dee1f4429750b6ed3fb8248, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_SELECT_04
+    characterId: aegis
+    category: Selection
+    subtitleText: I shall lead the charge.
+    spokenText: I shall lead the charge.
+    direction: Heroic determination
+    targetId: 
+    emotionalDelivery: Heroic determination
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 083ae8dcb448b254bae37f51eb71ccf8, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_ROSTER_01
+    characterId: aegis
+    category: RosterPreview
+    subtitleText: I am Aegis, guardian of the last oath.
+    spokenText: I am Aegis, guardian of the last oath.
+    direction: Noble introduction
+    targetId: 
+    emotionalDelivery: Noble introduction
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 686f755c9bbfd4f4e8e187c9b0f733da, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_ROSTER_02
+    characterId: aegis
+    category: RosterPreview
+    subtitleText: My blade shall defend the innocent.
+    spokenText: My blade shall defend the innocent.
+    direction: Powerful compassion
+    targetId: 
+    emotionalDelivery: Powerful compassion
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 4426c924e6e465a4f9d108be04730d57, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_ROSTER_03
+    characterId: aegis
+    category: RosterPreview
+    subtitleText: Honor is not given. It is earned.
+    spokenText: Honor is not given. It is earned.
+    direction: Firm conviction
+    targetId: 
+    emotionalDelivery: Firm conviction
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 1c0fc751afe6c0b4786478aed4242808, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_SPRITE_01
+    characterId: aegis
+    category: SpritePreview
+    subtitleText: Behold the strength of my oath.
+    spokenText: Behold the strength of my oath.
+    direction: Commanding confidence
+    targetId: 
+    emotionalDelivery: Commanding confidence
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 33df7ef13f9c7b74bb55007b911ccfbd, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_SPRITE_02
+    characterId: aegis
+    category: SpritePreview
+    subtitleText: Stand firm, warrior.
+    spokenText: Stand firm, warrior.
+    direction: Battle-hardened authority
+    targetId: 
+    emotionalDelivery: Battle-hardened authority
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: d59fc15ab02434b49954fc7564a6c5d6, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: AEGIS_VICTORY_01
+    characterId: aegis
+    category: MatchVictory
+    subtitleText: Honor has prevailed.
+    spokenText: Honor has prevailed.
+    direction: Noble calm
+    targetId: 
+    emotionalDelivery: Noble calm
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 3cc40cf3fd0edd840ac69222ad1bfe27, type: 3}
+    priority: 80
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: AEGIS_VICTORY_02
+    characterId: aegis
+    category: MatchVictory
+    subtitleText: Justice stands victorious.
+    spokenText: Justice stands victorious.
+    direction: Heroic satisfaction
+    targetId: 
+    emotionalDelivery: Heroic satisfaction
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 168e823ae98e2964c9175b077eb1003d, type: 3}
+    priority: 80
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: AEGIS_VICTORY_03
+    characterId: aegis
+    category: MatchVictory
+    subtitleText: Your courage was admirable.
+    spokenText: Your courage was admirable.
+    direction: Respectful
+    targetId: 
+    emotionalDelivery: Respectful
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 5000056858f60da45ba1d4ac562a1020, type: 3}
+    priority: 80
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: AEGIS_VICTORY_04
+    characterId: aegis
+    category: MatchVictory
+    subtitleText: My oath... shall never fall.
+    spokenText: My oath... shall never fall.
+    direction: Solemn emotion
+    targetId: 
+    emotionalDelivery: Solemn emotion
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 72379cc2bfa346647b49aae4500e9063, type: 3}
+    priority: 80
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  mixerGroup: {fileID: 0}
+  accent: {r: 0.9137255, g: 0.77254903, b: 0.40392157, a: 1}

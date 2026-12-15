@@ -1,0 +1,2962 @@
+{
+  "version": 19,
+  "sampleRate": 32000,
+  "fighters": {
+    "Draven": {
+      "light_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/light_swing_00.wav",
+        "seconds": 0.1024,
+        "peak": 0.34,
+        "rms": 0.0899,
+        "sha256": "fcefe254ec66f02893328b1980c1f8539ee9178a4ecfab1ddbd00e0b6ced38cc"
+      },
+      "light_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/light_swing_01.wav",
+        "seconds": 0.1087,
+        "peak": 0.34,
+        "rms": 0.0794,
+        "sha256": "acd90f8b33c0c3ef9d580f33ec9857d2e045b18b23a4f34a0470de6d53a2b2cc"
+      },
+      "light_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/light_hit_00.wav",
+        "seconds": 0.1511,
+        "peak": 0.52,
+        "rms": 0.0782,
+        "sha256": "d38fbdb318bc6cc7c77bf5fc4e3e8eaf83085a7b8c918fc23205450f9703eac7"
+      },
+      "light_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/light_hit_01.wav",
+        "seconds": 0.1604,
+        "peak": 0.52,
+        "rms": 0.086,
+        "sha256": "85282c26fae6a8aa65ce0bf41231f8e2e646bb9e922d4a245d407f641c1791e5"
+      },
+      "heavy_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/heavy_swing_00.wav",
+        "seconds": 0.1804,
+        "peak": 0.43,
+        "rms": 0.1278,
+        "sha256": "d775483d142737df67dcad97f695324c5aa442697ee8fa70478eb88e42dbc193"
+      },
+      "heavy_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/heavy_swing_01.wav",
+        "seconds": 0.1915,
+        "peak": 0.43,
+        "rms": 0.127,
+        "sha256": "2221ff88f06494e2befb3941e811a18e3c28ab38fae099c0b070f51be1c93fb3"
+      },
+      "heavy_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/heavy_hit_00.wav",
+        "seconds": 0.2389,
+        "peak": 0.72,
+        "rms": 0.1223,
+        "sha256": "6fd21155f481380a829332a65100f5f2420d56a8d5072a5e209f2153b62c89e2"
+      },
+      "heavy_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/heavy_hit_01.wav",
+        "seconds": 0.2536,
+        "peak": 0.72,
+        "rms": 0.11,
+        "sha256": "e011f001e5316c8e8574a19499490a57b7738e650daf83b47b1723f9114fb07d"
+      },
+      "kick_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/kick_swing_00.wav",
+        "seconds": 0.1609,
+        "peak": 0.4,
+        "rms": 0.1128,
+        "sha256": "9852714d7df128be0fb52b05b8a1c3e981235a055694fea857aaf3d95e8f688b"
+      },
+      "kick_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/kick_swing_01.wav",
+        "seconds": 0.1708,
+        "peak": 0.4,
+        "rms": 0.1007,
+        "sha256": "ff56a119114c40effef01174753e24c8e173ad0254cd928037e74e00f36a4eca"
+      },
+      "kick_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/kick_hit_00.wav",
+        "seconds": 0.1999,
+        "peak": 0.65,
+        "rms": 0.0953,
+        "sha256": "7a07e84edad6eb8613c402c6a5a463b43395cd5eaacad227384e4cc495881420"
+      },
+      "kick_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/kick_hit_01.wav",
+        "seconds": 0.2122,
+        "peak": 0.65,
+        "rms": 0.1053,
+        "sha256": "3739ef3ec3c57307bd4c1ac93ada314b11e9eecdb934ab74cdabe29f7262a39c"
+      },
+      "grab_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/grab_swing_00.wav",
+        "seconds": 0.1316,
+        "peak": 0.39,
+        "rms": 0.1235,
+        "sha256": "ab621984b9d3146e9c0f140be06cf8e74568b44d25cb8bc6bb68d044e7f26267"
+      },
+      "grab_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/grab_swing_01.wav",
+        "seconds": 0.1397,
+        "peak": 0.39,
+        "rms": 0.121,
+        "sha256": "81e48d77ac2fd5c8c132f949947eaf7cadf05ba0ca4a9aec0eb600f38e666ded"
+      },
+      "grab_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/grab_hit_00.wav",
+        "seconds": 0.2486,
+        "peak": 0.68,
+        "rms": 0.1072,
+        "sha256": "b9085b661aeab283a314c1f34eeea4d3d7447410b234853ceb2b6441f8743cce"
+      },
+      "grab_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/grab_hit_01.wav",
+        "seconds": 0.2639,
+        "peak": 0.68,
+        "rms": 0.1062,
+        "sha256": "d03ae1e5dea505321ebac99bf5523b44098677b3b1770e778208c82e58c14897"
+      },
+      "air_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/air_swing_00.wav",
+        "seconds": 0.1414,
+        "peak": 0.39,
+        "rms": 0.1076,
+        "sha256": "7b14416914c16d1007fe5149e9fa29bf584dacdb61a7b176b338b9c85c189c5b"
+      },
+      "air_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/air_swing_01.wav",
+        "seconds": 0.1501,
+        "peak": 0.39,
+        "rms": 0.1039,
+        "sha256": "f5287fa87fbad27bdac426ec55f8f716cb5e4365d3c4bf8aba4e8bbd3a091269"
+      },
+      "air_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/air_hit_00.wav",
+        "seconds": 0.1999,
+        "peak": 0.62,
+        "rms": 0.0938,
+        "sha256": "cd6d830ffa1dbdd098fcb7bee92c699aa88d8612d6faa9c852430f595299432e"
+      },
+      "air_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/air_hit_01.wav",
+        "seconds": 0.2122,
+        "peak": 0.62,
+        "rms": 0.087,
+        "sha256": "db90682c36a616cd61978c99b1aed5fa2dfb2ca0d667973e4bc4602d15c944ae"
+      },
+      "low_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/low_swing_00.wav",
+        "seconds": 0.1219,
+        "peak": 0.35,
+        "rms": 0.0915,
+        "sha256": "ff21511fad5051494fa0728f89f1c9b0a0319b3b87a95ed2d799cf9decdc12a9"
+      },
+      "low_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/low_swing_01.wav",
+        "seconds": 0.1294,
+        "peak": 0.35,
+        "rms": 0.0866,
+        "sha256": "52abb3be3e1f5d303d33038ee494ce3c5e8d3b031a9e6a610621a61960eee39f"
+      },
+      "low_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/low_hit_00.wav",
+        "seconds": 0.1706,
+        "peak": 0.56,
+        "rms": 0.089,
+        "sha256": "36cab014506524f92a274259b6aa7c6fedf41881ab694d003790d46b66d2d849"
+      },
+      "low_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/low_hit_01.wav",
+        "seconds": 0.1811,
+        "peak": 0.56,
+        "rms": 0.0828,
+        "sha256": "cd2c433b6e5b18c8064ca2afd7f320de18ee078f8e608a59f42d7e132aca742d"
+      },
+      "special_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/special_swing_00.wav",
+        "seconds": 0.2584,
+        "peak": 0.5,
+        "rms": 0.1509,
+        "sha256": "c649295c83534b60167f0f59cb970cf7950da86c63b90c8fb4c61d2cd311e0bb"
+      },
+      "special_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/special_swing_01.wav",
+        "seconds": 0.2743,
+        "peak": 0.5,
+        "rms": 0.1512,
+        "sha256": "7af99b991cdfc6177dd3292f20e81d7f69d64280e9b9b6f695d089c5379736e0"
+      },
+      "special_charge_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/special_charge_00.wav",
+        "seconds": 0.2779,
+        "peak": 0.52,
+        "rms": 0.1276,
+        "sha256": "363d5004711445da537422269fab9c0c34b145022fa8d139b915af13fc408934"
+      },
+      "special_charge_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/special_charge_01.wav",
+        "seconds": 0.295,
+        "peak": 0.52,
+        "rms": 0.1323,
+        "sha256": "ac7e4c0e12e8ff63b8d7ef3c687c4b68f429fe03c62ea162037e86c4030d481a"
+      },
+      "special_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/special_hit_00.wav",
+        "seconds": 0.3169,
+        "peak": 0.76,
+        "rms": 0.1191,
+        "sha256": "ff2efa6183a2393219a74ac0a8bc9d77ef00ee72ed502999f1631db631fcd2f2"
+      },
+      "special_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/special_hit_01.wav",
+        "seconds": 0.3364,
+        "peak": 0.76,
+        "rms": 0.111,
+        "sha256": "28f8cb94b8bf3b60e6e871a7e7604cb7e1d2669e1ac1a468f81cd4b825aacc40"
+      },
+      "ultimate_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/ultimate_swing_00.wav",
+        "seconds": 0.3559,
+        "peak": 0.56,
+        "rms": 0.163,
+        "sha256": "8a34e219713abb8a58fe24548e0f029ca68ce06b945f4cb45760ccc3d844121d"
+      },
+      "ultimate_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/ultimate_swing_01.wav",
+        "seconds": 0.3778,
+        "peak": 0.56,
+        "rms": 0.1568,
+        "sha256": "23aa00c4fdd67f6419bf043ba86ea35e3eb20a881f79b319d8c1ee2771746afd"
+      },
+      "ultimate_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/ultimate_hit_00.wav",
+        "seconds": 0.3949,
+        "peak": 0.8,
+        "rms": 0.1114,
+        "sha256": "bfa9fba9afebb6bcd9aec633555ae84f7127ef60f2ae1d079de9cb4514e3388c"
+      },
+      "ultimate_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/ultimate_hit_01.wav",
+        "seconds": 0.4192,
+        "peak": 0.8,
+        "rms": 0.1019,
+        "sha256": "1a1faa24edfaf49b0050bb5c7f51f05f7d8e5a2c4ee9837f1ca96365c2881600"
+      },
+      "guard_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/guard_00.wav",
+        "seconds": 0.1511,
+        "peak": 0.57,
+        "rms": 0.0941,
+        "sha256": "6604ce18145bb7d811f201479b8414bbc3eb312eebae62f9657675a09836d5ac"
+      },
+      "guard_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/guard_01.wav",
+        "seconds": 0.1604,
+        "peak": 0.57,
+        "rms": 0.0904,
+        "sha256": "000f1ed4d4ef84c7761cb539c590f91b10ede4e8d4c13e6dcea3639f45d1b9b1"
+      },
+      "hurt_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/hurt_00.wav",
+        "seconds": 0.1609,
+        "peak": 0.45,
+        "rms": 0.0917,
+        "sha256": "7b31444a0e9deb7182fe5851e6cb8f3deeeff0a29fcdb9fd63ffbf6cde8fc20d"
+      },
+      "hurt_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/hurt_01.wav",
+        "seconds": 0.1708,
+        "peak": 0.45,
+        "rms": 0.0729,
+        "sha256": "5dfb12d2d5e015a2ad815d436ce6d9c2bba1b98b76817868be8790f13821cfc8"
+      },
+      "knockout_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/knockout_00.wav",
+        "seconds": 0.4144,
+        "peak": 0.68,
+        "rms": 0.0906,
+        "sha256": "fe1995f98a817d721be0e96c2a6f75daf56c6f8a518079dea906868c141bdcd0"
+      },
+      "knockout_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/knockout_01.wav",
+        "seconds": 0.4399,
+        "peak": 0.68,
+        "rms": 0.087,
+        "sha256": "765cd60bd274f766efe3ce2c3e3769c6499df992186873b3a30d67fb6433c645"
+      },
+      "dash_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/dash_00.wav",
+        "seconds": 0.1414,
+        "peak": 0.32,
+        "rms": 0.083,
+        "sha256": "8081ffaa3c2146202e739808ce15625f4d63d86e26404783518fc59fc75e8d73"
+      },
+      "dash_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/dash_01.wav",
+        "seconds": 0.1501,
+        "peak": 0.32,
+        "rms": 0.078,
+        "sha256": "aaf8fc40d73ee7ff707e8fc8f7a39fef5309bc8cb51bee93372049ef547bf71e"
+      },
+      "dodge_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/dodge_00.wav",
+        "seconds": 0.1316,
+        "peak": 0.3,
+        "rms": 0.0823,
+        "sha256": "6367ce57d7a2f1fe43b3137f35ba50384c7b854ea9a962061e490262efbe27a2"
+      },
+      "dodge_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/dodge_01.wav",
+        "seconds": 0.1397,
+        "peak": 0.3,
+        "rms": 0.0679,
+        "sha256": "0e4aee34e40d70a1fb3cf147372fde4c2c91b2a85114270591efcdb3869238bc"
+      },
+      "jump_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/jump_00.wav",
+        "seconds": 0.1219,
+        "peak": 0.28,
+        "rms": 0.0736,
+        "sha256": "e2a850352b53adc45829bc7cf4ee0267abfcdc58ca629867834cfda532036aa8"
+      },
+      "jump_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/jump_01.wav",
+        "seconds": 0.1294,
+        "peak": 0.28,
+        "rms": 0.0784,
+        "sha256": "ce52214810bfa74ca2e042ab865ddf5a85dee0184b10bf5fe30041ce4b45d4a4"
+      },
+      "land_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/land_00.wav",
+        "seconds": 0.1414,
+        "peak": 0.42,
+        "rms": 0.0778,
+        "sha256": "e85574308e9267ef00b3f38c2d8c7d67c4d489a8348fabeb6be55b50e15164ce"
+      },
+      "land_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/land_01.wav",
+        "seconds": 0.1501,
+        "peak": 0.42,
+        "rms": 0.0742,
+        "sha256": "f95cfa1ccc1ba40960bdbcb8c8864cced6dfe9c8016c282f0ea9e0065cf2fa51"
+      },
+      "tag_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/tag_00.wav",
+        "seconds": 0.1706,
+        "peak": 0.42,
+        "rms": 0.1029,
+        "sha256": "7fef75c2cddc96caeff30988cf172da2c3f3bbda3c9a0616c6fd504c7d6e7d1a"
+      },
+      "tag_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/tag_01.wav",
+        "seconds": 0.1811,
+        "peak": 0.42,
+        "rms": 0.1074,
+        "sha256": "e0c7a0e0c92fdc4d505af7004f5d8395aae8d47e3d2be8b1a4395d94c1ab073b"
+      },
+      "assist_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/assist_00.wav",
+        "seconds": 0.1706,
+        "peak": 0.44,
+        "rms": 0.11,
+        "sha256": "3c82feb74b2ab33b8c2fba64cef8f69ea674d95c20efa97d65c1c6c5204b6c76"
+      },
+      "assist_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Draven/assist_01.wav",
+        "seconds": 0.1811,
+        "peak": 0.44,
+        "rms": 0.1113,
+        "sha256": "0bc27f265716342aecc0fb3407b865d0d67d3b8e6ecd3ea822ef93ebbd6579a7"
+      }
+    },
+    "Shinra": {
+      "light_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/light_swing_00.wav",
+        "seconds": 0.1024,
+        "peak": 0.34,
+        "rms": 0.0884,
+        "sha256": "26c7c9702f91cb6f638a1104823d49e5ddd9dee9b3992829076f1d6d63098eb3"
+      },
+      "light_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/light_swing_01.wav",
+        "seconds": 0.1087,
+        "peak": 0.34,
+        "rms": 0.0857,
+        "sha256": "711d7be9933c50c85364c05731f17f008426f10adcf0c8a3e5a7ccd34688de23"
+      },
+      "light_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/light_hit_00.wav",
+        "seconds": 0.1511,
+        "peak": 0.52,
+        "rms": 0.1153,
+        "sha256": "8c9ea5ca553afa9847ecf3ad5d20a55ab8e04b2cd788b7f8253693222baab924"
+      },
+      "light_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/light_hit_01.wav",
+        "seconds": 0.1604,
+        "peak": 0.52,
+        "rms": 0.116,
+        "sha256": "b4e8df5e2f542804b3a5b29b4cc2a5f51ca733b8857f402119a1b7b20e72630d"
+      },
+      "heavy_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/heavy_swing_00.wav",
+        "seconds": 0.1804,
+        "peak": 0.43,
+        "rms": 0.1298,
+        "sha256": "b77f6ddc7ad945afc2c5109ef724f5a8440a981f02d9ed80c7bb1e93f3e4afc9"
+      },
+      "heavy_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/heavy_swing_01.wav",
+        "seconds": 0.1915,
+        "peak": 0.43,
+        "rms": 0.1301,
+        "sha256": "6d7dadbf0883c3270c423c9dd78093af8183896d1faa182e7b720e8f5bc30fa8"
+      },
+      "heavy_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/heavy_hit_00.wav",
+        "seconds": 0.2389,
+        "peak": 0.72,
+        "rms": 0.1843,
+        "sha256": "848f373fd4dd379f4a65346ff2776e4af01e34760c89f6a8a161b1050fafe918"
+      },
+      "heavy_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/heavy_hit_01.wav",
+        "seconds": 0.2536,
+        "peak": 0.72,
+        "rms": 0.1826,
+        "sha256": "ba37102546c044601d7aa2dba4b20a477d6de7654435184d55b92dcc81c71d1e"
+      },
+      "kick_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/kick_swing_00.wav",
+        "seconds": 0.1609,
+        "peak": 0.4,
+        "rms": 0.1023,
+        "sha256": "00b7f698973f29957e81f39e262977c2d4fbadcab644765bdde1ae07dc8496fe"
+      },
+      "kick_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/kick_swing_01.wav",
+        "seconds": 0.1708,
+        "peak": 0.4,
+        "rms": 0.1036,
+        "sha256": "8f8af7172a563b4f742794390ba9cabc591ded7510d2b525608da05f46e22769"
+      },
+      "kick_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/kick_hit_00.wav",
+        "seconds": 0.1999,
+        "peak": 0.65,
+        "rms": 0.1462,
+        "sha256": "6bfcc6c460df1b736a2e56bd272d107a9abcf378d037178f08af96a3ab21caa6"
+      },
+      "kick_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/kick_hit_01.wav",
+        "seconds": 0.2122,
+        "peak": 0.65,
+        "rms": 0.1572,
+        "sha256": "21fbe637f6005b5f7ee809f5d44d4172dd2fbde7c1be4224d5b8997fd3c57c04"
+      },
+      "grab_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/grab_swing_00.wav",
+        "seconds": 0.1316,
+        "peak": 0.39,
+        "rms": 0.1167,
+        "sha256": "5a362c9300fab2c7a80e2e666564c16ab2dbf501849e8c7e1c7ea1e93cbf62cc"
+      },
+      "grab_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/grab_swing_01.wav",
+        "seconds": 0.1397,
+        "peak": 0.39,
+        "rms": 0.1239,
+        "sha256": "77e6f74739147f9bd3ac02a649ac0bc15f3aa9863449b32a2f3d12da1a763945"
+      },
+      "grab_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/grab_hit_00.wav",
+        "seconds": 0.2486,
+        "peak": 0.68,
+        "rms": 0.1881,
+        "sha256": "abc98a603aded83d6d30f00c6639cc6fd4888fbb89c14c2b7b6d9462e5b17cb1"
+      },
+      "grab_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/grab_hit_01.wav",
+        "seconds": 0.2639,
+        "peak": 0.68,
+        "rms": 0.1691,
+        "sha256": "0289b02080bcb58861f585ceb6a17acd6802510d37ac8174f435916c9d9ce9fd"
+      },
+      "air_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/air_swing_00.wav",
+        "seconds": 0.1414,
+        "peak": 0.39,
+        "rms": 0.1061,
+        "sha256": "f51b212deefb9f5b12837babecea4eff86115cc00ab965c252bdf752c53ec548"
+      },
+      "air_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/air_swing_01.wav",
+        "seconds": 0.1501,
+        "peak": 0.39,
+        "rms": 0.1066,
+        "sha256": "4351f76ab34121fa0833d2afc47157acf6069d199a132c2e7c7c7afd7e5ee5bd"
+      },
+      "air_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/air_hit_00.wav",
+        "seconds": 0.1999,
+        "peak": 0.62,
+        "rms": 0.1509,
+        "sha256": "324827fa2d00d34e4f20c26a866e199f3cdb5e08db1a9d1a5198f67304463521"
+      },
+      "air_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/air_hit_01.wav",
+        "seconds": 0.2122,
+        "peak": 0.62,
+        "rms": 0.1442,
+        "sha256": "60bbc4a904e3cf6dc501a094ee0de436b4f06d4b707aad41d0e84107cbb88169"
+      },
+      "low_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/low_swing_00.wav",
+        "seconds": 0.1219,
+        "peak": 0.35,
+        "rms": 0.086,
+        "sha256": "b01a19f331c4503852a25648f53c27263c8529497d55fe2fadaae198be9d03db"
+      },
+      "low_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/low_swing_01.wav",
+        "seconds": 0.1294,
+        "peak": 0.35,
+        "rms": 0.0829,
+        "sha256": "92bdc47b59e74e64321661074cfd759e8718238d93527964fac8b407f92c1634"
+      },
+      "low_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/low_hit_00.wav",
+        "seconds": 0.1706,
+        "peak": 0.56,
+        "rms": 0.1319,
+        "sha256": "fa25de4b842b0e10769174c3c47114e4c6ebaa76270311e1bcb8d863b7634a26"
+      },
+      "low_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/low_hit_01.wav",
+        "seconds": 0.1811,
+        "peak": 0.56,
+        "rms": 0.132,
+        "sha256": "d95f1262e8a6921f560011eb522c207be6f53df94389cc69fcb939424a341c7b"
+      },
+      "special_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/special_swing_00.wav",
+        "seconds": 0.2584,
+        "peak": 0.5,
+        "rms": 0.1518,
+        "sha256": "e730d37de5d83b2e0efd8f4697f4da561bd4c3990bea3975f624318b57525873"
+      },
+      "special_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/special_swing_01.wav",
+        "seconds": 0.2743,
+        "peak": 0.5,
+        "rms": 0.1507,
+        "sha256": "762a878b4a7306d3593016a45cf014271cd4ae1950fc566603b42929ea6417af"
+      },
+      "special_charge_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/special_charge_00.wav",
+        "seconds": 0.2779,
+        "peak": 0.52,
+        "rms": 0.1382,
+        "sha256": "96a8bdc4facb454f97eab7473028bdb8adbfb5d52c8244720a50764590130a7d"
+      },
+      "special_charge_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/special_charge_01.wav",
+        "seconds": 0.295,
+        "peak": 0.52,
+        "rms": 0.1367,
+        "sha256": "71eec48abeb4d1d48042ddf3b3efc0674b80f86e5e64787ce11e671d676f910b"
+      },
+      "special_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/special_hit_00.wav",
+        "seconds": 0.3169,
+        "peak": 0.76,
+        "rms": 0.179,
+        "sha256": "a64723296284dc4d149919ebd57741cb5ebedc3a82f05a93d5759f7643e05876"
+      },
+      "special_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/special_hit_01.wav",
+        "seconds": 0.3364,
+        "peak": 0.76,
+        "rms": 0.1877,
+        "sha256": "0e537410ba3e1273a285668bd7edeba66593e012ad68fee69bbdfc5ea1cb4a58"
+      },
+      "ultimate_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/ultimate_swing_00.wav",
+        "seconds": 0.3559,
+        "peak": 0.56,
+        "rms": 0.171,
+        "sha256": "3ed9aa8cffb14728e7850e86986ed86bc4da3ade4de8a4d86f4bbc781ddd6116"
+      },
+      "ultimate_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/ultimate_swing_01.wav",
+        "seconds": 0.3778,
+        "peak": 0.56,
+        "rms": 0.1637,
+        "sha256": "4794fbaf8e8839ba1e3dbed06087e1dff5a83f11dca84f7901d09d0873816109"
+      },
+      "ultimate_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/ultimate_hit_00.wav",
+        "seconds": 0.3949,
+        "peak": 0.8,
+        "rms": 0.2058,
+        "sha256": "383797e9a3585e28dade42503f56c0cb15956ea48f21f9a8e0d5391f31994500"
+      },
+      "ultimate_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/ultimate_hit_01.wav",
+        "seconds": 0.4192,
+        "peak": 0.8,
+        "rms": 0.1851,
+        "sha256": "e1f7dae74f03e75e845dd335ef31ce3075de58910ca0caacfb4be174fbf88153"
+      },
+      "guard_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/guard_00.wav",
+        "seconds": 0.1511,
+        "peak": 0.57,
+        "rms": 0.1419,
+        "sha256": "01ebecdb10f99fcba59eedf588f770b3a9c2643d04ea4fbb03cba1f45a9eb9d7"
+      },
+      "guard_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/guard_01.wav",
+        "seconds": 0.1604,
+        "peak": 0.57,
+        "rms": 0.1319,
+        "sha256": "1b1677ea75bf5d038857ea7b77c514b67e6384ebd22987c651e46d5b5705eb5c"
+      },
+      "hurt_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/hurt_00.wav",
+        "seconds": 0.1609,
+        "peak": 0.45,
+        "rms": 0.1067,
+        "sha256": "71efa0e2ad78b883b7dd7dcc0978c299bfb77da3ddb35e62dccf2bf6eca8b026"
+      },
+      "hurt_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/hurt_01.wav",
+        "seconds": 0.1708,
+        "peak": 0.45,
+        "rms": 0.1117,
+        "sha256": "6c8b5b08f52d7fad77a05c4c10f2763f60df4610a9c2d30280460ca549d7e99f"
+      },
+      "knockout_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/knockout_00.wav",
+        "seconds": 0.4144,
+        "peak": 0.68,
+        "rms": 0.1778,
+        "sha256": "7e9cc7aed2d64bec442a4fe7d4ecba37e3d971168027b1a812eb8109d1d75f0d"
+      },
+      "knockout_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/knockout_01.wav",
+        "seconds": 0.4399,
+        "peak": 0.68,
+        "rms": 0.1719,
+        "sha256": "e0a4d7ef33b4ef6c72e7ddc65701916b35b5bf0f74dd7a469c1ce5106db1c8be"
+      },
+      "dash_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/dash_00.wav",
+        "seconds": 0.1414,
+        "peak": 0.32,
+        "rms": 0.0827,
+        "sha256": "79dd84b3cf89a0ef801e20d0419a200e092b8b2b63f4eb510f5ccf2ed882d53d"
+      },
+      "dash_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/dash_01.wav",
+        "seconds": 0.1501,
+        "peak": 0.32,
+        "rms": 0.0834,
+        "sha256": "80d103899f70424df8cfe24681272c691e961bcc4a14af1622a070c9a7561777"
+      },
+      "dodge_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/dodge_00.wav",
+        "seconds": 0.1316,
+        "peak": 0.3,
+        "rms": 0.0796,
+        "sha256": "74a31033ada521f2e1c448e79f3f68907f73cc0f50a9277b0cc5c0f16e1ec3b6"
+      },
+      "dodge_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/dodge_01.wav",
+        "seconds": 0.1397,
+        "peak": 0.3,
+        "rms": 0.0705,
+        "sha256": "5879c4b2f6138ab619ccc3f692ebd11d98f6fb0a47d51ea521c34c773ef7e9ea"
+      },
+      "jump_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/jump_00.wav",
+        "seconds": 0.1219,
+        "peak": 0.28,
+        "rms": 0.0666,
+        "sha256": "be84a6ce7f49fcb69538f4a39e52859826f651313f3a8f7317b7256191595f17"
+      },
+      "jump_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/jump_01.wav",
+        "seconds": 0.1294,
+        "peak": 0.28,
+        "rms": 0.0723,
+        "sha256": "7ea0b4b85032021dbf8ec994a5f9916c1707c225c78c4ae05cb742e84f6f2570"
+      },
+      "land_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/land_00.wav",
+        "seconds": 0.1414,
+        "peak": 0.42,
+        "rms": 0.1058,
+        "sha256": "bf2889dafa01db594a73baa1268f28f2c1c2e30556bff68680c5fbd4283c6c57"
+      },
+      "land_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/land_01.wav",
+        "seconds": 0.1501,
+        "peak": 0.42,
+        "rms": 0.1038,
+        "sha256": "10c841cd63321d84562a0920d2e22b3acb62a0906c704ba47503b95bba7b2ab6"
+      },
+      "tag_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/tag_00.wav",
+        "seconds": 0.1706,
+        "peak": 0.42,
+        "rms": 0.1061,
+        "sha256": "54942cfb8ca0e556c734a5225705b61dd264b4bf0c331d9e9819ad2e0f7ff190"
+      },
+      "tag_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/tag_01.wav",
+        "seconds": 0.1811,
+        "peak": 0.42,
+        "rms": 0.1043,
+        "sha256": "e6344a69868d6683b1fd5c839cede8574ccd138ac640f4dd4df86f15a1043bbc"
+      },
+      "assist_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/assist_00.wav",
+        "seconds": 0.1706,
+        "peak": 0.44,
+        "rms": 0.1101,
+        "sha256": "6e428cdd93b4c5b29eb1938bb4eb09f37408da3341516b633633275040075ae1"
+      },
+      "assist_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Shinra/assist_01.wav",
+        "seconds": 0.1811,
+        "peak": 0.44,
+        "rms": 0.1062,
+        "sha256": "772c3e4b60fc2286af9078951abac940d5d55f3bf01a83ca9a5e9e3fd649055f"
+      }
+    },
+    "Aegis": {
+      "light_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/light_swing_00.wav",
+        "seconds": 0.1024,
+        "peak": 0.34,
+        "rms": 0.0858,
+        "sha256": "f4758b679d4227aa48f8ea44cae086e5af5df8364fbc0bbeda31dbc59a51506e"
+      },
+      "light_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/light_swing_01.wav",
+        "seconds": 0.1087,
+        "peak": 0.34,
+        "rms": 0.0821,
+        "sha256": "16cb9988d13c548753ca70f28fc77785d0faf51280d2686cf4674a125b51bc12"
+      },
+      "light_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/light_hit_00.wav",
+        "seconds": 0.1511,
+        "peak": 0.52,
+        "rms": 0.0956,
+        "sha256": "4548f728f911feb15f3eeab10a5b53b5a8534eed5a32ed370fd79dd179de1761"
+      },
+      "light_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/light_hit_01.wav",
+        "seconds": 0.1604,
+        "peak": 0.52,
+        "rms": 0.0974,
+        "sha256": "d1e3f3bd2807963215da8373adfc1818d7337fd00466f3cfde5c3598f591e222"
+      },
+      "heavy_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/heavy_swing_00.wav",
+        "seconds": 0.1804,
+        "peak": 0.43,
+        "rms": 0.1423,
+        "sha256": "6bb77369b12597eedc5d4b9c07046329ee78a39b0b1940adcd5f73373cd8dcdb"
+      },
+      "heavy_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/heavy_swing_01.wav",
+        "seconds": 0.1915,
+        "peak": 0.43,
+        "rms": 0.1275,
+        "sha256": "3b2a9337f0589949e8c2c5e197f0b5d76832d58841930089bed4c2f083e44a4f"
+      },
+      "heavy_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/heavy_hit_00.wav",
+        "seconds": 0.2389,
+        "peak": 0.72,
+        "rms": 0.1428,
+        "sha256": "c800c5eef4eb4904270d2588ac8cc895c0991e668ce45f11ef81deb86a96b502"
+      },
+      "heavy_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/heavy_hit_01.wav",
+        "seconds": 0.2536,
+        "peak": 0.72,
+        "rms": 0.1307,
+        "sha256": "3a3a8e53cae15a74a76df36ea95143ecce58ccea54337bfbec371e17c2ba1381"
+      },
+      "kick_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/kick_swing_00.wav",
+        "seconds": 0.1609,
+        "peak": 0.4,
+        "rms": 0.1106,
+        "sha256": "618cc7d6ef89355f382463b22bdd5a8e3e0810f488f45c767251e2411565408e"
+      },
+      "kick_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/kick_swing_01.wav",
+        "seconds": 0.1708,
+        "peak": 0.4,
+        "rms": 0.1206,
+        "sha256": "49857330994910eedc6766e7765c0e91880ff6504f947e6b2339d6bb8e66d4b0"
+      },
+      "kick_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/kick_hit_00.wav",
+        "seconds": 0.1999,
+        "peak": 0.65,
+        "rms": 0.1153,
+        "sha256": "46d65082fae9b6d1e2d2770cfc2efd06662936f165524b440d91a1c13f0a79f7"
+      },
+      "kick_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/kick_hit_01.wav",
+        "seconds": 0.2122,
+        "peak": 0.65,
+        "rms": 0.1219,
+        "sha256": "828970db7ae7da68da7fa9f6af307e42899d9b730c596039a39061fcecc0c0bc"
+      },
+      "grab_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/grab_swing_00.wav",
+        "seconds": 0.1316,
+        "peak": 0.39,
+        "rms": 0.1287,
+        "sha256": "15cf8519d028df2725b5eb26f919bc204da7b3bf67245afb478fdf0b20f2dccb"
+      },
+      "grab_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/grab_swing_01.wav",
+        "seconds": 0.1397,
+        "peak": 0.39,
+        "rms": 0.131,
+        "sha256": "4db35908f551b7d2bef9db78de77fa8fba1b4c43e01cccbfdd5d1edbe21aea3c"
+      },
+      "grab_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/grab_hit_00.wav",
+        "seconds": 0.2486,
+        "peak": 0.68,
+        "rms": 0.123,
+        "sha256": "5500a88d4d99cb88244388a15b4450c57c3bd449ec950f7edf6b267cbb7a9302"
+      },
+      "grab_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/grab_hit_01.wav",
+        "seconds": 0.2639,
+        "peak": 0.68,
+        "rms": 0.1331,
+        "sha256": "8f8e0816f8dc74ee9d7cff912a0db40781583826c83bc1bc7b14255bf65d058e"
+      },
+      "air_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/air_swing_00.wav",
+        "seconds": 0.1414,
+        "peak": 0.39,
+        "rms": 0.1129,
+        "sha256": "d3161e2454bcb800b61edef0bf32e60c3d08d030ef64e09ee3dd7bc160a16946"
+      },
+      "air_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/air_swing_01.wav",
+        "seconds": 0.1501,
+        "peak": 0.39,
+        "rms": 0.107,
+        "sha256": "76a663453a803e3f92f540ba652425959f9f85318dcb93b10a8a5f6bb4880ab6"
+      },
+      "air_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/air_hit_00.wav",
+        "seconds": 0.1999,
+        "peak": 0.62,
+        "rms": 0.106,
+        "sha256": "91f66b639f36faac4d98457c4d069d71cdb15c1ac9fbaaa6aea8170dc30eb51a"
+      },
+      "air_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/air_hit_01.wav",
+        "seconds": 0.2122,
+        "peak": 0.62,
+        "rms": 0.109,
+        "sha256": "b954a4786d8e0f3cc8564edf3b2ff8f57522c25a956563b62a4033dc266e423c"
+      },
+      "low_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/low_swing_00.wav",
+        "seconds": 0.1219,
+        "peak": 0.35,
+        "rms": 0.0981,
+        "sha256": "751bc21693a3b21bbfd62c6781cf807ce8e30c142e1d358280029e176b12e65f"
+      },
+      "low_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/low_swing_01.wav",
+        "seconds": 0.1294,
+        "peak": 0.35,
+        "rms": 0.095,
+        "sha256": "8993f3038fadfe659e7d7ad3f7753c814adc2c55da223409538b9a3e167814d8"
+      },
+      "low_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/low_hit_00.wav",
+        "seconds": 0.1706,
+        "peak": 0.56,
+        "rms": 0.1065,
+        "sha256": "735c6fac499f32c768d32c5eac3c41a9f6eb53771e983fc08210702238ac6009"
+      },
+      "low_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/low_hit_01.wav",
+        "seconds": 0.1811,
+        "peak": 0.56,
+        "rms": 0.1057,
+        "sha256": "226a508c54c67f01a7530a02e323baf2db2ae051438ba4cde7200a54d4d7d6fe"
+      },
+      "special_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/special_swing_00.wav",
+        "seconds": 0.2584,
+        "peak": 0.5,
+        "rms": 0.1471,
+        "sha256": "1d815d77fcda620e0ed660b8d7f413bacfcf0cafc7bf700a248854111ae3c377"
+      },
+      "special_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/special_swing_01.wav",
+        "seconds": 0.2743,
+        "peak": 0.5,
+        "rms": 0.1506,
+        "sha256": "b4997bedf9d91fe4206582078361befe6d0107c96aece8bed597e78f38f0f15e"
+      },
+      "special_charge_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/special_charge_00.wav",
+        "seconds": 0.2779,
+        "peak": 0.52,
+        "rms": 0.1339,
+        "sha256": "9f295af92e2678e02e63e415a36460e6dc3af33268d127f72c2f4f108ea9a260"
+      },
+      "special_charge_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/special_charge_01.wav",
+        "seconds": 0.295,
+        "peak": 0.52,
+        "rms": 0.1475,
+        "sha256": "9ef023f1abecfc31784137c2ad8dff75e8c65a1de12d22d14a9d4dbcc13107aa"
+      },
+      "special_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/special_hit_00.wav",
+        "seconds": 0.3169,
+        "peak": 0.76,
+        "rms": 0.1237,
+        "sha256": "87db444b76a897fe384b02fc2d9f15fc3e64687c2a4103168ecb8cec95aeab41"
+      },
+      "special_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/special_hit_01.wav",
+        "seconds": 0.3364,
+        "peak": 0.76,
+        "rms": 0.123,
+        "sha256": "aa9319ad701790bfbdbdd613c3eedfa376b3a0cd18101926e3710027d739c7a9"
+      },
+      "ultimate_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/ultimate_swing_00.wav",
+        "seconds": 0.3559,
+        "peak": 0.56,
+        "rms": 0.1593,
+        "sha256": "c6e88e4ccd8c668584f3e4f65a0912a7060b840dd9e5278245c8d255891e334f"
+      },
+      "ultimate_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/ultimate_swing_01.wav",
+        "seconds": 0.3778,
+        "peak": 0.56,
+        "rms": 0.1672,
+        "sha256": "443fa05e1c72f0154cb07a5a6458d18d862d18b9a91a5df7afcf4e85bae75601"
+      },
+      "ultimate_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/ultimate_hit_00.wav",
+        "seconds": 0.3949,
+        "peak": 0.8,
+        "rms": 0.1292,
+        "sha256": "636d03d64d416262d268018db050e2ce686b385b2f951913a7a0b07e6fca7485"
+      },
+      "ultimate_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/ultimate_hit_01.wav",
+        "seconds": 0.4192,
+        "peak": 0.8,
+        "rms": 0.1194,
+        "sha256": "5e70c6439688f66acd9d602b3be1649a61a1afd4462ada52e985620335854ee8"
+      },
+      "guard_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/guard_00.wav",
+        "seconds": 0.1511,
+        "peak": 0.57,
+        "rms": 0.1294,
+        "sha256": "c73877e8cc30adcdcfd3b6690b61fc93be75109c238285e61f87cf6cdca9443d"
+      },
+      "guard_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/guard_01.wav",
+        "seconds": 0.1604,
+        "peak": 0.57,
+        "rms": 0.098,
+        "sha256": "ee0a1e78ecb472d3e82417ec2c8250191c626e76dd827b2f0bb87bc1bec65bb6"
+      },
+      "hurt_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/hurt_00.wav",
+        "seconds": 0.1609,
+        "peak": 0.45,
+        "rms": 0.0912,
+        "sha256": "bc5fa86d4f9db38c581e01737e0fa5745c367fcbaf3568220a230a1fd88138f1"
+      },
+      "hurt_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/hurt_01.wav",
+        "seconds": 0.1708,
+        "peak": 0.45,
+        "rms": 0.0963,
+        "sha256": "8250c5dc88864dd2363fe1d5517f47f9dfcf7db8d77c3851392d8de2aabb50aa"
+      },
+      "knockout_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/knockout_00.wav",
+        "seconds": 0.4144,
+        "peak": 0.68,
+        "rms": 0.1074,
+        "sha256": "315eb01da3cdbd245855886005996205a1c083c6d497cee5dd4828117eeb8536"
+      },
+      "knockout_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/knockout_01.wav",
+        "seconds": 0.4399,
+        "peak": 0.68,
+        "rms": 0.0993,
+        "sha256": "f934b121a49c608697730a9272c4c7560ed48ca119aec75174b96ea8985767da"
+      },
+      "dash_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/dash_00.wav",
+        "seconds": 0.1414,
+        "peak": 0.32,
+        "rms": 0.0824,
+        "sha256": "9b72cadd6fbc60294786ba67738e3cf34cb1ba17b171d39f9e908670afbee4cc"
+      },
+      "dash_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/dash_01.wav",
+        "seconds": 0.1501,
+        "peak": 0.32,
+        "rms": 0.0885,
+        "sha256": "40bf7b993f3a1d3295c468d79ef0c8b8139130e69d1d21eefa94ff9ff4638ddb"
+      },
+      "dodge_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/dodge_00.wav",
+        "seconds": 0.1316,
+        "peak": 0.3,
+        "rms": 0.0875,
+        "sha256": "5536b6dc74212c2ac02b524d0bd18f62ae647172615500bf87ddccc52130e747"
+      },
+      "dodge_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/dodge_01.wav",
+        "seconds": 0.1397,
+        "peak": 0.3,
+        "rms": 0.0824,
+        "sha256": "c998ff8703ddca29aa418f8f3dffacce01cbf946160f412e7392c52448e68e95"
+      },
+      "jump_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/jump_00.wav",
+        "seconds": 0.1219,
+        "peak": 0.28,
+        "rms": 0.0769,
+        "sha256": "ee461beef30c55dcc9719d1b07167b129dd5542ff64b896326a6785538722964"
+      },
+      "jump_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/jump_01.wav",
+        "seconds": 0.1294,
+        "peak": 0.28,
+        "rms": 0.0706,
+        "sha256": "453d5989d6afb715045fa93913eec54ca3fd14afa625ee0645d7119271698ef1"
+      },
+      "land_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/land_00.wav",
+        "seconds": 0.1414,
+        "peak": 0.42,
+        "rms": 0.0917,
+        "sha256": "6a33b6b44f8d2f4765c048d24ac673b14e65d3d30c2146789e0985f6ec6f8740"
+      },
+      "land_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/land_01.wav",
+        "seconds": 0.1501,
+        "peak": 0.42,
+        "rms": 0.091,
+        "sha256": "3b834d5184d87d4415daa5d529983172286199d27d6d6db6571c88e8a9d9138e"
+      },
+      "tag_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/tag_00.wav",
+        "seconds": 0.1706,
+        "peak": 0.42,
+        "rms": 0.1079,
+        "sha256": "dd62bc2a5cf25f7b9fb12578872c062d51e7c4ff54e1f33e000d71cb8356b68b"
+      },
+      "tag_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/tag_01.wav",
+        "seconds": 0.1811,
+        "peak": 0.42,
+        "rms": 0.1198,
+        "sha256": "f86810d8df1a8ac1b7609acb7d146c323cfabefec1a996f2957df5601a929167"
+      },
+      "assist_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/assist_00.wav",
+        "seconds": 0.1706,
+        "peak": 0.44,
+        "rms": 0.1155,
+        "sha256": "a0ba762841eb67e5b1a461f15821fffdc8148adc0e2914942c64082b97b2a60d"
+      },
+      "assist_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Aegis/assist_01.wav",
+        "seconds": 0.1811,
+        "peak": 0.44,
+        "rms": 0.1051,
+        "sha256": "24bb02f4aa37b089e4cfbfca2a3e25bc6df83a10e0bbda04216a748081734c78"
+      }
+    },
+    "Jade": {
+      "light_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/light_swing_00.wav",
+        "seconds": 0.1024,
+        "peak": 0.34,
+        "rms": 0.0935,
+        "sha256": "f8b21b0a46cc58cf07e49a7d154c9ff58f464e89a5b6fe67a843fcd39746c091"
+      },
+      "light_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/light_swing_01.wav",
+        "seconds": 0.1087,
+        "peak": 0.34,
+        "rms": 0.0878,
+        "sha256": "75f351fbad6bcba609cc2040365abd983e944ac24b113e8ab296cb6e7500cca1"
+      },
+      "light_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/light_hit_00.wav",
+        "seconds": 0.1511,
+        "peak": 0.52,
+        "rms": 0.0751,
+        "sha256": "7ea41dd97bce255271477b799812db367a493c363d7b23cfeec080f37ee65fcb"
+      },
+      "light_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/light_hit_01.wav",
+        "seconds": 0.1604,
+        "peak": 0.52,
+        "rms": 0.0727,
+        "sha256": "4514eb306f46749f08df4ac39b7c8cda02af41bd1435a2c496fac73937964042"
+      },
+      "heavy_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/heavy_swing_00.wav",
+        "seconds": 0.1804,
+        "peak": 0.43,
+        "rms": 0.12,
+        "sha256": "4a436e9d4d1cb359d4015d85a3933857fc46a953bd6973f01f59be9d685048b8"
+      },
+      "heavy_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/heavy_swing_01.wav",
+        "seconds": 0.1915,
+        "peak": 0.43,
+        "rms": 0.1269,
+        "sha256": "d0b101d4d2d99e843de69b6834fe3ea94504e976e94e6d28200639eff9bdd550"
+      },
+      "heavy_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/heavy_hit_00.wav",
+        "seconds": 0.2389,
+        "peak": 0.72,
+        "rms": 0.1033,
+        "sha256": "5fc1a1cc47208325882a6ea94246e81b9374079b5f2bc3ec8787d293a5d32112"
+      },
+      "heavy_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/heavy_hit_01.wav",
+        "seconds": 0.2536,
+        "peak": 0.72,
+        "rms": 0.1078,
+        "sha256": "d34d9aed0b62adfc95e94510d9ea257e8d56ccbcc62ad344ed08438aba41c15c"
+      },
+      "kick_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/kick_swing_00.wav",
+        "seconds": 0.1609,
+        "peak": 0.4,
+        "rms": 0.1152,
+        "sha256": "602de4f9f12fa4cfdf047690372037ed9e8e3faa5f52979f867cb12452139a8e"
+      },
+      "kick_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/kick_swing_01.wav",
+        "seconds": 0.1708,
+        "peak": 0.4,
+        "rms": 0.0992,
+        "sha256": "1ead8c707a4abcda4d0546912d55fdc52714b80fcf076044621a5add6f10172b"
+      },
+      "kick_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/kick_hit_00.wav",
+        "seconds": 0.1999,
+        "peak": 0.65,
+        "rms": 0.0903,
+        "sha256": "6227c511bd1dc3e06d55858cf6adcfce9cc6d55889ca9721e89886bea7ceee47"
+      },
+      "kick_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/kick_hit_01.wav",
+        "seconds": 0.2122,
+        "peak": 0.65,
+        "rms": 0.0895,
+        "sha256": "1153248be8695fd5a425e863d0513405cdb0feac173119ee41adf3d54dd63884"
+      },
+      "grab_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/grab_swing_00.wav",
+        "seconds": 0.1316,
+        "peak": 0.39,
+        "rms": 0.1118,
+        "sha256": "e0286da83460d355f3706cb3ebb5b0fbee05bb53114c50bd48bfaf3cab2704ab"
+      },
+      "grab_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/grab_swing_01.wav",
+        "seconds": 0.1397,
+        "peak": 0.39,
+        "rms": 0.1088,
+        "sha256": "bfd08856a788ff3bba2e5923517a376f996402d59dc47b4dba56406f42fd8ee0"
+      },
+      "grab_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/grab_hit_00.wav",
+        "seconds": 0.2486,
+        "peak": 0.68,
+        "rms": 0.0987,
+        "sha256": "897606501c2a873c01b0ef21a4b1da2e473985b1bf71bc4c849b815e0b45c110"
+      },
+      "grab_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/grab_hit_01.wav",
+        "seconds": 0.2639,
+        "peak": 0.68,
+        "rms": 0.1,
+        "sha256": "00c8f84ad674bb1c2ee0e35dfb67b9c8b742b4bf6b42ba8922b1c30e88aa24e1"
+      },
+      "air_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/air_swing_00.wav",
+        "seconds": 0.1414,
+        "peak": 0.39,
+        "rms": 0.099,
+        "sha256": "dbc2f7f358fcc5aee8d59120ce0ba7efcccafff77c4ad81d8dbe3addaf0cf952"
+      },
+      "air_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/air_swing_01.wav",
+        "seconds": 0.1501,
+        "peak": 0.39,
+        "rms": 0.1042,
+        "sha256": "96d6af9dc9fa8c0794fb8c4419b2daa2e6bcb8c70825102a6d3d1b48a068d21f"
+      },
+      "air_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/air_hit_00.wav",
+        "seconds": 0.1999,
+        "peak": 0.62,
+        "rms": 0.0769,
+        "sha256": "0f344c2c8ccc8aa75e4d1ce0967067ff76aff235bfee4cd6f12eab0003b0f31b"
+      },
+      "air_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/air_hit_01.wav",
+        "seconds": 0.2122,
+        "peak": 0.62,
+        "rms": 0.0826,
+        "sha256": "ad46c3efefd1b466899a745da31a15cb00ebd80ed30838234cb5b3679dcfe808"
+      },
+      "low_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/low_swing_00.wav",
+        "seconds": 0.1219,
+        "peak": 0.35,
+        "rms": 0.0777,
+        "sha256": "6593d71c17b90100a322f488f3e1bcf873ff430157e8c86699917ed84f77a39c"
+      },
+      "low_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/low_swing_01.wav",
+        "seconds": 0.1294,
+        "peak": 0.35,
+        "rms": 0.0836,
+        "sha256": "f3656fe097df57c789da3029dedb9d9f75ab60a160e15e077b2cd01d76378964"
+      },
+      "low_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/low_hit_00.wav",
+        "seconds": 0.1706,
+        "peak": 0.56,
+        "rms": 0.0724,
+        "sha256": "a456250aa8527d683e17b0fc8fa024eff07616e5686e87da8722532be0c8c2cc"
+      },
+      "low_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/low_hit_01.wav",
+        "seconds": 0.1811,
+        "peak": 0.56,
+        "rms": 0.0728,
+        "sha256": "a95d5a6b449a03148120a5aa5aa949e75b28f5891fa3d2fe8e8ab6efe83541c0"
+      },
+      "special_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/special_swing_00.wav",
+        "seconds": 0.2584,
+        "peak": 0.5,
+        "rms": 0.1411,
+        "sha256": "ddfb6c28fcf87dafcf0f1a545097de88a51a1ce4619789923b1f4194e9d26f08"
+      },
+      "special_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/special_swing_01.wav",
+        "seconds": 0.2743,
+        "peak": 0.5,
+        "rms": 0.1433,
+        "sha256": "da7e2d5263d372c7cc5bf6f0e463e42c4aad7a06ea0be93ad095506c6091d68e"
+      },
+      "special_charge_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/special_charge_00.wav",
+        "seconds": 0.2779,
+        "peak": 0.52,
+        "rms": 0.1207,
+        "sha256": "1145c2761c71edae0123f57e69e2c1d026de40cfb814949d754c5d3762ae8d28"
+      },
+      "special_charge_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/special_charge_01.wav",
+        "seconds": 0.295,
+        "peak": 0.52,
+        "rms": 0.1227,
+        "sha256": "d1089417175e73aa67abf9d9821d15583c455bb2353c02748dae3e345757be84"
+      },
+      "special_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/special_hit_00.wav",
+        "seconds": 0.3169,
+        "peak": 0.76,
+        "rms": 0.098,
+        "sha256": "20ab3075350f304beb4c1da084c132172b7e1ae0797edebed7a6560972a0ca04"
+      },
+      "special_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/special_hit_01.wav",
+        "seconds": 0.3364,
+        "peak": 0.76,
+        "rms": 0.0932,
+        "sha256": "b1d62b750aba5f46c187d5b15ff12eb572f0a4409cbd7e73c9eb374b655678c6"
+      },
+      "ultimate_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/ultimate_swing_00.wav",
+        "seconds": 0.3559,
+        "peak": 0.56,
+        "rms": 0.1567,
+        "sha256": "60c0862bebbc4c8176e999c03df9041bbaf7b69e6f8a02bde734a40e41f03bfe"
+      },
+      "ultimate_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/ultimate_swing_01.wav",
+        "seconds": 0.3778,
+        "peak": 0.56,
+        "rms": 0.159,
+        "sha256": "c6718750c9ebda0921dd693a3e7455afbc02b00bb08a98c340b943f5277a5df8"
+      },
+      "ultimate_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/ultimate_hit_00.wav",
+        "seconds": 0.3949,
+        "peak": 0.8,
+        "rms": 0.1013,
+        "sha256": "24a71dba3796dff20bcc4233bab21d5b7e33c3f3d68de94e2e8f0eddd662c253"
+      },
+      "ultimate_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/ultimate_hit_01.wav",
+        "seconds": 0.4192,
+        "peak": 0.8,
+        "rms": 0.0984,
+        "sha256": "bd2454067cb49d33a113b65e47642f3f4d4cb87801ae21d87e71072288c02fe3"
+      },
+      "guard_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/guard_00.wav",
+        "seconds": 0.1511,
+        "peak": 0.57,
+        "rms": 0.0759,
+        "sha256": "4cebedb9249f581c1da3a4e5fa286d41331b04aff3526d73d90e99a0805b3862"
+      },
+      "guard_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/guard_01.wav",
+        "seconds": 0.1604,
+        "peak": 0.57,
+        "rms": 0.0834,
+        "sha256": "f5ebd40043309ac8a26a8e2b1e1626f7b3abee6591ee3433581584d3ef420598"
+      },
+      "hurt_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/hurt_00.wav",
+        "seconds": 0.1609,
+        "peak": 0.45,
+        "rms": 0.0649,
+        "sha256": "716d4cd08880f7f5c08ba4be9a8ca4013833841b3119cbeeb508911de3915ac4"
+      },
+      "hurt_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/hurt_01.wav",
+        "seconds": 0.1708,
+        "peak": 0.45,
+        "rms": 0.0638,
+        "sha256": "9363b770a27ac165f2f86bbca1dd5c06fc46de0f6282e6bf88ef3eeec75d5db8"
+      },
+      "knockout_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/knockout_00.wav",
+        "seconds": 0.4144,
+        "peak": 0.68,
+        "rms": 0.0828,
+        "sha256": "5af769cb2a5f789922487ff4247c0e480fa9c9f56c3243a33e57dde7ebe08a23"
+      },
+      "knockout_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/knockout_01.wav",
+        "seconds": 0.4399,
+        "peak": 0.68,
+        "rms": 0.0787,
+        "sha256": "bcfd389c8913e0c7f67bcce443f91b1ca82b2a859de272308115ab5c970e7678"
+      },
+      "dash_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/dash_00.wav",
+        "seconds": 0.1414,
+        "peak": 0.32,
+        "rms": 0.0811,
+        "sha256": "b56920d7479176b87f6e6df8ba574196162290e9c54bc50c617482d2856aed63"
+      },
+      "dash_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/dash_01.wav",
+        "seconds": 0.1501,
+        "peak": 0.32,
+        "rms": 0.0807,
+        "sha256": "d343b588705d1725a81d4bda223e5041cddfa144c4ca865e38c7ed5b47654017"
+      },
+      "dodge_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/dodge_00.wav",
+        "seconds": 0.1316,
+        "peak": 0.3,
+        "rms": 0.0808,
+        "sha256": "360544cb14ec4d94bb87a2a9cd97b2f1e996ab470ee20c01e64f63fc89e33ec5"
+      },
+      "dodge_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/dodge_01.wav",
+        "seconds": 0.1397,
+        "peak": 0.3,
+        "rms": 0.0714,
+        "sha256": "53354180b3db17e70bc0a324cc547bbd27a9f7c82278a40d7900e6868c25a6e1"
+      },
+      "jump_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/jump_00.wav",
+        "seconds": 0.1219,
+        "peak": 0.28,
+        "rms": 0.0731,
+        "sha256": "7d646502e4eac722cb9491e96e9f2fbb8cce10d0c7d2c423bff7d85102fd4d3a"
+      },
+      "jump_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/jump_01.wav",
+        "seconds": 0.1294,
+        "peak": 0.28,
+        "rms": 0.0721,
+        "sha256": "254286e07dd7d732bd0245e42885a9c8122ab6061dd15176dd4a86c8f24e7b25"
+      },
+      "land_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/land_00.wav",
+        "seconds": 0.1414,
+        "peak": 0.42,
+        "rms": 0.0696,
+        "sha256": "69bd1f70808404b2e5b93da2fcf210762a1cc333e78144e23f343777b1100069"
+      },
+      "land_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/land_01.wav",
+        "seconds": 0.1501,
+        "peak": 0.42,
+        "rms": 0.0615,
+        "sha256": "a3024c5f4537ff4db3ce4aadf040fa9a6e1c72849f9c23a2a631817220877aa0"
+      },
+      "tag_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/tag_00.wav",
+        "seconds": 0.1706,
+        "peak": 0.42,
+        "rms": 0.1001,
+        "sha256": "c03f71f9240ccde466f770f7e365cdeebf1872b1abdc8f98069282f5cdc04011"
+      },
+      "tag_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/tag_01.wav",
+        "seconds": 0.1811,
+        "peak": 0.42,
+        "rms": 0.1037,
+        "sha256": "b0c0879c4b9890fb148b51df42beff25c14e387b36243738ee765e54eeef8c28"
+      },
+      "assist_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/assist_00.wav",
+        "seconds": 0.1706,
+        "peak": 0.44,
+        "rms": 0.1116,
+        "sha256": "3d20a42ea1b42442821dd1ad5b71f61039429bb6198ea76e7949504d6383668c"
+      },
+      "assist_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Jade/assist_01.wav",
+        "seconds": 0.1811,
+        "peak": 0.44,
+        "rms": 0.1046,
+        "sha256": "9aed496e746e5252408bce4f80b431b482677f470ebcbb2d7baeb7ad27163673"
+      }
+    },
+    "Gorath": {
+      "light_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/light_swing_00.wav",
+        "seconds": 0.1024,
+        "peak": 0.34,
+        "rms": 0.1055,
+        "sha256": "0abc26c83b4aa744b0fe4bfcedff8b4ee5e3cda853d8caf2beefa6a09dce475b"
+      },
+      "light_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/light_swing_01.wav",
+        "seconds": 0.1087,
+        "peak": 0.34,
+        "rms": 0.0987,
+        "sha256": "9061658e9424597210b45b16728a164caf5aad901fc17d485cdb89cc1ccf9ba6"
+      },
+      "light_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/light_hit_00.wav",
+        "seconds": 0.1511,
+        "peak": 0.52,
+        "rms": 0.1112,
+        "sha256": "cad055764298c7fa209faf4c0cd0ae3d8222519f73b7c721ff7c4b76bcf0d7df"
+      },
+      "light_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/light_hit_01.wav",
+        "seconds": 0.1604,
+        "peak": 0.52,
+        "rms": 0.1083,
+        "sha256": "aa97062c7a0698c1d930edb5206cbfa94edd642425ffc611e26609ed6a68e104"
+      },
+      "heavy_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/heavy_swing_00.wav",
+        "seconds": 0.1804,
+        "peak": 0.43,
+        "rms": 0.1624,
+        "sha256": "1c5dd09b109f18608e5d55ab059550afed80f2169659c5f33dedd1d497213233"
+      },
+      "heavy_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/heavy_swing_01.wav",
+        "seconds": 0.1915,
+        "peak": 0.43,
+        "rms": 0.1563,
+        "sha256": "a66bab2f37135eccfcfa0c801a465847d2ab64ea790b452cefb75d7f5a63f748"
+      },
+      "heavy_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/heavy_hit_00.wav",
+        "seconds": 0.2389,
+        "peak": 0.72,
+        "rms": 0.1599,
+        "sha256": "a034b49ac8019cc63aa85c737fcb46196594f6cce05875731f677f637ddec60a"
+      },
+      "heavy_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/heavy_hit_01.wav",
+        "seconds": 0.2536,
+        "peak": 0.72,
+        "rms": 0.1685,
+        "sha256": "68431232da2151588045f75b7b17642cdcf8305e80d52118809ba3d8ae033dac"
+      },
+      "kick_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/kick_swing_00.wav",
+        "seconds": 0.1609,
+        "peak": 0.4,
+        "rms": 0.1255,
+        "sha256": "d29d79aab39ef44ac6554ce97600ffc4b62c40648c115638139f13fafce37cff"
+      },
+      "kick_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/kick_swing_01.wav",
+        "seconds": 0.1708,
+        "peak": 0.4,
+        "rms": 0.1304,
+        "sha256": "ad81ea6f1a80e8a8c87711e03e0f34394f4f08e91a7a8aebee63ae7670ff2c27"
+      },
+      "kick_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/kick_hit_00.wav",
+        "seconds": 0.1999,
+        "peak": 0.65,
+        "rms": 0.1332,
+        "sha256": "67d7ad777678fddda7647cf4c11596e82f67e20b9dca2de4f7748af0d5437669"
+      },
+      "kick_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/kick_hit_01.wav",
+        "seconds": 0.2122,
+        "peak": 0.65,
+        "rms": 0.1343,
+        "sha256": "9a03bd6100b30a5d35ded13f5e10cb9f57a24a4d7a9dd34270e32c996872a6c9"
+      },
+      "grab_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/grab_swing_00.wav",
+        "seconds": 0.1316,
+        "peak": 0.39,
+        "rms": 0.1467,
+        "sha256": "9984642ba018a87d3889774acaf6865f3a579854654009d24feb81fd1c1b8771"
+      },
+      "grab_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/grab_swing_01.wav",
+        "seconds": 0.1397,
+        "peak": 0.39,
+        "rms": 0.1501,
+        "sha256": "61a2abffee84a3c578e429b3a3023bb6681a195b87d0c0d952643d88af25eab8"
+      },
+      "grab_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/grab_hit_00.wav",
+        "seconds": 0.2486,
+        "peak": 0.68,
+        "rms": 0.1376,
+        "sha256": "2a74cad703b75449190584f37719a22c17eb1243f0813427c87637801f8a6290"
+      },
+      "grab_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/grab_hit_01.wav",
+        "seconds": 0.2639,
+        "peak": 0.68,
+        "rms": 0.1526,
+        "sha256": "3b617d1ecaec55c2af22efcf8f36fbec5924e2e99495aeabe258667020bfd3f5"
+      },
+      "air_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/air_swing_00.wav",
+        "seconds": 0.1414,
+        "peak": 0.39,
+        "rms": 0.1304,
+        "sha256": "fe367ecb823b6796e6b4550a31d4d2cafca699d573cc2c2418593e54733d145d"
+      },
+      "air_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/air_swing_01.wav",
+        "seconds": 0.1501,
+        "peak": 0.39,
+        "rms": 0.1263,
+        "sha256": "0a39a0d4f302f82bf4151527e2d6c17577d84b0566f81880b0814f85e202c439"
+      },
+      "air_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/air_hit_00.wav",
+        "seconds": 0.1999,
+        "peak": 0.62,
+        "rms": 0.1322,
+        "sha256": "b63c01a7d1433e59204f15a50fb2fa9cb102944c382f83f220ed79c7da8f42f6"
+      },
+      "air_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/air_hit_01.wav",
+        "seconds": 0.2122,
+        "peak": 0.62,
+        "rms": 0.1289,
+        "sha256": "cb0ba27e7c223c6c9a4dbb672130334fba1c93a5d4c67705ace0770fe80bb11b"
+      },
+      "low_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/low_swing_00.wav",
+        "seconds": 0.1219,
+        "peak": 0.35,
+        "rms": 0.1152,
+        "sha256": "0deb293d4085be69fbc6049ccebc50fd5650f98713372b2abb86422088329b75"
+      },
+      "low_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/low_swing_01.wav",
+        "seconds": 0.1294,
+        "peak": 0.35,
+        "rms": 0.1111,
+        "sha256": "c13f6592855d2732558507338095ffeabdc9ded0a15aa2e76e45d085f1dfd86b"
+      },
+      "low_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/low_hit_00.wav",
+        "seconds": 0.1706,
+        "peak": 0.56,
+        "rms": 0.1204,
+        "sha256": "72be9a5fe74a607d700d356e2ce4c527a856d629854bf353e23446373f32d4ac"
+      },
+      "low_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/low_hit_01.wav",
+        "seconds": 0.1811,
+        "peak": 0.56,
+        "rms": 0.1204,
+        "sha256": "0ce3d7c311efd50fbf39db04a2e90f93049513315a77d55b8b4f993a44d79f1e"
+      },
+      "special_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/special_swing_00.wav",
+        "seconds": 0.2584,
+        "peak": 0.5,
+        "rms": 0.1738,
+        "sha256": "f128e779953e883c9d92b6503507ced00e68ddeae836496255454309d8dd0598"
+      },
+      "special_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/special_swing_01.wav",
+        "seconds": 0.2743,
+        "peak": 0.5,
+        "rms": 0.1671,
+        "sha256": "64b0bee5c9a2be1926ccf78424ecbb9b69400c915954658c5b5e21a76d047dce"
+      },
+      "special_charge_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/special_charge_00.wav",
+        "seconds": 0.2779,
+        "peak": 0.52,
+        "rms": 0.1758,
+        "sha256": "32b56fc366e5709247a7fe99fba39baab371d0526fe9372737fb681e1e122e7b"
+      },
+      "special_charge_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/special_charge_01.wav",
+        "seconds": 0.295,
+        "peak": 0.52,
+        "rms": 0.176,
+        "sha256": "278cdc3f440c1dbe9311e3ca1eaf252aa32690396a84d904919a7450269a6833"
+      },
+      "special_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/special_hit_00.wav",
+        "seconds": 0.3169,
+        "peak": 0.76,
+        "rms": 0.1492,
+        "sha256": "f439e5c1140ede19b7e73a0aaf223b607d2d354e8bc9b11d6bacb6a3682877d0"
+      },
+      "special_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/special_hit_01.wav",
+        "seconds": 0.3364,
+        "peak": 0.76,
+        "rms": 0.1497,
+        "sha256": "9a06af325b6f0bcecc60cc0c094fd2c81152c523df60a13ffab8f112a0e93d72"
+      },
+      "ultimate_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/ultimate_swing_00.wav",
+        "seconds": 0.3559,
+        "peak": 0.56,
+        "rms": 0.182,
+        "sha256": "38efa9220a510880b6c60a4947e6fe12cafa8aeb461f48f735bb6422539cc23d"
+      },
+      "ultimate_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/ultimate_swing_01.wav",
+        "seconds": 0.3778,
+        "peak": 0.56,
+        "rms": 0.178,
+        "sha256": "91454a868f62d5583439aa964788889b5a12b87a5ff1406c3fd6bd5df3f3c704"
+      },
+      "ultimate_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/ultimate_hit_00.wav",
+        "seconds": 0.3949,
+        "peak": 0.8,
+        "rms": 0.1378,
+        "sha256": "bf4fcb6859b6e93f25dcc6b0e75f28735d7f03924e9f7b9c094b7ef6e61de3ef"
+      },
+      "ultimate_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/ultimate_hit_01.wav",
+        "seconds": 0.4192,
+        "peak": 0.8,
+        "rms": 0.1512,
+        "sha256": "8409c8eed169be40f10abfda2f0d03aea833be2c590f19171c2fb10dbce13b0d"
+      },
+      "guard_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/guard_00.wav",
+        "seconds": 0.1511,
+        "peak": 0.57,
+        "rms": 0.1307,
+        "sha256": "e55d5005772e634cbe0391c189d6bbcf932d164edcdae60ac5b111feda0e79e4"
+      },
+      "guard_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/guard_01.wav",
+        "seconds": 0.1604,
+        "peak": 0.57,
+        "rms": 0.1228,
+        "sha256": "645d95c84502be4bd90bac02e04f92c37a005c04cf9834b74a57d8e861c7762b"
+      },
+      "hurt_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/hurt_00.wav",
+        "seconds": 0.1609,
+        "peak": 0.45,
+        "rms": 0.1317,
+        "sha256": "d5ed48bf44cfb50285c488220b4dc720dc19eb11f248a5a9a53e8f764f0328d2"
+      },
+      "hurt_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/hurt_01.wav",
+        "seconds": 0.1708,
+        "peak": 0.45,
+        "rms": 0.1068,
+        "sha256": "ee1fe5448e8fa7dd8dde3426241ff523870d07586a2496a3eebbbd3d217bda29"
+      },
+      "knockout_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/knockout_00.wav",
+        "seconds": 0.4144,
+        "peak": 0.68,
+        "rms": 0.1183,
+        "sha256": "8901038e1e08d2fb1ec95da30830149f9acc8e3efde72542762173eb7686eae7"
+      },
+      "knockout_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/knockout_01.wav",
+        "seconds": 0.4399,
+        "peak": 0.68,
+        "rms": 0.1294,
+        "sha256": "a8786ddae10a47bd6d9de719ad4fee07c28086a9c46e80f1324ffb750fc4be32"
+      },
+      "dash_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/dash_00.wav",
+        "seconds": 0.1414,
+        "peak": 0.32,
+        "rms": 0.1,
+        "sha256": "70f2fa297da1691bcf2c83ff7f92661ad522c7da5b2a92616086a3c50e3495ce"
+      },
+      "dash_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/dash_01.wav",
+        "seconds": 0.1501,
+        "peak": 0.32,
+        "rms": 0.1019,
+        "sha256": "ca11cecbc7fb2a09c580914c903511c0a9324bbf1bcecf57417c3f4cbb8b6fd7"
+      },
+      "dodge_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/dodge_00.wav",
+        "seconds": 0.1316,
+        "peak": 0.3,
+        "rms": 0.0918,
+        "sha256": "15a5492b89a76b457c12b3a2628ed7868db59f66021f82cf388de91ee4738ed2"
+      },
+      "dodge_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/dodge_01.wav",
+        "seconds": 0.1397,
+        "peak": 0.3,
+        "rms": 0.0988,
+        "sha256": "27c619523968aa965552621998094f7008646b526f462b5c9f3ddfc8c3698eae"
+      },
+      "jump_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/jump_00.wav",
+        "seconds": 0.1219,
+        "peak": 0.28,
+        "rms": 0.0951,
+        "sha256": "dfe1a52df298840cb3ece57e59e78ffc025ca338fecac29a93e761c9af6d2a62"
+      },
+      "jump_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/jump_01.wav",
+        "seconds": 0.1294,
+        "peak": 0.28,
+        "rms": 0.0936,
+        "sha256": "ef2b3a7e4500c2c68ca7fa5fa21005c116ac365f6961ebdfb0830a41c6669a99"
+      },
+      "land_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/land_00.wav",
+        "seconds": 0.1414,
+        "peak": 0.42,
+        "rms": 0.0945,
+        "sha256": "43018f228d6edd872d1e593af54c1ae1d25fefc3ebb0de915652bbcd745f8138"
+      },
+      "land_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/land_01.wav",
+        "seconds": 0.1501,
+        "peak": 0.42,
+        "rms": 0.0934,
+        "sha256": "4df41e7996d2b5c857be1bef3e071e137adb2119a5eddb4727694bce460cb8cf"
+      },
+      "tag_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/tag_00.wav",
+        "seconds": 0.1706,
+        "peak": 0.42,
+        "rms": 0.1306,
+        "sha256": "f40bc806a7bf8947d5a195d40861b3032fc8aac115b7a155f9f1ce1752c195ae"
+      },
+      "tag_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/tag_01.wav",
+        "seconds": 0.1811,
+        "peak": 0.42,
+        "rms": 0.1147,
+        "sha256": "253702c4b011960521ce7209e86eae36326180d2978b719cd4ecaad3cc6267ac"
+      },
+      "assist_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/assist_00.wav",
+        "seconds": 0.1706,
+        "peak": 0.44,
+        "rms": 0.1441,
+        "sha256": "8bd73d35e2960fbce200e697094d341e19c2016b94eedd08ea5aef2521f15f32"
+      },
+      "assist_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Gorath/assist_01.wav",
+        "seconds": 0.1811,
+        "peak": 0.44,
+        "rms": 0.1366,
+        "sha256": "130dbb410b36c69b0e8c2a429923c0bb977b19bb3f4cf1153e558628c0b5f124"
+      }
+    },
+    "Titan": {
+      "light_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/light_swing_00.wav",
+        "seconds": 0.1024,
+        "peak": 0.34,
+        "rms": 0.0897,
+        "sha256": "518f761ee59b160b90bbdd1ef321db78ae07780556d043a1cc5e2bd25453a050"
+      },
+      "light_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/light_swing_01.wav",
+        "seconds": 0.1087,
+        "peak": 0.34,
+        "rms": 0.0976,
+        "sha256": "2be92b568cf663cdf8cd73f9555d637e89e335301033211fdc4e6c4a9762c4a2"
+      },
+      "light_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/light_hit_00.wav",
+        "seconds": 0.1511,
+        "peak": 0.52,
+        "rms": 0.0881,
+        "sha256": "c76f44579972f8a9461126905e241c55ca397ed30cfc778f2ff270c1dc9bc5b9"
+      },
+      "light_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/light_hit_01.wav",
+        "seconds": 0.1604,
+        "peak": 0.52,
+        "rms": 0.0915,
+        "sha256": "2c4d97a98185954b489654bfc2ebb4da7626be14a7479104e6ebda8f0d2210d8"
+      },
+      "heavy_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/heavy_swing_00.wav",
+        "seconds": 0.1804,
+        "peak": 0.43,
+        "rms": 0.1424,
+        "sha256": "82fa8738dea0406520970f2ec709c3b2b052f697bd984d64c1bdd30115e3aa00"
+      },
+      "heavy_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/heavy_swing_01.wav",
+        "seconds": 0.1915,
+        "peak": 0.43,
+        "rms": 0.145,
+        "sha256": "4bd9b2f826fb50d04415346f3dd5a3ca3c04d38bccd86b92d980d35638df1a74"
+      },
+      "heavy_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/heavy_hit_00.wav",
+        "seconds": 0.2389,
+        "peak": 0.72,
+        "rms": 0.129,
+        "sha256": "5d969f0cbcf6b7cf40e4597b1218f65cd10069944db2c96f8cd6f7dac883ab70"
+      },
+      "heavy_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/heavy_hit_01.wav",
+        "seconds": 0.2536,
+        "peak": 0.72,
+        "rms": 0.14,
+        "sha256": "e6a5b902d11bb08c4497d538a35f26419c34208c04ca2603cb44fd62972db429"
+      },
+      "kick_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/kick_swing_00.wav",
+        "seconds": 0.1609,
+        "peak": 0.4,
+        "rms": 0.1178,
+        "sha256": "087bacf497abcd7ff63c44b9f2cb3597347ab74caf25c6668f71bc377e3ae66b"
+      },
+      "kick_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/kick_swing_01.wav",
+        "seconds": 0.1708,
+        "peak": 0.4,
+        "rms": 0.1198,
+        "sha256": "61b7c30f5d1e2932cfd6c33a3d34705de7d556589703646a824cdcb068ae80ca"
+      },
+      "kick_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/kick_hit_00.wav",
+        "seconds": 0.1999,
+        "peak": 0.65,
+        "rms": 0.1107,
+        "sha256": "4766f5e623bea101d4174a25e4cc1f73f9867f453c0f351cf52af7b0bf376d01"
+      },
+      "kick_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/kick_hit_01.wav",
+        "seconds": 0.2122,
+        "peak": 0.65,
+        "rms": 0.1138,
+        "sha256": "12e01c01f8bfd02224d21e7065d82bc10ca9cfdfda0ec5d7ba9f0952670e44f8"
+      },
+      "grab_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/grab_swing_00.wav",
+        "seconds": 0.1316,
+        "peak": 0.39,
+        "rms": 0.1323,
+        "sha256": "2c71d2e0439cb70beb528ddfc7f6819f933d185d7214a4276373e883aabfcbfc"
+      },
+      "grab_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/grab_swing_01.wav",
+        "seconds": 0.1397,
+        "peak": 0.39,
+        "rms": 0.1319,
+        "sha256": "fc7a38224920c282102b0e4337bd2b7865c89ab3ebe235ca084d92981a8a298b"
+      },
+      "grab_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/grab_hit_00.wav",
+        "seconds": 0.2486,
+        "peak": 0.68,
+        "rms": 0.1204,
+        "sha256": "1cff4d9c6c71c2b6fe09358ea9c9869bf0a098614d4f5add26ca9fa65c14c591"
+      },
+      "grab_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/grab_hit_01.wav",
+        "seconds": 0.2639,
+        "peak": 0.68,
+        "rms": 0.1302,
+        "sha256": "4222a35b8e1b6060a0cde79c9db01506a629dc19df699b5dd0514527b606d1aa"
+      },
+      "air_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/air_swing_00.wav",
+        "seconds": 0.1414,
+        "peak": 0.39,
+        "rms": 0.1281,
+        "sha256": "84ded2003b14e1526c1350532c5dfc85dda932db134dc7444c0e12599b9da525"
+      },
+      "air_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/air_swing_01.wav",
+        "seconds": 0.1501,
+        "peak": 0.39,
+        "rms": 0.1218,
+        "sha256": "25ac964d0bcc21b86836c86909535dcdd8d2d0ff42449aca24f701d3b4d097cf"
+      },
+      "air_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/air_hit_00.wav",
+        "seconds": 0.1999,
+        "peak": 0.62,
+        "rms": 0.1035,
+        "sha256": "521932a81cb3842e0e0d5a2d48bd3b67cfe6bc3133e9f533a10dbff4edea7e87"
+      },
+      "air_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/air_hit_01.wav",
+        "seconds": 0.2122,
+        "peak": 0.62,
+        "rms": 0.1064,
+        "sha256": "703dc842df2f5f47ccbedc35653e44bc6d149ba5793025b46d1fe5b32d44c3fc"
+      },
+      "low_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/low_swing_00.wav",
+        "seconds": 0.1219,
+        "peak": 0.35,
+        "rms": 0.1064,
+        "sha256": "ee93f3ea7ada50dc0a73c52f6c5bbea4760d59767ef197b76a56a6ed009317f2"
+      },
+      "low_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/low_swing_01.wav",
+        "seconds": 0.1294,
+        "peak": 0.35,
+        "rms": 0.1073,
+        "sha256": "0654b9b9fc700ad290b92d33f498474d83db8012f107a7db3ef25044287c6ad6"
+      },
+      "low_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/low_hit_00.wav",
+        "seconds": 0.1706,
+        "peak": 0.56,
+        "rms": 0.0994,
+        "sha256": "e9646f6d75d869babc97404fc8a9b7a984f4c583bd44d23bd2ea02b9e63d2000"
+      },
+      "low_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/low_hit_01.wav",
+        "seconds": 0.1811,
+        "peak": 0.56,
+        "rms": 0.1003,
+        "sha256": "da8ea0915d3dea00e5ad0cb4b335fa0bbe3582089d808c180077ef52f36555bf"
+      },
+      "special_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/special_swing_00.wav",
+        "seconds": 0.2584,
+        "peak": 0.5,
+        "rms": 0.1682,
+        "sha256": "550d9bd9a063495ac7dc3c9fb2d17f07df830238fa2ed0fd1808d4f6fa135403"
+      },
+      "special_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/special_swing_01.wav",
+        "seconds": 0.2743,
+        "peak": 0.5,
+        "rms": 0.1604,
+        "sha256": "cf30d38dc5e84599e9f17a00b6775b25d4e6176eedc81145178456963efb4580"
+      },
+      "special_charge_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/special_charge_00.wav",
+        "seconds": 0.2779,
+        "peak": 0.52,
+        "rms": 0.1555,
+        "sha256": "a9e8a9705bbf84cfdda59883a186f01d935d79e48e377fae2b7ff0539b5097ea"
+      },
+      "special_charge_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/special_charge_01.wav",
+        "seconds": 0.295,
+        "peak": 0.52,
+        "rms": 0.1472,
+        "sha256": "761991bb4cbe5e4930465d07358a91df8a09f4744d97238007eeac52e5b370ae"
+      },
+      "special_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/special_hit_00.wav",
+        "seconds": 0.3169,
+        "peak": 0.76,
+        "rms": 0.118,
+        "sha256": "7d539ab54fed37e6f97f5024a3652eb8294a3abf000483fc232d202a31e3d61d"
+      },
+      "special_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/special_hit_01.wav",
+        "seconds": 0.3364,
+        "peak": 0.76,
+        "rms": 0.129,
+        "sha256": "a3a61908f58b3d965fb45730774742aa4d3485cdac86ab8f882a4eda101a4069"
+      },
+      "ultimate_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/ultimate_swing_00.wav",
+        "seconds": 0.3559,
+        "peak": 0.56,
+        "rms": 0.1691,
+        "sha256": "188343fb2c6586820140c4b132a82e25ad36722b274e1cc0155a6f197565d9e1"
+      },
+      "ultimate_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/ultimate_swing_01.wav",
+        "seconds": 0.3778,
+        "peak": 0.56,
+        "rms": 0.1696,
+        "sha256": "3467fe86c7b88bc8a5ee754c9992f17d3a5203ff97a8c27ba15fb86acfeb677d"
+      },
+      "ultimate_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/ultimate_hit_00.wav",
+        "seconds": 0.3949,
+        "peak": 0.8,
+        "rms": 0.1117,
+        "sha256": "18b7b5397fc6469b39dfae64b7cb3f09f6877012171990fbf4c2dbed9934a1e6"
+      },
+      "ultimate_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/ultimate_hit_01.wav",
+        "seconds": 0.4192,
+        "peak": 0.8,
+        "rms": 0.1264,
+        "sha256": "6e41dd0c5a786f401dd54d2b0db9600942048968b02ad4dfd9110a1175d89b3a"
+      },
+      "guard_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/guard_00.wav",
+        "seconds": 0.1511,
+        "peak": 0.57,
+        "rms": 0.1122,
+        "sha256": "95ae5b154c24915a41700f7140ab37ed11fad26ee96d1724fd6538c78ea67622"
+      },
+      "guard_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/guard_01.wav",
+        "seconds": 0.1604,
+        "peak": 0.57,
+        "rms": 0.1068,
+        "sha256": "b20aeb3740d5a4a4172010cf82bde816b70d7e5d0bacdf346e25b3c606dbbec0"
+      },
+      "hurt_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/hurt_00.wav",
+        "seconds": 0.1609,
+        "peak": 0.45,
+        "rms": 0.106,
+        "sha256": "fa2cebe1ba5e42adf842bfa245225b8ca63ac5adefef841695505b0ae3562c19"
+      },
+      "hurt_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/hurt_01.wav",
+        "seconds": 0.1708,
+        "peak": 0.45,
+        "rms": 0.1064,
+        "sha256": "4c070572ea02307b768572ed0f3ed3223ff17788cdd9c00a8b49b8911cfd812b"
+      },
+      "knockout_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/knockout_00.wav",
+        "seconds": 0.4144,
+        "peak": 0.68,
+        "rms": 0.0908,
+        "sha256": "d0bf3f428bfdf4c36ce33a2e6a74970c8205992e63e0cd0e34bd806e39f90577"
+      },
+      "knockout_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/knockout_01.wav",
+        "seconds": 0.4399,
+        "peak": 0.68,
+        "rms": 0.108,
+        "sha256": "12055f0aaf64a2b207e1a8740a36f0c007dd8f8eb5b1d9e9a48e06b2b9546b25"
+      },
+      "dash_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/dash_00.wav",
+        "seconds": 0.1414,
+        "peak": 0.32,
+        "rms": 0.0931,
+        "sha256": "0e5cd68889744117efd8e59a99a173b7e49848caaa301748eeaa15b1b91887b8"
+      },
+      "dash_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/dash_01.wav",
+        "seconds": 0.1501,
+        "peak": 0.32,
+        "rms": 0.0772,
+        "sha256": "5a64397bfbf42691f0004e1c36f5af806bde3b5cfbfaea3928275a2c9aaed061"
+      },
+      "dodge_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/dodge_00.wav",
+        "seconds": 0.1316,
+        "peak": 0.3,
+        "rms": 0.0946,
+        "sha256": "f5cefcd37666783fd8d92fc18d2c72242826d73b5c7fc9bd7659cb753ff7a77c"
+      },
+      "dodge_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/dodge_01.wav",
+        "seconds": 0.1397,
+        "peak": 0.3,
+        "rms": 0.0951,
+        "sha256": "c4790864fd7832f6fa0a06c8a7a8063ce1c503d5131528583ac506a4757ff2cb"
+      },
+      "jump_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/jump_00.wav",
+        "seconds": 0.1219,
+        "peak": 0.28,
+        "rms": 0.0879,
+        "sha256": "41fc2202b63fd273ffd7f3d25aa0a1917410e1436849c4bfe13fd79cbdcd98e9"
+      },
+      "jump_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/jump_01.wav",
+        "seconds": 0.1294,
+        "peak": 0.28,
+        "rms": 0.0848,
+        "sha256": "86a13dba64e3956d7b4f560a33f61d7abf85dcd4289f7262e2a906a1b85968f5"
+      },
+      "land_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/land_00.wav",
+        "seconds": 0.1414,
+        "peak": 0.42,
+        "rms": 0.0789,
+        "sha256": "6a22dc30b45a2169f48f2a77ad65c47b300d5c593d4351d189a69a73f97f2e6c"
+      },
+      "land_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/land_01.wav",
+        "seconds": 0.1501,
+        "peak": 0.42,
+        "rms": 0.0861,
+        "sha256": "ef38fb964b06ed755aa312a8f824fa2e26781afe1f6f069d0cdff34630934a5a"
+      },
+      "tag_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/tag_00.wav",
+        "seconds": 0.1706,
+        "peak": 0.42,
+        "rms": 0.121,
+        "sha256": "d19a17a8345b23344fc49b836441a4c97e9134f67628dfef27e6e931deeb9bf2"
+      },
+      "tag_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/tag_01.wav",
+        "seconds": 0.1811,
+        "peak": 0.42,
+        "rms": 0.1215,
+        "sha256": "fc541ca425dd7d597d8d862d63dbc4fe295a9daa4ad33a8ae58f943859beb860"
+      },
+      "assist_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/assist_00.wav",
+        "seconds": 0.1706,
+        "peak": 0.44,
+        "rms": 0.1307,
+        "sha256": "bb22973a3cc2eacb5e516304a09da4a8a92267a8d08b427f1fb1810f54829bf8"
+      },
+      "assist_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Titan/assist_01.wav",
+        "seconds": 0.1811,
+        "peak": 0.44,
+        "rms": 0.1224,
+        "sha256": "cbca9b4ac4584ea9833fc2703b2083578aa03a794b91db6bffe3e625091e9719"
+      }
+    },
+    "Frost": {
+      "light_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/light_swing_00.wav",
+        "seconds": 0.1024,
+        "peak": 0.34,
+        "rms": 0.0865,
+        "sha256": "6cf8d31e0fb6ef7159d8b40266a7a92f8afc754be89f1754be3cee54d1611ace"
+      },
+      "light_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/light_swing_01.wav",
+        "seconds": 0.1087,
+        "peak": 0.34,
+        "rms": 0.0951,
+        "sha256": "89a3d12eca9809c8266e98c423af2f3f7021de383f6efd456e88b4c0909e99b0"
+      },
+      "light_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/light_hit_00.wav",
+        "seconds": 0.1511,
+        "peak": 0.52,
+        "rms": 0.0898,
+        "sha256": "803a06fdf6632b2fb79ccfbbc1ff34793c03f0d6efcdd80bbe3625a26c849299"
+      },
+      "light_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/light_hit_01.wav",
+        "seconds": 0.1604,
+        "peak": 0.52,
+        "rms": 0.0759,
+        "sha256": "7ffbe3ff7303d51e9562f4b885ddc769a36ef08ce4927846dc55bc88aff81806"
+      },
+      "heavy_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/heavy_swing_00.wav",
+        "seconds": 0.1804,
+        "peak": 0.43,
+        "rms": 0.1287,
+        "sha256": "39ed70a7c9b9f93d353c6df7ba350438b8f788b5d9860ea0313da099a8bc23cc"
+      },
+      "heavy_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/heavy_swing_01.wav",
+        "seconds": 0.1915,
+        "peak": 0.43,
+        "rms": 0.1195,
+        "sha256": "46bd5e2bbdb81b5f34cb8038c19d14bba951689b49000740e6aba1ecc37e15cb"
+      },
+      "heavy_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/heavy_hit_00.wav",
+        "seconds": 0.2389,
+        "peak": 0.72,
+        "rms": 0.1081,
+        "sha256": "670b6c647bba19054e4bdfc3c4f0e03d33ff0e0cc8e146ce42139b9fc05afdf1"
+      },
+      "heavy_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/heavy_hit_01.wav",
+        "seconds": 0.2536,
+        "peak": 0.72,
+        "rms": 0.104,
+        "sha256": "48ffe9962cdc0deb94d8d34857dee070e6e80507f0a6047fe4acc085082c63ff"
+      },
+      "kick_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/kick_swing_00.wav",
+        "seconds": 0.1609,
+        "peak": 0.4,
+        "rms": 0.1046,
+        "sha256": "0223b1b14e6fab379a3dc703dcd51de7d2a0202819e9a08873de042fc6eaac9f"
+      },
+      "kick_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/kick_swing_01.wav",
+        "seconds": 0.1708,
+        "peak": 0.4,
+        "rms": 0.107,
+        "sha256": "64d1237b9fbf764fac481802d504d110f912ca0a88125b1ec32c2e1f120e5bbe"
+      },
+      "kick_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/kick_hit_00.wav",
+        "seconds": 0.1999,
+        "peak": 0.65,
+        "rms": 0.1028,
+        "sha256": "d2f01ce0ee633a58b61743d9d3d4340758383b7c9d50e3a10f90d7804781d9aa"
+      },
+      "kick_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/kick_hit_01.wav",
+        "seconds": 0.2122,
+        "peak": 0.65,
+        "rms": 0.0907,
+        "sha256": "42bace9649b6ae9f950fdf7f3e37054924af6ad0b6a5ed025772ae8b1a8fc7ec"
+      },
+      "grab_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/grab_swing_00.wav",
+        "seconds": 0.1316,
+        "peak": 0.39,
+        "rms": 0.1107,
+        "sha256": "b7b35ff7808e5e603de6840d30e1b54eb3a35f866637731235c067ffa6bb3f78"
+      },
+      "grab_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/grab_swing_01.wav",
+        "seconds": 0.1397,
+        "peak": 0.39,
+        "rms": 0.1145,
+        "sha256": "ae687048daf4b00c76387052c800ba4df2ced046dbe39439f5623fec72308811"
+      },
+      "grab_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/grab_hit_00.wav",
+        "seconds": 0.2486,
+        "peak": 0.68,
+        "rms": 0.1041,
+        "sha256": "9701e2e08e8ee61f6de8747bd44f1bfa71a057409deec7b1c66a838a4c3a2f26"
+      },
+      "grab_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/grab_hit_01.wav",
+        "seconds": 0.2639,
+        "peak": 0.68,
+        "rms": 0.1103,
+        "sha256": "0db602e31eef3ad5631217b43aa7f59d39f03c82ed5f81fd46de1b34f587957b"
+      },
+      "air_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/air_swing_00.wav",
+        "seconds": 0.1414,
+        "peak": 0.39,
+        "rms": 0.1072,
+        "sha256": "5a8b17857e64a308eea8623c81ffbe16af7c45a365b366da5c53ff5aff156369"
+      },
+      "air_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/air_swing_01.wav",
+        "seconds": 0.1501,
+        "peak": 0.39,
+        "rms": 0.0999,
+        "sha256": "6c057be793a0b4b2ce78a0cfc41c3652ca18a37785c513a1ef26c35c077944d5"
+      },
+      "air_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/air_hit_00.wav",
+        "seconds": 0.1999,
+        "peak": 0.62,
+        "rms": 0.0841,
+        "sha256": "a1aa02b536712613a7b583f6404b71dc3abe8a5f1bee13642ad2872fb9c86d30"
+      },
+      "air_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/air_hit_01.wav",
+        "seconds": 0.2122,
+        "peak": 0.62,
+        "rms": 0.091,
+        "sha256": "bd16833cbd08c3d8ce2d4d6892addba9af2b1efb04fc0694c8564ed8a08c4574"
+      },
+      "low_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/low_swing_00.wav",
+        "seconds": 0.1219,
+        "peak": 0.35,
+        "rms": 0.0912,
+        "sha256": "22a405a3a357590629c483f445d309c3cb2f7ce07c74df674f0068c6e509a702"
+      },
+      "low_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/low_swing_01.wav",
+        "seconds": 0.1294,
+        "peak": 0.35,
+        "rms": 0.0851,
+        "sha256": "a2f3955b4b0fac47011259cff8b037595b34b9dda2729e4b574a978446a394d7"
+      },
+      "low_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/low_hit_00.wav",
+        "seconds": 0.1706,
+        "peak": 0.56,
+        "rms": 0.0881,
+        "sha256": "024f1986c7f62161db796d3d32e5d5087e8400383ce14a5ea06214509ddb69f4"
+      },
+      "low_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/low_hit_01.wav",
+        "seconds": 0.1811,
+        "peak": 0.56,
+        "rms": 0.074,
+        "sha256": "536eaeaffe164585da2f469ded20099ca3fb2e644f27ed38dc6a3176cf9ec835"
+      },
+      "special_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/special_swing_00.wav",
+        "seconds": 0.2584,
+        "peak": 0.5,
+        "rms": 0.1397,
+        "sha256": "3cc1e25931c5bc8c766abaf8634909ef05bd82a42b011434bbd6b7bad0d18dd4"
+      },
+      "special_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/special_swing_01.wav",
+        "seconds": 0.2743,
+        "peak": 0.5,
+        "rms": 0.1428,
+        "sha256": "f69bb233320c8840354747d3f14117bb9acbb9f1af86271d1db215ddf19d3431"
+      },
+      "special_charge_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/special_charge_00.wav",
+        "seconds": 0.2779,
+        "peak": 0.52,
+        "rms": 0.1177,
+        "sha256": "6d1a7e2214aefe139f3781282afbaec02c97e36885c63ec29a238f519c49e4fa"
+      },
+      "special_charge_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/special_charge_01.wav",
+        "seconds": 0.295,
+        "peak": 0.52,
+        "rms": 0.1277,
+        "sha256": "db94c8a6b2084c77b0e390b54fd24e444edd18ffd7114096f5003fced56d10f6"
+      },
+      "special_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/special_hit_00.wav",
+        "seconds": 0.3169,
+        "peak": 0.76,
+        "rms": 0.1107,
+        "sha256": "c699b7cbaa0b63fe87834ce635fd89456352cbc1c436b6e48e2725395072c9b3"
+      },
+      "special_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/special_hit_01.wav",
+        "seconds": 0.3364,
+        "peak": 0.76,
+        "rms": 0.1013,
+        "sha256": "662ce5f46b043c34a8095121725435abb4fbe56c21a1a91534d76fa836cc8878"
+      },
+      "ultimate_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/ultimate_swing_00.wav",
+        "seconds": 0.3559,
+        "peak": 0.56,
+        "rms": 0.1577,
+        "sha256": "c644165fee1fadf377fbf5eb05499d87ab7f98a2498b49c7da0f4277ff4b8104"
+      },
+      "ultimate_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/ultimate_swing_01.wav",
+        "seconds": 0.3778,
+        "peak": 0.56,
+        "rms": 0.1612,
+        "sha256": "062e3697ea6eaafbf228aab87e432cfb531d3b8f97c6660c594f0fdd8efa1933"
+      },
+      "ultimate_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/ultimate_hit_00.wav",
+        "seconds": 0.3949,
+        "peak": 0.8,
+        "rms": 0.0971,
+        "sha256": "320d9e22ff693823d7e145e4262e5ca03f3b22473ddffb70e9b6c86be226d619"
+      },
+      "ultimate_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/ultimate_hit_01.wav",
+        "seconds": 0.4192,
+        "peak": 0.8,
+        "rms": 0.1083,
+        "sha256": "ccc57469a4621f22d81adf03c989d5c42585ad92ffd7f2f928668a71dedd34dc"
+      },
+      "guard_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/guard_00.wav",
+        "seconds": 0.1511,
+        "peak": 0.57,
+        "rms": 0.0875,
+        "sha256": "f3688bed4efd8e41f7d1cedfcf2e0ab6b38cefc4481333d4bc70b5106a7b5972"
+      },
+      "guard_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/guard_01.wav",
+        "seconds": 0.1604,
+        "peak": 0.57,
+        "rms": 0.0968,
+        "sha256": "9f941ee85efef4f7ffb18e6b5ee30c2899896c1235bc7635a43c50d191ab06f1"
+      },
+      "hurt_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/hurt_00.wav",
+        "seconds": 0.1609,
+        "peak": 0.45,
+        "rms": 0.0719,
+        "sha256": "63d00863d40b57377bb77940c71f1b32ac65edd6f43bd20ea84e306d1534adc5"
+      },
+      "hurt_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/hurt_01.wav",
+        "seconds": 0.1708,
+        "peak": 0.45,
+        "rms": 0.0721,
+        "sha256": "5c9ab1fc53323d5360e9cdd33fa346ee83dffb9fbeddc9c8f0ef1b2ebdd17f53"
+      },
+      "knockout_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/knockout_00.wav",
+        "seconds": 0.4144,
+        "peak": 0.68,
+        "rms": 0.0856,
+        "sha256": "ad4bf2173aec229ba96c26ac73c740588cedbc688b6c579ecfabaf671d966990"
+      },
+      "knockout_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/knockout_01.wav",
+        "seconds": 0.4399,
+        "peak": 0.68,
+        "rms": 0.0861,
+        "sha256": "cd9b23f17b9544104c0bd02685ea6509704012f7c48cd0fef452230b17ab9175"
+      },
+      "dash_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/dash_00.wav",
+        "seconds": 0.1414,
+        "peak": 0.32,
+        "rms": 0.0798,
+        "sha256": "3febd4683bab87170c845170e92279445c784e6c0c0802b14185f4568ce8b84d"
+      },
+      "dash_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/dash_01.wav",
+        "seconds": 0.1501,
+        "peak": 0.32,
+        "rms": 0.0804,
+        "sha256": "b033785756bad95093a264238f48d44cecc0bcb16ca00e45183de95056f5de4f"
+      },
+      "dodge_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/dodge_00.wav",
+        "seconds": 0.1316,
+        "peak": 0.3,
+        "rms": 0.0788,
+        "sha256": "a1d583664e59b4cfa87463c7ab08a4c05fe8df9ca1fae769ffe15d833a420ffd"
+      },
+      "dodge_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/dodge_01.wav",
+        "seconds": 0.1397,
+        "peak": 0.3,
+        "rms": 0.0715,
+        "sha256": "91971cde33634ca3b0076fd70c0efffa7d6aa949b8a48c5f752bfee4887f3ec6"
+      },
+      "jump_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/jump_00.wav",
+        "seconds": 0.1219,
+        "peak": 0.28,
+        "rms": 0.0786,
+        "sha256": "9ebb669bfa3a24690c480f4ea1c0a44eb55c8f321095342f4a404d9c9eeb961e"
+      },
+      "jump_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/jump_01.wav",
+        "seconds": 0.1294,
+        "peak": 0.28,
+        "rms": 0.0753,
+        "sha256": "c44b88ee84f957c5e9281fddfffd4f802db85767693ede668b73129392b6df57"
+      },
+      "land_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/land_00.wav",
+        "seconds": 0.1414,
+        "peak": 0.42,
+        "rms": 0.0646,
+        "sha256": "f2aaeed678e42151418d7e01d09545587216fc7d850df406ebdf7c5e8184acbf"
+      },
+      "land_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/land_01.wav",
+        "seconds": 0.1501,
+        "peak": 0.42,
+        "rms": 0.0644,
+        "sha256": "698f152ad5bfb7cf897bf110720a37b16d3bc49150cac64ea26c0a6f71a9cfbc"
+      },
+      "tag_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/tag_00.wav",
+        "seconds": 0.1706,
+        "peak": 0.42,
+        "rms": 0.1042,
+        "sha256": "f19781c57cbb0666cb020073fdd3a08db453288bebf0081fd5cd841584705258"
+      },
+      "tag_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/tag_01.wav",
+        "seconds": 0.1811,
+        "peak": 0.42,
+        "rms": 0.1041,
+        "sha256": "5f461fb74017fabcded6706337ea1872b684c472ea279b6ee24180a76566eaa2"
+      },
+      "assist_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/assist_00.wav",
+        "seconds": 0.1706,
+        "peak": 0.44,
+        "rms": 0.1034,
+        "sha256": "6129f452bbd52c94b8873d331a430fb73fc84d6c858d8be57016c65168b7b999"
+      },
+      "assist_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Frost/assist_01.wav",
+        "seconds": 0.1811,
+        "peak": 0.44,
+        "rms": 0.1103,
+        "sha256": "30b4111a7a672fc2d3f6e58e8809e43dfe7e3c392e0cc6a30a8826f11c441604"
+      }
+    },
+    "Senji": {
+      "light_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/light_swing_00.wav",
+        "seconds": 0.1024,
+        "peak": 0.34,
+        "rms": 0.0806,
+        "sha256": "1ee45e7760487290fe1447bb0b56c1673eb87883e866680489017e916c62dbb6"
+      },
+      "light_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/light_swing_01.wav",
+        "seconds": 0.1087,
+        "peak": 0.34,
+        "rms": 0.0655,
+        "sha256": "a0206aa82a49f91b6a3407a16d74b6d243e0125858adac42a3c1f4527f2e2269"
+      },
+      "light_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/light_hit_00.wav",
+        "seconds": 0.1511,
+        "peak": 0.52,
+        "rms": 0.0711,
+        "sha256": "6c07c509c7675fd7ac1f422f431f2da85cfc3ad7f513b9a5ee5ecf117567cc24"
+      },
+      "light_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/light_hit_01.wav",
+        "seconds": 0.1604,
+        "peak": 0.52,
+        "rms": 0.0728,
+        "sha256": "14b5fc7f7feb248fccb432ed4deec29fea9edad871e816bcfc029486a1a0ca7d"
+      },
+      "heavy_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/heavy_swing_00.wav",
+        "seconds": 0.1804,
+        "peak": 0.43,
+        "rms": 0.118,
+        "sha256": "5c755f6cdea3eaa849d2456011333e6767cad25a4f72cb69d9040fe3b091a298"
+      },
+      "heavy_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/heavy_swing_01.wav",
+        "seconds": 0.1915,
+        "peak": 0.43,
+        "rms": 0.1144,
+        "sha256": "69d78ac106437d0b0ee991ec42930fb56a63b3f4a99ff81a19f9aee0ebe1e4e0"
+      },
+      "heavy_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/heavy_hit_00.wav",
+        "seconds": 0.2389,
+        "peak": 0.72,
+        "rms": 0.1091,
+        "sha256": "f9dade977f941b5437741782bfcd9b05c105ea3315407fa2fc2eb13dce26e0e3"
+      },
+      "heavy_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/heavy_hit_01.wav",
+        "seconds": 0.2536,
+        "peak": 0.72,
+        "rms": 0.0967,
+        "sha256": "8f6102a49cf899c996526837bdf41147aa68c223fbbf88e942145706fc6c28a7"
+      },
+      "kick_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/kick_swing_00.wav",
+        "seconds": 0.1609,
+        "peak": 0.4,
+        "rms": 0.0946,
+        "sha256": "b859ecdaeac0b8e9188283bc10d918f4485c76cc76ef6b4819f2c759a69c591a"
+      },
+      "kick_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/kick_swing_01.wav",
+        "seconds": 0.1708,
+        "peak": 0.4,
+        "rms": 0.0994,
+        "sha256": "e8664ecca5ad00b8be76fb35b502e365bdb5e7be40c8af093be70e16bd221822"
+      },
+      "kick_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/kick_hit_00.wav",
+        "seconds": 0.1999,
+        "peak": 0.65,
+        "rms": 0.0832,
+        "sha256": "057f01b749fddd3ed1fc3c0c314445b2bba08543892635a1ab7ee7a790766213"
+      },
+      "kick_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/kick_hit_01.wav",
+        "seconds": 0.2122,
+        "peak": 0.65,
+        "rms": 0.09,
+        "sha256": "40aceebc79da52930831b5554a6f0eb019cb095f00ee6c7eddcb66d5af447e83"
+      },
+      "grab_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/grab_swing_00.wav",
+        "seconds": 0.1316,
+        "peak": 0.39,
+        "rms": 0.1142,
+        "sha256": "67bdf4efb38c8716be1b5990b976e2f107d82e9c9c21e45ddb2acd83fdcc6491"
+      },
+      "grab_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/grab_swing_01.wav",
+        "seconds": 0.1397,
+        "peak": 0.39,
+        "rms": 0.1133,
+        "sha256": "5994c9b5aa5c124665ff1a31e9301a0f402779a6897524bb7159e3d4874b8963"
+      },
+      "grab_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/grab_hit_00.wav",
+        "seconds": 0.2486,
+        "peak": 0.68,
+        "rms": 0.0976,
+        "sha256": "b02d188a3431ca1f7d76962deaf2ae0799c8cb34090d0a7db62e574ba1565693"
+      },
+      "grab_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/grab_hit_01.wav",
+        "seconds": 0.2639,
+        "peak": 0.68,
+        "rms": 0.0923,
+        "sha256": "0e6269fbe5762670810f6497688c7b5163d4640a8cf465e4b4c95489c84ffae6"
+      },
+      "air_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/air_swing_00.wav",
+        "seconds": 0.1414,
+        "peak": 0.39,
+        "rms": 0.1023,
+        "sha256": "faa940f0a287ab095c0745179319273b8845e796e66a4c7dfe4e3dc3e550daf4"
+      },
+      "air_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/air_swing_01.wav",
+        "seconds": 0.1501,
+        "peak": 0.39,
+        "rms": 0.1016,
+        "sha256": "a88a8a62898ad6e1fca8c2f4628c6bcc42fc84a4d5d88457fe34fe185947d21c"
+      },
+      "air_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/air_hit_00.wav",
+        "seconds": 0.1999,
+        "peak": 0.62,
+        "rms": 0.0878,
+        "sha256": "a69f84dcdd8f82eb24f4d7b25629a8b63240b7e3b02a2195261ed4f090b0fa15"
+      },
+      "air_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/air_hit_01.wav",
+        "seconds": 0.2122,
+        "peak": 0.62,
+        "rms": 0.0844,
+        "sha256": "7967d3e529d780c7f6a67e0dc2cb01ccd66e0c937e8bd5573165463a0f3f0aed"
+      },
+      "low_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/low_swing_00.wav",
+        "seconds": 0.1219,
+        "peak": 0.35,
+        "rms": 0.0877,
+        "sha256": "71653772413c5ac6811a95be6014d7991215e49996d02c91f9a276021d663727"
+      },
+      "low_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/low_swing_01.wav",
+        "seconds": 0.1294,
+        "peak": 0.35,
+        "rms": 0.0825,
+        "sha256": "238676bd7c5a68430556ed163c5ed69d832be700bb963a09869ef4abe0560cf5"
+      },
+      "low_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/low_hit_00.wav",
+        "seconds": 0.1706,
+        "peak": 0.56,
+        "rms": 0.0617,
+        "sha256": "7d9ac6121618b231c1a1f20a85ff339944223b97afefa740e0f0df4ce663fa0f"
+      },
+      "low_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/low_hit_01.wav",
+        "seconds": 0.1811,
+        "peak": 0.56,
+        "rms": 0.0768,
+        "sha256": "4cd57d540ea66ad01e947c6ef94294a029300ea274fe570c979ccf9b0a332808"
+      },
+      "special_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/special_swing_00.wav",
+        "seconds": 0.2584,
+        "peak": 0.5,
+        "rms": 0.1371,
+        "sha256": "68d19f0bb5cefe07167a8ee06254cd4804ca68220f223271892dbd040f75b54d"
+      },
+      "special_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/special_swing_01.wav",
+        "seconds": 0.2743,
+        "peak": 0.5,
+        "rms": 0.1328,
+        "sha256": "0e1019476cf522297b4501f4494c2ac0df1fa92c1291c8f441ec9fe0fa2afab5"
+      },
+      "special_charge_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/special_charge_00.wav",
+        "seconds": 0.2779,
+        "peak": 0.52,
+        "rms": 0.1256,
+        "sha256": "d82eb9f3d23e8ed0e7dee6ebc533541c5ffe2298b05c3759fc456b8d0ea0401d"
+      },
+      "special_charge_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/special_charge_01.wav",
+        "seconds": 0.295,
+        "peak": 0.52,
+        "rms": 0.1203,
+        "sha256": "a0d01096934ad1be0df9394fc36a84f88421014c69cdf2b512443ad2abc9ad86"
+      },
+      "special_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/special_hit_00.wav",
+        "seconds": 0.3169,
+        "peak": 0.76,
+        "rms": 0.1018,
+        "sha256": "6c9e8c2a7fa4bf9c82c603b90066c54afe55bd3b32a9b4886b5e52910c85baa8"
+      },
+      "special_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/special_hit_01.wav",
+        "seconds": 0.3364,
+        "peak": 0.76,
+        "rms": 0.0908,
+        "sha256": "eed1332f0fd7d98eab9d92b2ab01925434632c8ab4016544ab8f3095af6658ba"
+      },
+      "ultimate_swing_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/ultimate_swing_00.wav",
+        "seconds": 0.3559,
+        "peak": 0.56,
+        "rms": 0.1506,
+        "sha256": "cacee795642891f9e692bc168696daa2a6028fb6d45404f5c45ac387e146825a"
+      },
+      "ultimate_swing_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/ultimate_swing_01.wav",
+        "seconds": 0.3778,
+        "peak": 0.56,
+        "rms": 0.1495,
+        "sha256": "73b417a3c52ffaaf2a11100b0a16dab8cb64fb5d79078f3b6ef1d3dc3a23ae6a"
+      },
+      "ultimate_hit_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/ultimate_hit_00.wav",
+        "seconds": 0.3949,
+        "peak": 0.8,
+        "rms": 0.0961,
+        "sha256": "90553877227896039fb3681e529c87c262d9f4cf8fe387cebd01cdc4af1822ef"
+      },
+      "ultimate_hit_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/ultimate_hit_01.wav",
+        "seconds": 0.4192,
+        "peak": 0.8,
+        "rms": 0.0901,
+        "sha256": "85cc6a770c55aa0d8197712eeea5601ebad31ef481b5e3f5daf855278a8a5bc3"
+      },
+      "guard_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/guard_00.wav",
+        "seconds": 0.1511,
+        "peak": 0.57,
+        "rms": 0.0811,
+        "sha256": "400bec4826fe574e8d71af72ee99f5f34eccd9f60a64c7d71eab7a502cda3018"
+      },
+      "guard_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/guard_01.wav",
+        "seconds": 0.1604,
+        "peak": 0.57,
+        "rms": 0.0947,
+        "sha256": "222bb4f319cc2d1e20e432d2e07e1c97703e9abda369aae317dc2800fa74c7e7"
+      },
+      "hurt_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/hurt_00.wav",
+        "seconds": 0.1609,
+        "peak": 0.45,
+        "rms": 0.0764,
+        "sha256": "a358239240d312db5c18089445717735edb4204946b5994fdeb2ac96a9931f4d"
+      },
+      "hurt_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/hurt_01.wav",
+        "seconds": 0.1708,
+        "peak": 0.45,
+        "rms": 0.0698,
+        "sha256": "4966e482ec04734f72dcd0e189a14a84f5ce6d7cc7bf1be156a4b2dc1b7ffd8c"
+      },
+      "knockout_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/knockout_00.wav",
+        "seconds": 0.4144,
+        "peak": 0.68,
+        "rms": 0.0823,
+        "sha256": "7fd4ac2ece9f61ecd8ddda28b44afe92d4ada94cb8bd30c9058db628970e931b"
+      },
+      "knockout_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/knockout_01.wav",
+        "seconds": 0.4399,
+        "peak": 0.68,
+        "rms": 0.0824,
+        "sha256": "7c4b16a8e5bdea8fd177fff318c2870b85b6f2ba2cec6368759d0cdeffeacd35"
+      },
+      "dash_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/dash_00.wav",
+        "seconds": 0.1414,
+        "peak": 0.32,
+        "rms": 0.0736,
+        "sha256": "b61df2ac7e63b0f6dff9dff1ab556ea25a3201085dc234435fd4ae424fc9df35"
+      },
+      "dash_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/dash_01.wav",
+        "seconds": 0.1501,
+        "peak": 0.32,
+        "rms": 0.0862,
+        "sha256": "ee0190e8d4b78bbe0d69ac668838d2a088dd98e5fd4f4773833486c038012bf8"
+      },
+      "dodge_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/dodge_00.wav",
+        "seconds": 0.1316,
+        "peak": 0.3,
+        "rms": 0.079,
+        "sha256": "ca84c0a9ca6ab8301b804d09d84297fd2b81b4a29775741655b90eae67bbef2a"
+      },
+      "dodge_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/dodge_01.wav",
+        "seconds": 0.1397,
+        "peak": 0.3,
+        "rms": 0.0781,
+        "sha256": "d28d94fc1707393fbe9b9a89ab73821f24cb801de8b5c9ee9bd5551179c9b033"
+      },
+      "jump_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/jump_00.wav",
+        "seconds": 0.1219,
+        "peak": 0.28,
+        "rms": 0.0672,
+        "sha256": "c022ac2844100e9279671bd01364aa034f93b0ed2e6bc8e597cc15a0bc2d0c3e"
+      },
+      "jump_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/jump_01.wav",
+        "seconds": 0.1294,
+        "peak": 0.28,
+        "rms": 0.0727,
+        "sha256": "f78d0435e885f42186500e6d9d1185f96eb5e1de90fc05ad17dc9f3d7f108f5a"
+      },
+      "land_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/land_00.wav",
+        "seconds": 0.1414,
+        "peak": 0.42,
+        "rms": 0.0638,
+        "sha256": "613b18ac67feffd68c7157dabc55531cc73338badd9670639cdd1d2c505c4bc9"
+      },
+      "land_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/land_01.wav",
+        "seconds": 0.1501,
+        "peak": 0.42,
+        "rms": 0.0565,
+        "sha256": "90f19d040a7e04f1aa4a37636088d26c6e81320454f15752ee2a6e80282f27ae"
+      },
+      "tag_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/tag_00.wav",
+        "seconds": 0.1706,
+        "peak": 0.42,
+        "rms": 0.0989,
+        "sha256": "28abd355051ae8d41fe65d23dff9b455c1ecd9ddedaba1bb740e281228ff19fd"
+      },
+      "tag_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/tag_01.wav",
+        "seconds": 0.1811,
+        "peak": 0.42,
+        "rms": 0.1012,
+        "sha256": "b658979ac994629e09c34687fd92203411eb6ecef28bfec301eae4a349ba139c"
+      },
+      "assist_00": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/assist_00.wav",
+        "seconds": 0.1706,
+        "peak": 0.44,
+        "rms": 0.108,
+        "sha256": "08542e745c5b113f401bd297569dc5a336049ff1df84fd7595108fbc92b0ed13"
+      },
+      "assist_01": {
+        "path": "Assets/SUNTUKAN/Resources/CombatSfx/Senji/assist_01.wav",
+        "seconds": 0.1811,
+        "peak": 0.44,
+        "rms": 0.1157,
+        "sha256": "e13c0bb2cd7c2a4dcd7704e83020533dedb9a052e96003ffc39479c583595dd9"
+      }
+    }
+  },
+  "cues": [
+    "light_swing",
+    "light_hit",
+    "heavy_swing",
+    "heavy_hit",
+    "kick_swing",
+    "kick_hit",
+    "grab_swing",
+    "grab_hit",
+    "air_swing",
+    "air_hit",
+    "low_swing",
+    "low_hit",
+    "special_swing",
+    "special_charge",
+    "special_hit",
+    "ultimate_swing",
+    "ultimate_hit",
+    "guard",
+    "hurt",
+    "knockout",
+    "dash",
+    "dodge",
+    "jump",
+    "land",
+    "tag",
+    "assist"
+  ]
+}

@@ -1,0 +1,1618 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2244bb84b215b264981193d63376f307, type: 3}
+  m_Name: Senji
+  m_EditorClassIdentifier: Assembly-CSharp::Suntukan.CharacterVoiceProfile
+  identity:
+    characterId: senji
+    displayName: Senji
+    title: The Last Grandmaster
+    fightingStyle: Veteran Master
+    specialMove: Empty Palm
+    voiceId: pqHfZKP75CvOlQylNhV4
+    voiceName: Bill - Wise, Mature, Balanced
+    source: premade
+    description: Warm, observant, humble and dryly humorous. Elderly male with natural gravel; deliberate speech and unexpectedly forceful focus, never senile.
+    backstory: An experienced grandmaster who enjoys tea and gardening. Senji has taught generations of students and enters the tournament after sensing a greater approaching threat.
+    modelId: eleven_flash_v2_5
+    deliveryStyle: Warm, observant, humble and dryly humorous. Elderly male with natural gravel; deliberate speech and unexpectedly forceful focus, never senile.
+    approvalStatus: approved
+    configuredAt: 2026-10-25
+    notes: User accepted the eight auditions and requested full production. Preserve this Voice ID.
+    accentHex: '#EEE0BF'
+    processing: none
+    version: 2
+    defaultVolume: 1
+    combatFrequency: 0.38
+    settings:
+      stability: 0.65
+      similarity_boost: 0.75
+      speed: 0.93
+    categoryModels:
+    - category: Selection
+      modelId: eleven_v4
+    - category: RosterPreview
+      modelId: eleven_v4
+    - category: SpritePreview
+      modelId: eleven_v4
+    - category: MatchVictory
+      modelId: eleven_v4
+    pronunciationDictionaries: []
+  dialogue:
+  - id: SENJI_INTRO_01
+    characterId: senji
+    category: Intro
+    subtitleText: Come. Show me what you've learned.
+    spokenText: Come. Show me what you've learned.
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_INTRO_02
+    characterId: senji
+    category: Intro
+    subtitleText: I was hoping for a quiet afternoon.
+    spokenText: I was hoping for a quiet afternoon.
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_INTRO_03
+    characterId: senji
+    category: Intro
+    subtitleText: Don't mind the wrinkles.
+    spokenText: Don't mind the wrinkles.
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_INTRO_04
+    characterId: senji
+    category: Intro
+    subtitleText: I've forgotten more techniques than you've learned.
+    spokenText: I've forgotten more techniques than you've learned.
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_INTRO_05
+    characterId: senji
+    category: Intro
+    subtitleText: Let us see what the years have taught you.
+    spokenText: Let us see what the years have taught you.
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_LIGHT_01
+    characterId: senji
+    category: LightAttack
+    subtitleText: Hup.
+    spokenText: Hup.
+    direction: 
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_LIGHT_02
+    characterId: senji
+    category: LightAttack
+    subtitleText: Ha.
+    spokenText: Ha.
+    direction: 
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_LIGHT_03
+    characterId: senji
+    category: LightAttack
+    subtitleText: There.
+    spokenText: There.
+    direction: 
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_LIGHT_04
+    characterId: senji
+    category: LightAttack
+    subtitleText: 
+    spokenText: 
+    direction: Controlled martial arts grunt.
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: SENJI_LIGHT_05
+    characterId: senji
+    category: LightAttack
+    subtitleText: 
+    spokenText: 
+    direction: Short sharp breath.
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: SENJI_LIGHT_06
+    characterId: senji
+    category: LightAttack
+    subtitleText: Hm.
+    spokenText: Hm.
+    direction: 
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_HEAVY_01
+    characterId: senji
+    category: HeavyAttack
+    subtitleText: Enough.
+    spokenText: Enough.
+    direction: 
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_HEAVY_02
+    characterId: senji
+    category: HeavyAttack
+    subtitleText: Focus.
+    spokenText: Focus.
+    direction: 
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_HEAVY_03
+    characterId: senji
+    category: HeavyAttack
+    subtitleText: Now.
+    spokenText: Now.
+    direction: 
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_HEAVY_04
+    characterId: senji
+    category: HeavyAttack
+    subtitleText: HYA!
+    spokenText: HYA!
+    direction: 
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_HEAVY_05
+    characterId: senji
+    category: HeavyAttack
+    subtitleText: 
+    spokenText: 
+    direction: Strong controlled strike grunt.
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: SENJI_COUNTER_01
+    characterId: senji
+    category: Counter
+    subtitleText: Too obvious.
+    spokenText: Too obvious.
+    direction: 
+    targetId: 
+    emotionalDelivery: Counter
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_COUNTER_02
+    characterId: senji
+    category: Counter
+    subtitleText: Patience.
+    spokenText: Patience.
+    direction: 
+    targetId: 
+    emotionalDelivery: Counter
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_COUNTER_03
+    characterId: senji
+    category: Counter
+    subtitleText: You left an opening.
+    spokenText: You left an opening.
+    direction: 
+    targetId: 
+    emotionalDelivery: Counter
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_HURT_01
+    characterId: senji
+    category: Hurt
+    subtitleText: Oof!
+    spokenText: Oof!
+    direction: 
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_HURT_02
+    characterId: senji
+    category: Hurt
+    subtitleText: These old bones...
+    spokenText: These old bones...
+    direction: 
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_HURT_03
+    characterId: senji
+    category: Hurt
+    subtitleText: Ngh.
+    spokenText: Ngh.
+    direction: 
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_HURT_04
+    characterId: senji
+    category: Hurt
+    subtitleText: 
+    spokenText: 
+    direction: Short pain grunt.
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: heavy
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: SENJI_HURT_05
+    characterId: senji
+    category: Hurt
+    subtitleText: 
+    spokenText: 
+    direction: Heavy wounded groan.
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: heavy
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: SENJI_HURT_06
+    characterId: senji
+    category: Hurt
+    subtitleText: 
+    spokenText: 
+    direction: Exhausted breath.
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: SENJI_LOW_01
+    characterId: senji
+    category: LowHealth
+    subtitleText: Hmm. Perhaps I've grown careless.
+    spokenText: Hmm. Perhaps I've grown careless.
+    direction: 
+    targetId: 
+    emotionalDelivery: LowHealth
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 55
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_LOW_02
+    characterId: senji
+    category: LowHealth
+    subtitleText: My, how impressive.
+    spokenText: My, how impressive.
+    direction: 
+    targetId: 
+    emotionalDelivery: LowHealth
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 55
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_LOW_03
+    characterId: senji
+    category: LowHealth
+    subtitleText: I must concentrate.
+    spokenText: I must concentrate.
+    direction: 
+    targetId: 
+    emotionalDelivery: LowHealth
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 55
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_TAUNT_01
+    characterId: senji
+    category: Taunt
+    subtitleText: Young people. Always in a hurry.
+    spokenText: Young people. Always in a hurry.
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_TAUNT_02
+    characterId: senji
+    category: Taunt
+    subtitleText: You remind me of myself. Unfortunately.
+    spokenText: You remind me of myself. Unfortunately.
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_TAUNT_03
+    characterId: senji
+    category: Taunt
+    subtitleText: Would you like another lesson?
+    spokenText: Would you like another lesson?
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_TAUNT_04
+    characterId: senji
+    category: Taunt
+    subtitleText: Breathe, young one.
+    spokenText: Breathe, young one.
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_TAUNT_05
+    characterId: senji
+    category: Taunt
+    subtitleText: Your impatience betrays you.
+    spokenText: Your impatience betrays you.
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_ROUND_WIN_01
+    characterId: senji
+    category: RoundVictory
+    subtitleText: Well done. Almost.
+    spokenText: Well done. Almost.
+    direction: 
+    targetId: 
+    emotionalDelivery: RoundVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_ROUND_WIN_02
+    characterId: senji
+    category: RoundVictory
+    subtitleText: A useful lesson.
+    spokenText: A useful lesson.
+    direction: 
+    targetId: 
+    emotionalDelivery: RoundVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_ROUND_WIN_03
+    characterId: senji
+    category: RoundVictory
+    subtitleText: Hmm. Still standing.
+    spokenText: Hmm. Still standing.
+    direction: 
+    targetId: 
+    emotionalDelivery: RoundVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_KO_01
+    characterId: senji
+    category: Knockout
+    subtitleText: Heh... so the old man can still learn.
+    spokenText: Heh... so the old man can still learn.
+    direction: 
+    targetId: 
+    emotionalDelivery: Knockout
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 100
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: SENJI_KO_02
+    characterId: senji
+    category: Knockout
+    subtitleText: Well fought... young one...
+    spokenText: Well fought... young one...
+    direction: 
+    targetId: 
+    emotionalDelivery: Knockout
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 100
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: SENJI_KO_03
+    characterId: senji
+    category: Knockout
+    subtitleText: It seems... my lesson... has ended...
+    spokenText: It seems... my lesson... has ended...
+    direction: 
+    targetId: 
+    emotionalDelivery: Knockout
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 100
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: SENJI_SPECIALACTIVATION_01
+    characterId: senji
+    category: SpecialActivation
+    subtitleText: ONE BREATH...
+    spokenText: ONE BREATH...
+    direction: 
+    targetId: 
+    emotionalDelivery: SpecialActivation
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 80
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_SPECIALRELEASE_01
+    characterId: senji
+    category: SpecialRelease
+    subtitleText: BE STILL.
+    spokenText: BE STILL.
+    direction: 
+    targetId: 
+    emotionalDelivery: SpecialRelease
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_SPECIALIMPACT_01
+    characterId: senji
+    category: SpecialImpact
+    subtitleText: EMPTY PALM!
+    spokenText: EMPTY PALM!
+    direction: 
+    targetId: 
+    emotionalDelivery: SpecialImpact
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 85
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_SPECIALALTERNATIVE_01
+    characterId: senji
+    category: SpecialAlternative
+    subtitleText: UNDERSTAND THIS.
+    spokenText: UNDERSTAND THIS.
+    direction: 
+    targetId: 
+    emotionalDelivery: SpecialAlternative
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_TAGIN_01
+    characterId: senji
+    category: TagIn
+    subtitleText: Shall I demonstrate?
+    spokenText: Shall I demonstrate?
+    direction: 
+    targetId: 
+    emotionalDelivery: TagIn
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 55
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_TAGOUT_01
+    characterId: senji
+    category: TagOut
+    subtitleText: Your turn, my friend.
+    spokenText: Your turn, my friend.
+    direction: 
+    targetId: 
+    emotionalDelivery: TagOut
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 50
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_PARTNERINJURED_01
+    characterId: senji
+    category: PartnerInjured
+    subtitleText: Steady yourself.
+    spokenText: Steady yourself.
+    direction: 
+    targetId: 
+    emotionalDelivery: PartnerInjured
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_PARTNERKO_01
+    characterId: senji
+    category: PartnerKO
+    subtitleText: You have gone too far.
+    spokenText: You have gone too far.
+    direction: 
+    targetId: 
+    emotionalDelivery: PartnerKO
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_TEAMVICTORY_01
+    characterId: senji
+    category: TeamVictory
+    subtitleText: A fine lesson in cooperation.
+    spokenText: A fine lesson in cooperation.
+    direction: 
+    targetId: 
+    emotionalDelivery: TeamVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_FINALROUND_01
+    characterId: senji
+    category: FinalRound
+    subtitleText: Enough lessons. Now, we fight.
+    spokenText: Enough lessons. Now, we fight.
+    direction: 
+    targetId: 
+    emotionalDelivery: FinalRound
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_PARTNERCRITICAL_01
+    characterId: senji
+    category: PartnerCritical
+    subtitleText: Breathe. I am here.
+    spokenText: Breathe. I am here.
+    direction: 
+    targetId: 
+    emotionalDelivery: PartnerCritical
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_TAGCOMBOSTART_01
+    characterId: senji
+    category: TagComboStart
+    subtitleText: Follow my lead, my friend.
+    spokenText: Follow my lead, my friend.
+    direction: 
+    targetId: 
+    emotionalDelivery: TagComboStart
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_TAGCOMBOSUCCESS_01
+    characterId: senji
+    category: TagComboSuccess
+    subtitleText: Ah. Very well timed.
+    spokenText: Ah. Very well timed.
+    direction: 
+    targetId: 
+    emotionalDelivery: TagComboSuccess
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_TAGCOMBOFAIL_01
+    characterId: senji
+    category: TagComboFail
+    subtitleText: Even partners must practice.
+    spokenText: Even partners must practice.
+    direction: 
+    targetId: 
+    emotionalDelivery: TagComboFail
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_FINALSURVIVOR_01
+    characterId: senji
+    category: FinalSurvivor
+    subtitleText: Then I shall finish our lesson.
+    spokenText: Then I shall finish our lesson.
+    direction: 
+    targetId: 
+    emotionalDelivery: FinalSurvivor
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_TEAMDEFEAT_01
+    characterId: senji
+    category: TeamDefeat
+    subtitleText: A lesson for both of us.
+    spokenText: A lesson for both of us.
+    direction: 
+    targetId: 
+    emotionalDelivery: TeamDefeat
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_MATCHPOINT_01
+    characterId: senji
+    category: MatchPoint
+    subtitleText: One more step, my friend.
+    spokenText: One more step, my friend.
+    direction: 
+    targetId: 
+    emotionalDelivery: MatchPoint
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 60
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_MIRROR_01
+    characterId: senji
+    category: Mirror
+    subtitleText: Ah. A familiar face.
+    spokenText: Ah. A familiar face.
+    direction: 
+    targetId: 
+    emotionalDelivery: Mirror
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_ASSIST_01
+    characterId: senji
+    category: Assist
+    subtitleText: Allow an old friend to help.
+    spokenText: Allow an old friend to help.
+    direction: 
+    targetId: 
+    emotionalDelivery: Assist
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_GRAB_01
+    characterId: senji
+    category: Grapple
+    subtitleText: Come closer.
+    spokenText: Come closer.
+    direction: 
+    targetId: 
+    emotionalDelivery: Grapple
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_BLOCK_01
+    characterId: senji
+    category: Block
+    subtitleText: Patience.
+    spokenText: Patience.
+    direction: 
+    targetId: 
+    emotionalDelivery: Block
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_DODGE_01
+    characterId: senji
+    category: Dodge
+    subtitleText: Not quite.
+    spokenText: Not quite.
+    direction: 
+    targetId: 
+    emotionalDelivery: Dodge
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_ULTIMATEACTIVATION_01
+    characterId: senji
+    category: UltimateActivation
+    subtitleText: Watch closely. One final lesson.
+    spokenText: Watch closely. One final lesson.
+    direction: 
+    targetId: 
+    emotionalDelivery: UltimateActivation
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 95
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_SPECIALIMPACT_02
+    characterId: senji
+    category: SpecialImpact
+    subtitleText: 
+    spokenText: 
+    direction: Powerful short martial arts exhale.
+    targetId: 
+    emotionalDelivery: SpecialImpact
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 85
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: SENJI_RIVAL_GORATH_02
+    characterId: senji
+    category: Rival
+    subtitleText: At my age? I've seen worse things than you.
+    spokenText: At my age? I've seen worse things than you.
+    direction: 
+    targetId: gorath
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: SENJI_RIVAL_AEGIS_02
+    characterId: senji
+    category: Rival
+    subtitleText: Respectful, well-spoken, and heavily armored. How refreshing.
+    spokenText: Respectful, well-spoken, and heavily armored. How refreshing.
+    direction: 
+    targetId: aegis
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: SENJI_RIVAL_AEGIS_04
+    characterId: senji
+    category: Rival
+    subtitleText: Good. I was beginning to feel sleepy.
+    spokenText: Good. I was beginning to feel sleepy.
+    direction: 
+    targetId: aegis
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: SENJI_RIVAL_SHINRA_02
+    characterId: senji
+    category: Rival
+    subtitleText: The garden birds stopped singing.
+    spokenText: The garden birds stopped singing.
+    direction: 
+    targetId: shinra
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: SENJI_RIVAL_TITAN_02
+    characterId: senji
+    category: Rival
+    subtitleText: Very well. Do mind the flowers.
+    spokenText: Very well. Do mind the flowers.
+    direction: 
+    targetId: titan
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: SENJI_TEAMINTRO_JADE_01
+    characterId: senji
+    category: TeamIntro
+    subtitleText: Remember your training.
+    spokenText: Remember your training.
+    direction: 
+    targetId: jade
+    emotionalDelivery: TeamIntro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: SENJI_TEAMINTRO_DRAVEN_02
+    characterId: senji
+    category: TeamIntro
+    subtitleText: I was wondering the same about you.
+    spokenText: I was wondering the same about you.
+    direction: 
+    targetId: draven
+    emotionalDelivery: TeamIntro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: SENJI_RIVALVICTORY_01
+    characterId: senji
+    category: RivalVictory
+    subtitleText: Consider what this opponent has taught you.
+    spokenText: Consider what this opponent has taught you.
+    direction: 
+    targetId: gorath
+    emotionalDelivery: RivalVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_RIVALVICTORY_02
+    characterId: senji
+    category: RivalVictory
+    subtitleText: Consider what this opponent has taught you.
+    spokenText: Consider what this opponent has taught you.
+    direction: 
+    targetId: aegis
+    emotionalDelivery: RivalVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_RIVALVICTORY_03
+    characterId: senji
+    category: RivalVictory
+    subtitleText: Consider what this opponent has taught you.
+    spokenText: Consider what this opponent has taught you.
+    direction: 
+    targetId: shinra
+    emotionalDelivery: RivalVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_RIVALVICTORY_04
+    characterId: senji
+    category: RivalVictory
+    subtitleText: Consider what this opponent has taught you.
+    spokenText: Consider what this opponent has taught you.
+    direction: 
+    targetId: titan
+    emotionalDelivery: RivalVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_SELECT_01
+    characterId: senji
+    category: Selection
+    subtitleText: Ah... a little exercise.
+    spokenText: Ah... a little exercise.
+    direction: Warm amusement
+    targetId: 
+    emotionalDelivery: Warm amusement
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 52324a816bf4abd4290cfa3bd7e62123, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_SELECT_02
+    characterId: senji
+    category: Selection
+    subtitleText: Very well, young one.
+    spokenText: Very well, young one.
+    direction: Patient confidence
+    targetId: 
+    emotionalDelivery: Patient confidence
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: e112e6fcb1a74d3e9577cdcce9c272dd, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_SELECT_03
+    characterId: senji
+    category: Selection
+    subtitleText: Let us begin.
+    spokenText: Let us begin.
+    direction: Gentle resolve
+    targetId: 
+    emotionalDelivery: Gentle resolve
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: e74d979210ab13b4e88e114283ebbb52, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_SELECT_04
+    characterId: senji
+    category: Selection
+    subtitleText: Hmm. An interesting choice.
+    spokenText: Hmm. An interesting choice.
+    direction: Mild curiosity
+    targetId: 
+    emotionalDelivery: Mild curiosity
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 4569c51bc6cdfff4187fcf0bc83f631f, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_ROSTER_01
+    characterId: senji
+    category: RosterPreview
+    subtitleText: I am Senji. A student of the martial way.
+    spokenText: I am Senji. A student of the martial way.
+    direction: Humble warmth
+    targetId: 
+    emotionalDelivery: Humble warmth
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 38d6c5f657a5cc6459186dfd7189220c, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_ROSTER_02
+    characterId: senji
+    category: RosterPreview
+    subtitleText: Age teaches what strength cannot.
+    spokenText: Age teaches what strength cannot.
+    direction: Wry wisdom
+    targetId: 
+    emotionalDelivery: Wry wisdom
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: db8fa7c0ed285794ea3c37e6dadeae3c, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_ROSTER_03
+    characterId: senji
+    category: RosterPreview
+    subtitleText: Patience, young warrior.
+    spokenText: Patience, young warrior.
+    direction: Gentle advice
+    targetId: 
+    emotionalDelivery: Gentle advice
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: e6dd2845d30e33b4d83ff01391e7ed40, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_SPRITE_01
+    characterId: senji
+    category: SpritePreview
+    subtitleText: Observe carefully.
+    spokenText: Observe carefully.
+    direction: Quiet masterly focus
+    targetId: 
+    emotionalDelivery: Quiet masterly focus
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 207146842040e6249af73d6bc22f3b81, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_SPRITE_02
+    characterId: senji
+    category: SpritePreview
+    subtitleText: Perhaps a small demonstration.
+    spokenText: Perhaps a small demonstration.
+    direction: Understated humor
+    targetId: 
+    emotionalDelivery: Understated humor
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 6fb7a4cabe46b4844b6da7d6c2992ebd, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SENJI_VICTORY_01
+    characterId: senji
+    category: MatchVictory
+    subtitleText: Well done. Almost.
+    spokenText: Well done. Almost.
+    direction: Gentle teasing
+    targetId: 
+    emotionalDelivery: Gentle teasing
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 9709227f49fc4d7ab6becc3b7b0ae1ac, type: 3}
+    priority: 80
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: SENJI_VICTORY_02
+    characterId: senji
+    category: MatchVictory
+    subtitleText: Experience is a patient teacher.
+    spokenText: Experience is a patient teacher.
+    direction: Warm wisdom
+    targetId: 
+    emotionalDelivery: Warm wisdom
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 3349f1f070af44c3880220f7f112fab9, type: 3}
+    priority: 80
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: SENJI_VICTORY_03
+    characterId: senji
+    category: MatchVictory
+    subtitleText: Ah... still got it.
+    spokenText: Ah... still got it.
+    direction: Small amused chuckle
+    targetId: 
+    emotionalDelivery: Small amused chuckle
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 2792fdebe041dc14180b5b36b2dd2471, type: 3}
+    priority: 80
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: SENJI_VICTORY_04
+    characterId: senji
+    category: MatchVictory
+    subtitleText: Now... where did I leave my tea?
+    spokenText: Now... where did I leave my tea?
+    direction: Dry humor
+    targetId: 
+    emotionalDelivery: Dry humor
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 661d45ae12bd479bbb2fd50fa81bdfd8, type: 3}
+    priority: 80
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  mixerGroup: {fileID: 0}
+  accent: {r: 0.93333334, g: 0.8784314, b: 0.7490196, a: 1}

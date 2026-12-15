@@ -1,0 +1,84 @@
+{
+  "artVersion": 5,
+  "canvas": [
+    512,
+    288
+  ],
+  "baseline": 272,
+  "frames": {
+    "Idle": 6,
+    "Walk": 6,
+    "Punch": 5,
+    "Hurt": 3,
+    "Guard": 1,
+    "KO": 3,
+    "Special": 6
+  },
+  "sourceRows": [
+    0,
+    234,
+    457,
+    675,
+    889,
+    1041,
+    1254
+  ],
+  "curation": {
+    "Idle": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "Walk": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "Punch": [
+      0,
+      1,
+      2,
+      3,
+      5
+    ],
+    "Hurt": [
+      0,
+      1,
+      2
+    ],
+    "Guard": [
+      0
+    ],
+    "KO": [
+      0,
+      1,
+      4
+    ],
+    "Special": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "fallbacks": [
+    "Kick, grab, jump attack and assist reuse the reviewed strike poses.",
+    "Ultimate uses the special sequence; bespoke ultimate keyframes are pending.",
+    "Crouch, jump, get-up and victory use existing poses; dedicated animation frames are pending."
+  ],
+  "standingPixels": 201.0,
+  "previewUv": [
+    0.275390625,
+    0.041666666666666664,
+    0.376953125,
+    0.7430555555555556
+  ]
+}

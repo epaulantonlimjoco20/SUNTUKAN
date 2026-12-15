@@ -1,0 +1,1672 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2244bb84b215b264981193d63376f307, type: 3}
+  m_Name: Draven
+  m_EditorClassIdentifier: Assembly-CSharp::Suntukan.CharacterVoiceProfile
+  identity:
+    characterId: draven
+    displayName: Draven
+    title: The Unchained
+    fightingStyle: Grapple Brawler
+    specialMove: Iron Snare
+    voiceId: SOYHLrjzK2X1ezoPC6cr
+    voiceName: Harry - Fierce Warrior
+    source: premade
+    description: Cocky, sarcastic, rebellious, reckless, loyal and protective. Young adult male, medium-low, slightly raspy; casual confidence and explosive battle delivery.
+    backstory: An escaped underground fighter who turned his captors' chains into weapons. Draven fights for independence and protects people exploited by the powerful.
+    modelId: eleven_flash_v2_5
+    deliveryStyle: Cocky, sarcastic, rebellious, reckless, loyal and protective. Young adult male, medium-low, slightly raspy; casual confidence and explosive battle delivery.
+    approvalStatus: approved
+    configuredAt: 2026-10-25
+    notes: User accepted the eight auditions and requested full production. Preserve this Voice ID.
+    accentHex: '#EF453D'
+    processing: none
+    version: 2
+    defaultVolume: 1
+    combatFrequency: 0.55
+    settings:
+      stability: 0.35
+      similarity_boost: 0.75
+      speed: 1.05
+    categoryModels:
+    - category: Selection
+      modelId: eleven_v4
+    - category: RosterPreview
+      modelId: eleven_v4
+    - category: SpritePreview
+      modelId: eleven_v4
+    - category: MatchVictory
+      modelId: eleven_v4
+    pronunciationDictionaries: []
+  dialogue:
+  - id: DRAVEN_INTRO_01
+    characterId: draven
+    category: Intro
+    subtitleText: You brought rules to a street fight?
+    spokenText: You brought rules to a street fight?
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_INTRO_02
+    characterId: draven
+    category: Intro
+    subtitleText: Hope you know what you're getting into.
+    spokenText: Hope you know what you're getting into.
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_INTRO_03
+    characterId: draven
+    category: Intro
+    subtitleText: Come on. I haven't got all day.
+    spokenText: Come on. I haven't got all day.
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_INTRO_04
+    characterId: draven
+    category: Intro
+    subtitleText: You look expensive. This'll be fun.
+    spokenText: You look expensive. This'll be fun.
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_INTRO_05
+    characterId: draven
+    category: Intro
+    subtitleText: I'll make this quick. Maybe.
+    spokenText: I'll make this quick. Maybe.
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_LIGHT_01
+    characterId: draven
+    category: LightAttack
+    subtitleText: Hah!
+    spokenText: Hah!
+    direction: 
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_LIGHT_02
+    characterId: draven
+    category: LightAttack
+    subtitleText: Tch!
+    spokenText: Tch!
+    direction: 
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_LIGHT_03
+    characterId: draven
+    category: LightAttack
+    subtitleText: Gotcha!
+    spokenText: Gotcha!
+    direction: 
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_LIGHT_04
+    characterId: draven
+    category: LightAttack
+    subtitleText: Hup!
+    spokenText: Hup!
+    direction: 
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_LIGHT_05
+    characterId: draven
+    category: LightAttack
+    subtitleText: Heh!
+    spokenText: Heh!
+    direction: 
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_LIGHT_06
+    characterId: draven
+    category: LightAttack
+    subtitleText: 
+    spokenText: 
+    direction: Short aggressive grunt.
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: DRAVEN_HEAVY_01
+    characterId: draven
+    category: HeavyAttack
+    subtitleText: EAT THIS!
+    spokenText: EAT THIS!
+    direction: 
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_HEAVY_02
+    characterId: draven
+    category: HeavyAttack
+    subtitleText: STAY DOWN!
+    spokenText: STAY DOWN!
+    direction: 
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_HEAVY_03
+    characterId: draven
+    category: HeavyAttack
+    subtitleText: HERE!
+    spokenText: HERE!
+    direction: 
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_HEAVY_04
+    characterId: draven
+    category: HeavyAttack
+    subtitleText: NOT SO TOUGH!
+    spokenText: NOT SO TOUGH!
+    direction: 
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_HEAVY_05
+    characterId: draven
+    category: HeavyAttack
+    subtitleText: 
+    spokenText: 
+    direction: Strong exertion shout.
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: DRAVEN_GRAB_01
+    characterId: draven
+    category: Grapple
+    subtitleText: COME HERE!
+    spokenText: COME HERE!
+    direction: 
+    targetId: 
+    emotionalDelivery: Grapple
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_GRAB_02
+    characterId: draven
+    category: Grapple
+    subtitleText: YOU'RE MINE!
+    spokenText: YOU'RE MINE!
+    direction: 
+    targetId: 
+    emotionalDelivery: Grapple
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_GRAB_03
+    characterId: draven
+    category: Grapple
+    subtitleText: GOT YOU!
+    spokenText: GOT YOU!
+    direction: 
+    targetId: 
+    emotionalDelivery: Grapple
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_HURT_01
+    characterId: draven
+    category: Hurt
+    subtitleText: Gah!
+    spokenText: Gah!
+    direction: 
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_HURT_02
+    characterId: draven
+    category: Hurt
+    subtitleText: Ngh!
+    spokenText: Ngh!
+    direction: 
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_HURT_03
+    characterId: draven
+    category: Hurt
+    subtitleText: Cheap shot!
+    spokenText: Cheap shot!
+    direction: 
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_HURT_04
+    characterId: draven
+    category: Hurt
+    subtitleText: 
+    spokenText: 
+    direction: Sharp pain grunt.
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: heavy
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: DRAVEN_HURT_05
+    characterId: draven
+    category: Hurt
+    subtitleText: 
+    spokenText: 
+    direction: Heavy damage groan.
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: heavy
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: DRAVEN_HURT_06
+    characterId: draven
+    category: Hurt
+    subtitleText: 
+    spokenText: 
+    direction: Exhausted grunt.
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: DRAVEN_LOW_01
+    characterId: draven
+    category: LowHealth
+    subtitleText: Heh... now I'm awake.
+    spokenText: Heh... now I'm awake.
+    direction: 
+    targetId: 
+    emotionalDelivery: LowHealth
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 55
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_LOW_02
+    characterId: draven
+    category: LowHealth
+    subtitleText: This is getting interesting.
+    spokenText: This is getting interesting.
+    direction: 
+    targetId: 
+    emotionalDelivery: LowHealth
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 55
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_LOW_03
+    characterId: draven
+    category: LowHealth
+    subtitleText: I'm not going down yet.
+    spokenText: I'm not going down yet.
+    direction: 
+    targetId: 
+    emotionalDelivery: LowHealth
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 55
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_TAUNT_01
+    characterId: draven
+    category: Taunt
+    subtitleText: That's your best? Seriously?
+    spokenText: That's your best? Seriously?
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_TAUNT_02
+    characterId: draven
+    category: Taunt
+    subtitleText: Want me to use one hand?
+    spokenText: Want me to use one hand?
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_TAUNT_03
+    characterId: draven
+    category: Taunt
+    subtitleText: Come on. Impress me.
+    spokenText: Come on. Impress me.
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_TAUNT_04
+    characterId: draven
+    category: Taunt
+    subtitleText: You call that fighting?
+    spokenText: You call that fighting?
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_TAUNT_05
+    characterId: draven
+    category: Taunt
+    subtitleText: I've taken harder hits from a door.
+    spokenText: I've taken harder hits from a door.
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_ROUND_WIN_01
+    characterId: draven
+    category: RoundVictory
+    subtitleText: Too easy.
+    spokenText: Too easy.
+    direction: 
+    targetId: 
+    emotionalDelivery: RoundVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_ROUND_WIN_02
+    characterId: draven
+    category: RoundVictory
+    subtitleText: Next!
+    spokenText: Next!
+    direction: 
+    targetId: 
+    emotionalDelivery: RoundVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_ROUND_WIN_03
+    characterId: draven
+    category: RoundVictory
+    subtitleText: Heh. That all?
+    spokenText: Heh. That all?
+    direction: 
+    targetId: 
+    emotionalDelivery: RoundVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_KO_01
+    characterId: draven
+    category: Knockout
+    subtitleText: Tch... not... finished...
+    spokenText: Tch... not... finished...
+    direction: 
+    targetId: 
+    emotionalDelivery: Knockout
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 100
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: DRAVEN_KO_02
+    characterId: draven
+    category: Knockout
+    subtitleText: No way... not like this...
+    spokenText: No way... not like this...
+    direction: 
+    targetId: 
+    emotionalDelivery: Knockout
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 100
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: DRAVEN_KO_03
+    characterId: draven
+    category: Knockout
+    subtitleText: Damn... you got me...
+    spokenText: Damn... you got me...
+    direction: 
+    targetId: 
+    emotionalDelivery: Knockout
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 100
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: DRAVEN_SPECIALACTIVATION_01
+    characterId: draven
+    category: SpecialActivation
+    subtitleText: NO MORE RUNNING!
+    spokenText: NO MORE RUNNING!
+    direction: 
+    targetId: 
+    emotionalDelivery: SpecialActivation
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 80
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_SPECIALRELEASE_01
+    characterId: draven
+    category: SpecialRelease
+    subtitleText: GOTCHA!
+    spokenText: GOTCHA!
+    direction: 
+    targetId: 
+    emotionalDelivery: SpecialRelease
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_SPECIALCONTACT_01
+    characterId: draven
+    category: SpecialContact
+    subtitleText: GET OVER HERE!
+    spokenText: GET OVER HERE!
+    direction: 
+    targetId: 
+    emotionalDelivery: SpecialContact
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_SPECIALIMPACT_01
+    characterId: draven
+    category: SpecialImpact
+    subtitleText: IRON SNARE!
+    spokenText: IRON SNARE!
+    direction: 
+    targetId: 
+    emotionalDelivery: SpecialImpact
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 85
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_SPECIALALTERNATIVE_01
+    characterId: draven
+    category: SpecialAlternative
+    subtitleText: YOU'RE NOT GOING ANYWHERE!
+    spokenText: YOU'RE NOT GOING ANYWHERE!
+    direction: 
+    targetId: 
+    emotionalDelivery: SpecialAlternative
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_TAGIN_01
+    characterId: draven
+    category: TagIn
+    subtitleText: Move over. My turn.
+    spokenText: Move over. My turn.
+    direction: 
+    targetId: 
+    emotionalDelivery: TagIn
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 55
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_TAGOUT_01
+    characterId: draven
+    category: TagOut
+    subtitleText: Don't mess this up!
+    spokenText: Don't mess this up!
+    direction: 
+    targetId: 
+    emotionalDelivery: TagOut
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 50
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_PARTNERINJURED_01
+    characterId: draven
+    category: PartnerInjured
+    subtitleText: Hey! Stay on your feet!
+    spokenText: Hey! Stay on your feet!
+    direction: 
+    targetId: 
+    emotionalDelivery: PartnerInjured
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_PARTNERKO_01
+    characterId: draven
+    category: PartnerKO
+    subtitleText: All right. Now you've made me mad.
+    spokenText: All right. Now you've made me mad.
+    direction: 
+    targetId: 
+    emotionalDelivery: PartnerKO
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_TEAMVICTORY_01
+    characterId: draven
+    category: TeamVictory
+    subtitleText: See? Told you we'd win.
+    spokenText: See? Told you we'd win.
+    direction: 
+    targetId: 
+    emotionalDelivery: TeamVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_FINALROUND_01
+    characterId: draven
+    category: FinalRound
+    subtitleText: All right. No more messing around.
+    spokenText: All right. No more messing around.
+    direction: 
+    targetId: 
+    emotionalDelivery: FinalRound
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_PARTNERCRITICAL_01
+    characterId: draven
+    category: PartnerCritical
+    subtitleText: Hang on. I'm coming.
+    spokenText: Hang on. I'm coming.
+    direction: 
+    targetId: 
+    emotionalDelivery: PartnerCritical
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_TAGCOMBOSTART_01
+    characterId: draven
+    category: TagComboStart
+    subtitleText: Let's crack this open!
+    spokenText: Let's crack this open!
+    direction: 
+    targetId: 
+    emotionalDelivery: TagComboStart
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_TAGCOMBOSUCCESS_01
+    characterId: draven
+    category: TagComboSuccess
+    subtitleText: That's how we do it!
+    spokenText: That's how we do it!
+    direction: 
+    targetId: 
+    emotionalDelivery: TagComboSuccess
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_TAGCOMBOFAIL_01
+    characterId: draven
+    category: TagComboFail
+    subtitleText: Tch. We'll get the next one.
+    spokenText: Tch. We'll get the next one.
+    direction: 
+    targetId: 
+    emotionalDelivery: TagComboFail
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_FINALSURVIVOR_01
+    characterId: draven
+    category: FinalSurvivor
+    subtitleText: Guess it's all on me.
+    spokenText: Guess it's all on me.
+    direction: 
+    targetId: 
+    emotionalDelivery: FinalSurvivor
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_TEAMDEFEAT_01
+    characterId: draven
+    category: TeamDefeat
+    subtitleText: We'll settle this next time.
+    spokenText: We'll settle this next time.
+    direction: 
+    targetId: 
+    emotionalDelivery: TeamDefeat
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_MATCHPOINT_01
+    characterId: draven
+    category: MatchPoint
+    subtitleText: One more. Make it count.
+    spokenText: One more. Make it count.
+    direction: 
+    targetId: 
+    emotionalDelivery: MatchPoint
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 60
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_MIRROR_01
+    characterId: draven
+    category: Mirror
+    subtitleText: Heh. Didn't know I was this popular.
+    spokenText: Heh. Didn't know I was this popular.
+    direction: 
+    targetId: 
+    emotionalDelivery: Mirror
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_ASSIST_01
+    characterId: draven
+    category: Assist
+    subtitleText: I've got your back!
+    spokenText: I've got your back!
+    direction: 
+    targetId: 
+    emotionalDelivery: Assist
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_BLOCK_01
+    characterId: draven
+    category: Block
+    subtitleText: Nice try.
+    spokenText: Nice try.
+    direction: 
+    targetId: 
+    emotionalDelivery: Block
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_DODGE_01
+    characterId: draven
+    category: Dodge
+    subtitleText: Missed.
+    spokenText: Missed.
+    direction: 
+    targetId: 
+    emotionalDelivery: Dodge
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_COUNTER_01
+    characterId: draven
+    category: Counter
+    subtitleText: Wide open!
+    spokenText: Wide open!
+    direction: 
+    targetId: 
+    emotionalDelivery: Counter
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_ULTIMATEACTIVATION_01
+    characterId: draven
+    category: UltimateActivation
+    subtitleText: I'll break every chain!
+    spokenText: I'll break every chain!
+    direction: 
+    targetId: 
+    emotionalDelivery: UltimateActivation
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 95
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_RIVAL_AEGIS_01
+    characterId: draven
+    category: Rival
+    subtitleText: So, you're another knight who thinks rules make him better than everyone?
+    spokenText: So, you're another knight who thinks rules make him better than everyone?
+    direction: 
+    targetId: aegis
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: DRAVEN_RIVAL_AEGIS_03
+    characterId: draven
+    category: Rival
+    subtitleText: Heh. Maybe you're not so bad after all.
+    spokenText: Heh. Maybe you're not so bad after all.
+    direction: 
+    targetId: aegis
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: DRAVEN_RIVAL_SHINRA_01
+    characterId: draven
+    category: Rival
+    subtitleText: You ever gonna say something, or should I punch the words outta you?
+    spokenText: You ever gonna say something, or should I punch the words outta you?
+    direction: 
+    targetId: shinra
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: DRAVEN_RIVAL_SHINRA_03
+    characterId: draven
+    category: Rival
+    subtitleText: Yeah, I get that a lot.
+    spokenText: Yeah, I get that a lot.
+    direction: 
+    targetId: shinra
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: DRAVEN_RIVAL_TITAN_01
+    characterId: draven
+    category: Rival
+    subtitleText: Big guy. You ever lose an arm-wrestle?
+    spokenText: Big guy. You ever lose an arm-wrestle?
+    direction: 
+    targetId: titan
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: DRAVEN_RIVAL_TITAN_03
+    characterId: draven
+    category: Rival
+    subtitleText: Hope you brought a sturdy table.
+    spokenText: Hope you brought a sturdy table.
+    direction: 
+    targetId: titan
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: DRAVEN_RIVAL_JADE_01
+    characterId: draven
+    category: Rival
+    subtitleText: Fast feet. Let's see those hands.
+    spokenText: Fast feet. Let's see those hands.
+    direction: 
+    targetId: jade
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: DRAVEN_RIVAL_JADE_03
+    characterId: draven
+    category: Rival
+    subtitleText: Heh. I like a challenge.
+    spokenText: Heh. I like a challenge.
+    direction: 
+    targetId: jade
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: DRAVEN_TEAMINTRO_SHINRA_01
+    characterId: draven
+    category: TeamIntro
+    subtitleText: Try not to disappear on me!
+    spokenText: Try not to disappear on me!
+    direction: 
+    targetId: shinra
+    emotionalDelivery: TeamIntro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: DRAVEN_TEAMINTRO_SENJI_01
+    characterId: draven
+    category: TeamIntro
+    subtitleText: You sure you can keep up, gramps?
+    spokenText: You sure you can keep up, gramps?
+    direction: 
+    targetId: senji
+    emotionalDelivery: TeamIntro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: DRAVEN_RIVALVICTORY_01
+    characterId: draven
+    category: RivalVictory
+    subtitleText: Heh. Still standing. Remember that.
+    spokenText: Heh. Still standing. Remember that.
+    direction: 
+    targetId: aegis
+    emotionalDelivery: RivalVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_RIVALVICTORY_02
+    characterId: draven
+    category: RivalVictory
+    subtitleText: Heh. Still standing. Remember that.
+    spokenText: Heh. Still standing. Remember that.
+    direction: 
+    targetId: shinra
+    emotionalDelivery: RivalVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_RIVALVICTORY_03
+    characterId: draven
+    category: RivalVictory
+    subtitleText: Heh. Still standing. Remember that.
+    spokenText: Heh. Still standing. Remember that.
+    direction: 
+    targetId: titan
+    emotionalDelivery: RivalVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_RIVALVICTORY_04
+    characterId: draven
+    category: RivalVictory
+    subtitleText: Heh. Still standing. Remember that.
+    spokenText: Heh. Still standing. Remember that.
+    direction: 
+    targetId: jade
+    emotionalDelivery: RivalVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_SELECT_01
+    characterId: draven
+    category: Selection
+    subtitleText: Heh. Let's have some fun.
+    spokenText: Heh. Let's have some fun.
+    direction: Amused, confident, mischievous
+    targetId: 
+    emotionalDelivery: Amused, confident, mischievous
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: af2df394ab9b3e247bd4f40b7b70bcfd, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_SELECT_02
+    characterId: draven
+    category: Selection
+    subtitleText: Hope you're ready.
+    spokenText: Hope you're ready.
+    direction: Playfully threatening
+    targetId: 
+    emotionalDelivery: Playfully threatening
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 13c88307e98555648a3212c3a239dd16, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_SELECT_03
+    characterId: draven
+    category: Selection
+    subtitleText: Now we're talking.
+    spokenText: Now we're talking.
+    direction: Excited and cocky
+    targetId: 
+    emotionalDelivery: Excited and cocky
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: c3ad15fc439c7584391f2d52d87bf92f, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_SELECT_04
+    characterId: draven
+    category: Selection
+    subtitleText: All right. My turn.
+    spokenText: All right. My turn.
+    direction: Casual and eager
+    targetId: 
+    emotionalDelivery: Casual and eager
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 4e9342d7242591b4b88e5ee67b1a38c8, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_ROSTER_01
+    characterId: draven
+    category: RosterPreview
+    subtitleText: Name's Draven. Try to keep up.
+    spokenText: Name's Draven. Try to keep up.
+    direction: Confident smirk
+    targetId: 
+    emotionalDelivery: Confident smirk
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 3a1b2eb6eaf1f334d85f6546c1732a96, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_ROSTER_02
+    characterId: draven
+    category: RosterPreview
+    subtitleText: Rules? Yeah, never been a fan.
+    spokenText: Rules? Yeah, never been a fan.
+    direction: Sarcastic and dismissive
+    targetId: 
+    emotionalDelivery: Sarcastic and dismissive
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 03ec968e47bb7f44fbefeed5919d2de7, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_ROSTER_03
+    characterId: draven
+    category: RosterPreview
+    subtitleText: These chains? Trust me, you don't wanna find out.
+    spokenText: These chains? Trust me, you don't wanna find out.
+    direction: Teasing threat
+    targetId: 
+    emotionalDelivery: Teasing threat
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 752f8c2ac0e1b09499e886f94090a4fe, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_SPRITE_01
+    characterId: draven
+    category: SpritePreview
+    subtitleText: Wanna see what I can do?
+    spokenText: Wanna see what I can do?
+    direction: Playful challenge
+    targetId: 
+    emotionalDelivery: Playful challenge
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: e9bd08a1c940e2842a5b641f15c35c8b, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_SPRITE_02
+    characterId: draven
+    category: SpritePreview
+    subtitleText: Heh. Watch closely.
+    spokenText: Heh. Watch closely.
+    direction: Cocky amusement
+    targetId: 
+    emotionalDelivery: Cocky amusement
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 655b015aa569b954480816ced341407a, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: DRAVEN_VICTORY_01
+    characterId: draven
+    category: MatchVictory
+    subtitleText: Too easy. Who's next?
+    spokenText: Too easy. Who's next?
+    direction: Amused arrogance
+    targetId: 
+    emotionalDelivery: Amused arrogance
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 923152943ada48942a4b9743635227df, type: 3}
+    priority: 80
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: DRAVEN_VICTORY_02
+    characterId: draven
+    category: MatchVictory
+    subtitleText: Guess you should've stayed home.
+    spokenText: Guess you should've stayed home.
+    direction: Dry sarcasm
+    targetId: 
+    emotionalDelivery: Dry sarcasm
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 61f911e178589d9409e2721120b94894, type: 3}
+    priority: 80
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: DRAVEN_VICTORY_03
+    characterId: draven
+    category: MatchVictory
+    subtitleText: Heh. Told you I'd win.
+    spokenText: Heh. Told you I'd win.
+    direction: Self-satisfied chuckle
+    targetId: 
+    emotionalDelivery: Self-satisfied chuckle
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: a9e95088e8cce2c4fbe4c85aae90ddd1, type: 3}
+    priority: 80
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: DRAVEN_VICTORY_04
+    characterId: draven
+    category: MatchVictory
+    subtitleText: Not bad. Still wasn't enough.
+    spokenText: Not bad. Still wasn't enough.
+    direction: Respectful but mocking
+    targetId: 
+    emotionalDelivery: Respectful but mocking
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 679fdbff21aab534c8c3cd3dbd8a8a3f, type: 3}
+    priority: 80
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  mixerGroup: {fileID: 0}
+  accent: {r: 0.9372549, g: 0.27058825, b: 0.23921569, a: 1}

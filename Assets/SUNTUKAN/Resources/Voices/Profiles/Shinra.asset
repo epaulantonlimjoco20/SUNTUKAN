@@ -1,0 +1,1582 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2244bb84b215b264981193d63376f307, type: 3}
+  m_Name: Shinra
+  m_EditorClassIdentifier: Assembly-CSharp::Suntukan.CharacterVoiceProfile
+  identity:
+    characterId: shinra
+    displayName: Shinra
+    title: The Phantom
+    fightingStyle: Phantom Assassin
+    specialMove: Shadow Step
+    voiceId: iP95p4xoKVk53GoZ742B
+    voiceName: Chris - Charming, Down-to-Earth
+    source: premade
+    description: Quiet, calculating and disciplined. Low restrained male voice with breath and precise pronunciation; dangerous through calm rather than anger.
+    backstory: A former assassin who discovered his order was manipulating him. Shinra abandoned his masters and searches for the truth from the shadows.
+    modelId: eleven_flash_v2_5
+    deliveryStyle: Quiet, calculating and disciplined. Low restrained male voice with breath and precise pronunciation; dangerous through calm rather than anger.
+    approvalStatus: approved
+    configuredAt: 2026-10-25
+    notes: User waived additional approval after V20 auditions; accepted technically validated audition SHINRA_ROSTER_02.
+    accentHex: '#528EF0'
+    processing: none
+    version: 2
+    defaultVolume: 1
+    combatFrequency: 0.28
+    settings:
+      stability: 0.72
+      similarity_boost: 0.75
+      speed: 0.95
+    categoryModels:
+    - category: Selection
+      modelId: eleven_v4
+    - category: RosterPreview
+      modelId: eleven_v4
+    - category: SpritePreview
+      modelId: eleven_v4
+    - category: MatchVictory
+      modelId: eleven_v4
+    pronunciationDictionaries: []
+  dialogue:
+  - id: SHINRA_INTRO_01
+    characterId: shinra
+    category: Intro
+    subtitleText: You should have stayed hidden.
+    spokenText: You should have stayed hidden.
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_INTRO_02
+    characterId: shinra
+    category: Intro
+    subtitleText: This ends quickly.
+    spokenText: This ends quickly.
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_INTRO_03
+    characterId: shinra
+    category: Intro
+    subtitleText: Your footsteps betray you.
+    spokenText: Your footsteps betray you.
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_INTRO_04
+    characterId: shinra
+    category: Intro
+    subtitleText: You cannot strike what you cannot find.
+    spokenText: You cannot strike what you cannot find.
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_INTRO_05
+    characterId: shinra
+    category: Intro
+    subtitleText: I already know your next move.
+    spokenText: I already know your next move.
+    direction: 
+    targetId: 
+    emotionalDelivery: Intro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_LIGHT_01
+    characterId: shinra
+    category: LightAttack
+    subtitleText: Tch.
+    spokenText: Tch.
+    direction: 
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_LIGHT_02
+    characterId: shinra
+    category: LightAttack
+    subtitleText: Hmph.
+    spokenText: Hmph.
+    direction: 
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_LIGHT_03
+    characterId: shinra
+    category: LightAttack
+    subtitleText: 
+    spokenText: 
+    direction: Short sharp breath.
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: SHINRA_LIGHT_04
+    characterId: shinra
+    category: LightAttack
+    subtitleText: 
+    spokenText: 
+    direction: Restrained attack grunt.
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: SHINRA_LIGHT_05
+    characterId: shinra
+    category: LightAttack
+    subtitleText: There.
+    spokenText: There.
+    direction: 
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_LIGHT_06
+    characterId: shinra
+    category: LightAttack
+    subtitleText: Hah.
+    spokenText: Hah.
+    direction: 
+    targetId: 
+    emotionalDelivery: LightAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 10
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_HEAVY_01
+    characterId: shinra
+    category: HeavyAttack
+    subtitleText: Too slow.
+    spokenText: Too slow.
+    direction: 
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_HEAVY_02
+    characterId: shinra
+    category: HeavyAttack
+    subtitleText: Predictable.
+    spokenText: Predictable.
+    direction: 
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_HEAVY_03
+    characterId: shinra
+    category: HeavyAttack
+    subtitleText: Fall.
+    spokenText: Fall.
+    direction: 
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_HEAVY_04
+    characterId: shinra
+    category: HeavyAttack
+    subtitleText: Enough.
+    spokenText: Enough.
+    direction: 
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_HEAVY_05
+    characterId: shinra
+    category: HeavyAttack
+    subtitleText: 
+    spokenText: 
+    direction: Brief forceful grunt.
+    targetId: 
+    emotionalDelivery: HeavyAttack
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 35
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: SHINRA_HURT_01
+    characterId: shinra
+    category: Hurt
+    subtitleText: Ngh...
+    spokenText: Ngh...
+    direction: 
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_HURT_02
+    characterId: shinra
+    category: Hurt
+    subtitleText: Hmph.
+    spokenText: Hmph.
+    direction: 
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_HURT_03
+    characterId: shinra
+    category: Hurt
+    subtitleText: Interesting.
+    spokenText: Interesting.
+    direction: 
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_HURT_04
+    characterId: shinra
+    category: Hurt
+    subtitleText: 
+    spokenText: 
+    direction: Short controlled pain grunt.
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: heavy
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: SHINRA_HURT_05
+    characterId: shinra
+    category: Hurt
+    subtitleText: 
+    spokenText: 
+    direction: Heavy damage grunt.
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: heavy
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 1
+  - id: SHINRA_HURT_06
+    characterId: shinra
+    category: Hurt
+    subtitleText: A mistake...
+    spokenText: A mistake...
+    direction: 
+    targetId: 
+    emotionalDelivery: Hurt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 25
+    cooldown: 1.5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_LOW_01
+    characterId: shinra
+    category: LowHealth
+    subtitleText: An unexpected variable.
+    spokenText: An unexpected variable.
+    direction: 
+    targetId: 
+    emotionalDelivery: LowHealth
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 55
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_LOW_02
+    characterId: shinra
+    category: LowHealth
+    subtitleText: I've underestimated you.
+    spokenText: I've underestimated you.
+    direction: 
+    targetId: 
+    emotionalDelivery: LowHealth
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 55
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_LOW_03
+    characterId: shinra
+    category: LowHealth
+    subtitleText: No more mistakes.
+    spokenText: No more mistakes.
+    direction: 
+    targetId: 
+    emotionalDelivery: LowHealth
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 55
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_TAUNT_01
+    characterId: shinra
+    category: Taunt
+    subtitleText: Still searching?
+    spokenText: Still searching?
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_TAUNT_02
+    characterId: shinra
+    category: Taunt
+    subtitleText: You're fighting a shadow.
+    spokenText: You're fighting a shadow.
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_TAUNT_03
+    characterId: shinra
+    category: Taunt
+    subtitleText: Too many openings.
+    spokenText: Too many openings.
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_TAUNT_04
+    characterId: shinra
+    category: Taunt
+    subtitleText: Your movements are obvious.
+    spokenText: Your movements are obvious.
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_TAUNT_05
+    characterId: shinra
+    category: Taunt
+    subtitleText: Focus.
+    spokenText: Focus.
+    direction: 
+    targetId: 
+    emotionalDelivery: Taunt
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_ROUND_WIN_01
+    characterId: shinra
+    category: RoundVictory
+    subtitleText: As expected.
+    spokenText: As expected.
+    direction: 
+    targetId: 
+    emotionalDelivery: RoundVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_ROUND_WIN_02
+    characterId: shinra
+    category: RoundVictory
+    subtitleText: Insufficient.
+    spokenText: Insufficient.
+    direction: 
+    targetId: 
+    emotionalDelivery: RoundVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_ROUND_WIN_03
+    characterId: shinra
+    category: RoundVictory
+    subtitleText: Finished.
+    spokenText: Finished.
+    direction: 
+    targetId: 
+    emotionalDelivery: RoundVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_KO_01
+    characterId: shinra
+    category: Knockout
+    subtitleText: Impossible... I miscalculated...
+    spokenText: Impossible... I miscalculated...
+    direction: 
+    targetId: 
+    emotionalDelivery: Knockout
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 100
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: SHINRA_KO_02
+    characterId: shinra
+    category: Knockout
+    subtitleText: So... this is defeat...
+    spokenText: So... this is defeat...
+    direction: 
+    targetId: 
+    emotionalDelivery: Knockout
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 100
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: SHINRA_KO_03
+    characterId: shinra
+    category: Knockout
+    subtitleText: The shadows... failed me...
+    spokenText: The shadows... failed me...
+    direction: 
+    targetId: 
+    emotionalDelivery: Knockout
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 100
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: SHINRA_SPECIALACTIVATION_01
+    characterId: shinra
+    category: SpecialActivation
+    subtitleText: Disappear.
+    spokenText: Disappear.
+    direction: 
+    targetId: 
+    emotionalDelivery: SpecialActivation
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 80
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_SPECIALRELEASE_01
+    characterId: shinra
+    category: SpecialRelease
+    subtitleText: Too slow.
+    spokenText: Too slow.
+    direction: 
+    targetId: 
+    emotionalDelivery: SpecialRelease
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_SPECIALCONTACT_01
+    characterId: shinra
+    category: SpecialContact
+    subtitleText: Behind you.
+    spokenText: Behind you.
+    direction: 
+    targetId: 
+    emotionalDelivery: SpecialContact
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_SPECIALIMPACT_01
+    characterId: shinra
+    category: SpecialImpact
+    subtitleText: SHADOW STEP.
+    spokenText: SHADOW STEP.
+    direction: 
+    targetId: 
+    emotionalDelivery: SpecialImpact
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 85
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_SPECIALALTERNATIVE_01
+    characterId: shinra
+    category: SpecialAlternative
+    subtitleText: You never saw me.
+    spokenText: You never saw me.
+    direction: 
+    targetId: 
+    emotionalDelivery: SpecialAlternative
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_TAGIN_01
+    characterId: shinra
+    category: TagIn
+    subtitleText: I'll handle this.
+    spokenText: I'll handle this.
+    direction: 
+    targetId: 
+    emotionalDelivery: TagIn
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 55
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_TAGOUT_01
+    characterId: shinra
+    category: TagOut
+    subtitleText: Your opening. Take it.
+    spokenText: Your opening. Take it.
+    direction: 
+    targetId: 
+    emotionalDelivery: TagOut
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 50
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_PARTNERINJURED_01
+    characterId: shinra
+    category: PartnerInjured
+    subtitleText: Maintain your focus.
+    spokenText: Maintain your focus.
+    direction: 
+    targetId: 
+    emotionalDelivery: PartnerInjured
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_PARTNERKO_01
+    characterId: shinra
+    category: PartnerKO
+    subtitleText: Their sacrifice won't be wasted.
+    spokenText: Their sacrifice won't be wasted.
+    direction: 
+    targetId: 
+    emotionalDelivery: PartnerKO
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_TEAMVICTORY_01
+    characterId: shinra
+    category: TeamVictory
+    subtitleText: Efficient.
+    spokenText: Efficient.
+    direction: 
+    targetId: 
+    emotionalDelivery: TeamVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_FINALROUND_01
+    characterId: shinra
+    category: FinalRound
+    subtitleText: No more illusions.
+    spokenText: No more illusions.
+    direction: 
+    targetId: 
+    emotionalDelivery: FinalRound
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_PARTNERCRITICAL_01
+    characterId: shinra
+    category: PartnerCritical
+    subtitleText: Conserve your strength.
+    spokenText: Conserve your strength.
+    direction: 
+    targetId: 
+    emotionalDelivery: PartnerCritical
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_TAGCOMBOSTART_01
+    characterId: shinra
+    category: TagComboStart
+    subtitleText: Now. Follow through.
+    spokenText: Now. Follow through.
+    direction: 
+    targetId: 
+    emotionalDelivery: TagComboStart
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_TAGCOMBOSUCCESS_01
+    characterId: shinra
+    category: TagComboSuccess
+    subtitleText: Precisely.
+    spokenText: Precisely.
+    direction: 
+    targetId: 
+    emotionalDelivery: TagComboSuccess
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_TAGCOMBOFAIL_01
+    characterId: shinra
+    category: TagComboFail
+    subtitleText: Adjust your timing.
+    spokenText: Adjust your timing.
+    direction: 
+    targetId: 
+    emotionalDelivery: TagComboFail
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_FINALSURVIVOR_01
+    characterId: shinra
+    category: FinalSurvivor
+    subtitleText: One remaining. Enough.
+    spokenText: One remaining. Enough.
+    direction: 
+    targetId: 
+    emotionalDelivery: FinalSurvivor
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_TEAMDEFEAT_01
+    characterId: shinra
+    category: TeamDefeat
+    subtitleText: Our approach was flawed.
+    spokenText: Our approach was flawed.
+    direction: 
+    targetId: 
+    emotionalDelivery: TeamDefeat
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 65
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_MATCHPOINT_01
+    characterId: shinra
+    category: MatchPoint
+    subtitleText: One decisive strike.
+    spokenText: One decisive strike.
+    direction: 
+    targetId: 
+    emotionalDelivery: MatchPoint
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 60
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_MIRROR_01
+    characterId: shinra
+    category: Mirror
+    subtitleText: An imitation.
+    spokenText: An imitation.
+    direction: 
+    targetId: 
+    emotionalDelivery: Mirror
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_ASSIST_01
+    characterId: shinra
+    category: Assist
+    subtitleText: An opening. Use it.
+    spokenText: An opening. Use it.
+    direction: 
+    targetId: 
+    emotionalDelivery: Assist
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_GRAB_01
+    characterId: shinra
+    category: Grapple
+    subtitleText: Caught.
+    spokenText: Caught.
+    direction: 
+    targetId: 
+    emotionalDelivery: Grapple
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_BLOCK_01
+    characterId: shinra
+    category: Block
+    subtitleText: Denied.
+    spokenText: Denied.
+    direction: 
+    targetId: 
+    emotionalDelivery: Block
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_DODGE_01
+    characterId: shinra
+    category: Dodge
+    subtitleText: An opening.
+    spokenText: An opening.
+    direction: 
+    targetId: 
+    emotionalDelivery: Dodge
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_COUNTER_01
+    characterId: shinra
+    category: Counter
+    subtitleText: Predictable.
+    spokenText: Predictable.
+    direction: 
+    targetId: 
+    emotionalDelivery: Counter
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 45
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_ULTIMATEACTIVATION_01
+    characterId: shinra
+    category: UltimateActivation
+    subtitleText: Nowhere left to hide.
+    spokenText: Nowhere left to hide.
+    direction: 
+    targetId: 
+    emotionalDelivery: UltimateActivation
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 95
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_RIVAL_FROST_02
+    characterId: shinra
+    category: Rival
+    subtitleText: And you're too easy to read.
+    spokenText: And you're too easy to read.
+    direction: 
+    targetId: frost
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: SHINRA_RIVAL_DRAVEN_02
+    characterId: shinra
+    category: Rival
+    subtitleText: You talk too much.
+    spokenText: You talk too much.
+    direction: 
+    targetId: draven
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: SHINRA_RIVAL_SENJI_01
+    characterId: shinra
+    category: Rival
+    subtitleText: You noticed my approach.
+    spokenText: You noticed my approach.
+    direction: 
+    targetId: senji
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: SHINRA_RIVAL_SENJI_03
+    characterId: shinra
+    category: Rival
+    subtitleText: Then I must improve.
+    spokenText: Then I must improve.
+    direction: 
+    targetId: senji
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: SHINRA_RIVAL_JADE_02
+    characterId: shinra
+    category: Rival
+    subtitleText: This is not a race.
+    spokenText: This is not a race.
+    direction: 
+    targetId: jade
+    emotionalDelivery: Rival
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: SHINRA_TEAMINTRO_DRAVEN_02
+    characterId: shinra
+    category: TeamIntro
+    subtitleText: Try not to get caught.
+    spokenText: Try not to get caught.
+    direction: 
+    targetId: draven
+    emotionalDelivery: TeamIntro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: SHINRA_TEAMINTRO_FROST_01
+    characterId: shinra
+    category: TeamIntro
+    subtitleText: No unnecessary movements.
+    spokenText: No unnecessary movements.
+    direction: 
+    targetId: frost
+    emotionalDelivery: TeamIntro
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 70
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: SHINRA_RIVALVICTORY_01
+    characterId: shinra
+    category: RivalVictory
+    subtitleText: Your opening was all I needed.
+    spokenText: Your opening was all I needed.
+    direction: 
+    targetId: frost
+    emotionalDelivery: RivalVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_RIVALVICTORY_02
+    characterId: shinra
+    category: RivalVictory
+    subtitleText: Your opening was all I needed.
+    spokenText: Your opening was all I needed.
+    direction: 
+    targetId: draven
+    emotionalDelivery: RivalVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_RIVALVICTORY_03
+    characterId: shinra
+    category: RivalVictory
+    subtitleText: Your opening was all I needed.
+    spokenText: Your opening was all I needed.
+    direction: 
+    targetId: senji
+    emotionalDelivery: RivalVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_RIVALVICTORY_04
+    characterId: shinra
+    category: RivalVictory
+    subtitleText: Your opening was all I needed.
+    spokenText: Your opening was all I needed.
+    direction: 
+    targetId: jade
+    emotionalDelivery: RivalVictory
+    recordingStatus: retired
+    intensity: any
+    clip: {fileID: 0}
+    priority: 75
+    cooldown: 5
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_SELECT_01
+    characterId: shinra
+    category: Selection
+    subtitleText: The shadows call.
+    spokenText: The shadows call.
+    direction: Low, quiet, ominous
+    targetId: 
+    emotionalDelivery: Low, quiet, ominous
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 5c82628a2c9849a47adec97734eab7c9, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_SELECT_02
+    characterId: shinra
+    category: Selection
+    subtitleText: Your fate is sealed.
+    spokenText: Your fate is sealed.
+    direction: Calm threat
+    targetId: 
+    emotionalDelivery: Calm threat
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 60ed4047fe2f7f04b80f924ea657ef86, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_SELECT_03
+    characterId: shinra
+    category: Selection
+    subtitleText: Silence... is my weapon.
+    spokenText: Silence... is my weapon.
+    direction: Whispered beginning, controlled ending
+    targetId: 
+    emotionalDelivery: Whispered beginning, controlled ending
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 232538c2eb1cb5f4c9e065589a5e1717, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_SELECT_04
+    characterId: shinra
+    category: Selection
+    subtitleText: One strike is enough.
+    spokenText: One strike is enough.
+    direction: Sharp confidence
+    targetId: 
+    emotionalDelivery: Sharp confidence
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 89ae474e75bc42043b705fe9e9f8d6f0, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_ROSTER_01
+    characterId: shinra
+    category: RosterPreview
+    subtitleText: You will never see me coming.
+    spokenText: You will never see me coming.
+    direction: Quiet menace
+    targetId: 
+    emotionalDelivery: Quiet menace
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 08c77a2232aaba7499f13d284683dfdf, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_ROSTER_02
+    characterId: shinra
+    category: RosterPreview
+    subtitleText: A true shinobi leaves no trace.
+    spokenText: A true shinobi leaves no trace.
+    direction: Disciplined seriousness
+    targetId: 
+    emotionalDelivery: Disciplined seriousness
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: eee2a826259151e48a6ffe71d19b8417, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_ROSTER_03
+    characterId: shinra
+    category: RosterPreview
+    subtitleText: By the time you sense my presence... it is already over.
+    spokenText: By the time you sense my presence... it is already over.
+    direction: Whispered threat and measured pause
+    targetId: 
+    emotionalDelivery: Whispered threat and measured pause
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 0c576c34d7f2b9b4a8ce888ffdedaf76, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_SPRITE_01
+    characterId: shinra
+    category: SpritePreview
+    subtitleText: Observe... if you can.
+    spokenText: Observe... if you can.
+    direction: Dry mystery
+    targetId: 
+    emotionalDelivery: Dry mystery
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 72060073a990d414d996eb56fe1b74fc, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_SPRITE_02
+    characterId: shinra
+    category: SpritePreview
+    subtitleText: Watch the shadows.
+    spokenText: Watch the shadows.
+    direction: Low warning
+    targetId: 
+    emotionalDelivery: Low warning
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 10607451c79e2a745aaae17aab337509, type: 3}
+    priority: 60
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 1
+    nonverbal: 0
+  - id: SHINRA_VICTORY_01
+    characterId: shinra
+    category: MatchVictory
+    subtitleText: Your eyes were too slow.
+    spokenText: Your eyes were too slow.
+    direction: Quiet dismissal
+    targetId: 
+    emotionalDelivery: Quiet dismissal
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 2705572a2ec4a3140b84d8148e30b18c, type: 3}
+    priority: 80
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: SHINRA_VICTORY_02
+    characterId: shinra
+    category: MatchVictory
+    subtitleText: Another shadow fades.
+    spokenText: Another shadow fades.
+    direction: Calm and poetic
+    targetId: 
+    emotionalDelivery: Calm and poetic
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 62e2bfc3dc3aed343a14fa976189e63f, type: 3}
+    priority: 80
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: SHINRA_VICTORY_03
+    characterId: shinra
+    category: MatchVictory
+    subtitleText: You never stood a chance.
+    spokenText: You never stood a chance.
+    direction: Cold confidence
+    targetId: 
+    emotionalDelivery: Cold confidence
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: 410e3e4ff342bd84bbdae5f0907cee16, type: 3}
+    priority: 80
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  - id: SHINRA_VICTORY_04
+    characterId: shinra
+    category: MatchVictory
+    subtitleText: Victory requires no words.
+    spokenText: Victory requires no words.
+    direction: Barely above a whisper
+    targetId: 
+    emotionalDelivery: Barely above a whisper
+    recordingStatus: ready
+    intensity: any
+    clip: {fileID: 8300000, guid: f480e9fcd89d5cd40963df35f0ef4594, type: 3}
+    priority: 80
+    cooldown: 0
+    weight: 1
+    minDelay: 0
+    durationOverride: 0
+    interruptible: 0
+    nonverbal: 0
+  mixerGroup: {fileID: 0}
+  accent: {r: 0.32156864, g: 0.5568628, b: 0.9411765, a: 1}

@@ -1,0 +1,762 @@
+{
+  "version": 20,
+  "initialBudget": 8000,
+  "outputFormat": "mp3_44100_128",
+  "profiles": [
+    {
+      "characterId": "draven",
+      "displayName": "Draven",
+      "title": "The Unchained",
+      "fightingStyle": "Grapple Brawler",
+      "specialMove": "Iron Snare",
+      "voiceId": "SOYHLrjzK2X1ezoPC6cr",
+      "voiceName": "Harry - Fierce Warrior",
+      "source": "premade",
+      "description": "Cocky, sarcastic, rebellious, reckless, loyal and protective. Young adult male, medium-low, slightly raspy; casual confidence and explosive battle delivery.",
+      "backstory": "An escaped underground fighter who turned his captors' chains into weapons. Draven fights for independence and protects people exploited by the powerful.",
+      "modelId": "eleven_flash_v2_5",
+      "categoryModels": [
+        {
+          "category": "Selection",
+          "modelId": "eleven_v4"
+        },
+        {
+          "category": "RosterPreview",
+          "modelId": "eleven_v4"
+        },
+        {
+          "category": "SpritePreview",
+          "modelId": "eleven_v4"
+        },
+        {
+          "category": "MatchVictory",
+          "modelId": "eleven_v4"
+        }
+      ],
+      "settings": {
+        "stability": 0.35,
+        "similarity_boost": 0.75,
+        "speed": 1.05
+      },
+      "deliveryStyle": "Cocky, sarcastic, rebellious, reckless, loyal and protective. Young adult male, medium-low, slightly raspy; casual confidence and explosive battle delivery.",
+      "pronunciationDictionaries": [],
+      "approvalStatus": "approved",
+      "version": 2,
+      "configuredAt": "2026-10-25",
+      "notes": "User accepted the eight auditions and requested full production. Preserve this Voice ID.",
+      "defaultVolume": 1.0,
+      "accentHex": "#EF453D",
+      "combatFrequency": 0.55,
+      "processing": "none",
+      "categorySettings": [
+        {
+          "category": "HeavyAttack",
+          "settings": {
+            "stability": 0.3
+          }
+        },
+        {
+          "category": "Grapple",
+          "settings": {
+            "stability": 0.3
+          }
+        },
+        {
+          "category": "SpecialActivation",
+          "settings": {
+            "stability": 0.3
+          }
+        },
+        {
+          "category": "SpecialImpact",
+          "settings": {
+            "stability": 0.3
+          }
+        },
+        {
+          "category": "UltimateActivation",
+          "settings": {
+            "stability": 0.3
+          }
+        },
+        {
+          "category": "Hurt",
+          "settings": {
+            "speed": 0.987
+          }
+        },
+        {
+          "category": "LowHealth",
+          "settings": {
+            "speed": 0.987
+          }
+        },
+        {
+          "category": "Knockout",
+          "settings": {
+            "speed": 0.987
+          }
+        }
+      ]
+    },
+    {
+      "characterId": "shinra",
+      "displayName": "Shinra",
+      "title": "The Phantom",
+      "fightingStyle": "Phantom Assassin",
+      "specialMove": "Shadow Step",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceName": "Chris - Charming, Down-to-Earth",
+      "source": "premade",
+      "description": "Quiet, calculating and disciplined. Low restrained male voice with breath and precise pronunciation; dangerous through calm rather than anger.",
+      "backstory": "A former assassin who discovered his order was manipulating him. Shinra abandoned his masters and searches for the truth from the shadows.",
+      "modelId": "eleven_flash_v2_5",
+      "categoryModels": [
+        {
+          "category": "Selection",
+          "modelId": "eleven_v4"
+        },
+        {
+          "category": "RosterPreview",
+          "modelId": "eleven_v4"
+        },
+        {
+          "category": "SpritePreview",
+          "modelId": "eleven_v4"
+        },
+        {
+          "category": "MatchVictory",
+          "modelId": "eleven_v4"
+        }
+      ],
+      "settings": {
+        "stability": 0.72,
+        "similarity_boost": 0.75,
+        "speed": 0.95
+      },
+      "deliveryStyle": "Quiet, calculating and disciplined. Low restrained male voice with breath and precise pronunciation; dangerous through calm rather than anger.",
+      "pronunciationDictionaries": [],
+      "approvalStatus": "approved",
+      "version": 2,
+      "configuredAt": "2026-10-25",
+      "notes": "User waived additional approval after V20 auditions; accepted technically validated audition SHINRA_ROSTER_02.",
+      "defaultVolume": 1.0,
+      "accentHex": "#528EF0",
+      "combatFrequency": 0.28,
+      "processing": "none",
+      "categorySettings": [
+        {
+          "category": "HeavyAttack",
+          "settings": {
+            "stability": 0.55
+          }
+        },
+        {
+          "category": "Grapple",
+          "settings": {
+            "stability": 0.55
+          }
+        },
+        {
+          "category": "SpecialActivation",
+          "settings": {
+            "stability": 0.55
+          }
+        },
+        {
+          "category": "SpecialImpact",
+          "settings": {
+            "stability": 0.55
+          }
+        },
+        {
+          "category": "UltimateActivation",
+          "settings": {
+            "stability": 0.55
+          }
+        },
+        {
+          "category": "Hurt",
+          "settings": {
+            "speed": 0.893
+          }
+        },
+        {
+          "category": "LowHealth",
+          "settings": {
+            "speed": 0.893
+          }
+        },
+        {
+          "category": "Knockout",
+          "settings": {
+            "speed": 0.893
+          }
+        }
+      ],
+      "previousVoiceId": "N2lVS1w4EtoT3dr4eOWO"
+    },
+    {
+      "characterId": "aegis",
+      "displayName": "Aegis",
+      "title": "The Last Oath",
+      "fightingStyle": "Paladin Knight",
+      "specialMove": "Divine Strike",
+      "voiceId": "pNInz6obpgDQGcFmaJgB",
+      "voiceName": "Adam - Dominant, Firm",
+      "source": "premade",
+      "description": "Noble, protective and principled. Mature commanding baritone; formal, respectful language and controlled heroic cries. Optional subtle helmet resonance.",
+      "backstory": "A former royal champion who left a corrupt knightly order to defend the innocent. Aegis measures honor through actions and carries the memory of those he could not save.",
+      "modelId": "eleven_flash_v2_5",
+      "categoryModels": [
+        {
+          "category": "Selection",
+          "modelId": "eleven_v4"
+        },
+        {
+          "category": "RosterPreview",
+          "modelId": "eleven_v4"
+        },
+        {
+          "category": "SpritePreview",
+          "modelId": "eleven_v4"
+        },
+        {
+          "category": "MatchVictory",
+          "modelId": "eleven_v4"
+        }
+      ],
+      "settings": {
+        "stability": 0.6,
+        "similarity_boost": 0.75,
+        "speed": 1.0
+      },
+      "deliveryStyle": "Noble, protective and principled. Mature commanding baritone; formal, respectful language and controlled heroic cries. Optional subtle helmet resonance.",
+      "pronunciationDictionaries": [],
+      "approvalStatus": "approved",
+      "version": 2,
+      "configuredAt": "2026-10-25",
+      "notes": "User waived additional approval after V20 auditions; accepted technically validated audition AEGIS_SELECT_02.",
+      "defaultVolume": 1.0,
+      "accentHex": "#E9C567",
+      "combatFrequency": 0.55,
+      "processing": "helmet",
+      "categorySettings": [
+        {
+          "category": "HeavyAttack",
+          "settings": {
+            "stability": 0.3
+          }
+        },
+        {
+          "category": "Grapple",
+          "settings": {
+            "stability": 0.3
+          }
+        },
+        {
+          "category": "SpecialActivation",
+          "settings": {
+            "stability": 0.3
+          }
+        },
+        {
+          "category": "SpecialImpact",
+          "settings": {
+            "stability": 0.3
+          }
+        },
+        {
+          "category": "UltimateActivation",
+          "settings": {
+            "stability": 0.3
+          }
+        },
+        {
+          "category": "Hurt",
+          "settings": {
+            "speed": 0.94
+          }
+        },
+        {
+          "category": "LowHealth",
+          "settings": {
+            "speed": 0.94
+          }
+        },
+        {
+          "category": "Knockout",
+          "settings": {
+            "speed": 0.94
+          }
+        }
+      ],
+      "previousVoiceId": "nPczCjzI2devNBz1zQrb"
+    },
+    {
+      "characterId": "jade",
+      "displayName": "Jade",
+      "title": "The Wandering Gale",
+      "fightingStyle": "Wind Martial Artist",
+      "specialMove": "Gale Rush",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "voiceName": "Jessica - Playful, Bright, Warm",
+      "source": "premade",
+      "description": "Playful, athletic, energetic and quick-witted. Bright expressive young female; natural laughter without cartoonish shrieking.",
+      "backstory": "A traveling martial artist who treats combat as communication. Jade seeks stronger opponents, treasures her friends and becomes serious when they are threatened.",
+      "modelId": "eleven_flash_v2_5",
+      "categoryModels": [
+        {
+          "category": "Selection",
+          "modelId": "eleven_v4"
+        },
+        {
+          "category": "RosterPreview",
+          "modelId": "eleven_v4"
+        },
+        {
+          "category": "SpritePreview",
+          "modelId": "eleven_v4"
+        },
+        {
+          "category": "MatchVictory",
+          "modelId": "eleven_v4"
+        }
+      ],
+      "settings": {
+        "stability": 0.38,
+        "similarity_boost": 0.75,
+        "speed": 1.08
+      },
+      "deliveryStyle": "Playful, athletic, energetic and quick-witted. Bright expressive young female; natural laughter without cartoonish shrieking.",
+      "pronunciationDictionaries": [],
+      "approvalStatus": "approved",
+      "version": 2,
+      "configuredAt": "2026-10-25",
+      "notes": "User accepted the eight auditions and requested full production. Preserve this Voice ID.",
+      "defaultVolume": 1.0,
+      "accentHex": "#69D99A",
+      "combatFrequency": 0.68,
+      "processing": "none",
+      "categorySettings": [
+        {
+          "category": "HeavyAttack",
+          "settings": {
+            "stability": 0.3
+          }
+        },
+        {
+          "category": "Grapple",
+          "settings": {
+            "stability": 0.3
+          }
+        },
+        {
+          "category": "SpecialActivation",
+          "settings": {
+            "stability": 0.3
+          }
+        },
+        {
+          "category": "SpecialImpact",
+          "settings": {
+            "stability": 0.3
+          }
+        },
+        {
+          "category": "UltimateActivation",
+          "settings": {
+            "stability": 0.3
+          }
+        },
+        {
+          "category": "Hurt",
+          "settings": {
+            "speed": 1.015
+          }
+        },
+        {
+          "category": "LowHealth",
+          "settings": {
+            "speed": 1.015
+          }
+        },
+        {
+          "category": "Knockout",
+          "settings": {
+            "speed": 1.015
+          }
+        }
+      ]
+    },
+    {
+      "characterId": "gorath",
+      "displayName": "Gorath",
+      "title": "The Devourer of Worlds",
+      "fightingStyle": "Void Beast",
+      "specialMove": "Abyssal Roar",
+      "voiceId": "",
+      "voiceName": "Nonverbal monster source pending",
+      "source": "premade",
+      "description": "Ancient, intelligent, ruthless and terrifying. Male-coded guttural creature; intelligible gravel and layered resonance. Candidate base requires monster-processing audition.",
+      "backstory": "An ancient creature from the merciless Abyss. Gorath sees mortals as fragile but is fascinated by those who refuse to surrender and perplexed by companionship.",
+      "modelId": "eleven_flash_v2_5",
+      "categoryModels": [],
+      "settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "speed": 0.9
+      },
+      "deliveryStyle": "Ancient, intelligent, ruthless and terrifying. Male-coded guttural creature; intelligible gravel and layered resonance. Candidate base requires monster-processing audition.",
+      "pronunciationDictionaries": [],
+      "approvalStatus": "replacement_pending",
+      "version": 2,
+      "configuredAt": "2026-10-25",
+      "notes": "No spoken generation permitted. Import approved monster vocal assets only. Old speech is backed up.",
+      "defaultVolume": 1.0,
+      "accentHex": "#BD65E0",
+      "combatFrequency": 0.42,
+      "processing": "monster_layers",
+      "categorySettings": [
+        {
+          "category": "HeavyAttack",
+          "settings": {
+            "stability": 0.3
+          }
+        },
+        {
+          "category": "Grapple",
+          "settings": {
+            "stability": 0.3
+          }
+        },
+        {
+          "category": "SpecialActivation",
+          "settings": {
+            "stability": 0.3
+          }
+        },
+        {
+          "category": "SpecialImpact",
+          "settings": {
+            "stability": 0.3
+          }
+        },
+        {
+          "category": "UltimateActivation",
+          "settings": {
+            "stability": 0.3
+          }
+        },
+        {
+          "category": "Hurt",
+          "settings": {
+            "speed": 0.846
+          }
+        },
+        {
+          "category": "LowHealth",
+          "settings": {
+            "speed": 0.846
+          }
+        },
+        {
+          "category": "Knockout",
+          "settings": {
+            "speed": 0.846
+          }
+        }
+      ],
+      "previousVoiceId": "pNInz6obpgDQGcFmaJgB"
+    },
+    {
+      "characterId": "titan",
+      "displayName": "Titan",
+      "title": "The Mountain King",
+      "fightingStyle": "Beast Wrestler",
+      "specialMove": "Mountain Breaker",
+      "voiceId": "IKne3meq5aSn9XLyUdCD",
+      "voiceName": "Charlie - Deep, Confident, Energetic",
+      "source": "premade",
+      "description": "Loud, proud, honest and honorable. Booming energetic adult male; wrestling effort and hearty laughter. Candidate has an Australian accent; bass strength needs audition.",
+      "backstory": "A legendary wrestler from a remote mountain tribe. Titan fights joyfully to protect his people, respects worthy opponents and considers cheating dishonorable.",
+      "modelId": "eleven_flash_v2_5",
+      "categoryModels": [
+        {
+          "category": "Selection",
+          "modelId": "eleven_v4"
+        },
+        {
+          "category": "RosterPreview",
+          "modelId": "eleven_v4"
+        },
+        {
+          "category": "SpritePreview",
+          "modelId": "eleven_v4"
+        },
+        {
+          "category": "MatchVictory",
+          "modelId": "eleven_v4"
+        }
+      ],
+      "settings": {
+        "stability": 0.32,
+        "similarity_boost": 0.75,
+        "speed": 1.02
+      },
+      "deliveryStyle": "Loud, proud, honest and honorable. Booming energetic adult male; wrestling effort and hearty laughter. Candidate has an Australian accent; bass strength needs audition.",
+      "pronunciationDictionaries": [],
+      "approvalStatus": "approved",
+      "version": 2,
+      "configuredAt": "2026-10-25",
+      "notes": "User accepted the eight auditions and requested full production. Preserve this Voice ID.",
+      "defaultVolume": 1.0,
+      "accentHex": "#F4A14F",
+      "combatFrequency": 0.78,
+      "processing": "none",
+      "categorySettings": [
+        {
+          "category": "HeavyAttack",
+          "settings": {
+            "stability": 0.3
+          }
+        },
+        {
+          "category": "Grapple",
+          "settings": {
+            "stability": 0.3
+          }
+        },
+        {
+          "category": "SpecialActivation",
+          "settings": {
+            "stability": 0.3
+          }
+        },
+        {
+          "category": "SpecialImpact",
+          "settings": {
+            "stability": 0.3
+          }
+        },
+        {
+          "category": "UltimateActivation",
+          "settings": {
+            "stability": 0.3
+          }
+        },
+        {
+          "category": "Hurt",
+          "settings": {
+            "speed": 0.959
+          }
+        },
+        {
+          "category": "LowHealth",
+          "settings": {
+            "speed": 0.959
+          }
+        },
+        {
+          "category": "Knockout",
+          "settings": {
+            "speed": 0.959
+          }
+        }
+      ]
+    },
+    {
+      "characterId": "frost",
+      "displayName": "Frost",
+      "title": "The Winter Sovereign",
+      "fightingStyle": "Elemental Mage",
+      "specialMove": "Glacial Storm",
+      "voiceId": "bIHbv24MWmeRgasZH58o",
+      "voiceName": "Will - Relaxed Optimist",
+      "source": "premade",
+      "description": "Cold, sophisticated, patient and calculating. Smooth controlled medium-low male; elegant diction, subtle sarcasm, little shouting.",
+      "backstory": "An ice mage whose homeland suffered catastrophe. Frost believes discipline and careful calculation can prevent another disaster, concealing guilt beneath emotional restraint.",
+      "modelId": "eleven_flash_v2_5",
+      "categoryModels": [
+        {
+          "category": "Selection",
+          "modelId": "eleven_v4"
+        },
+        {
+          "category": "RosterPreview",
+          "modelId": "eleven_v4"
+        },
+        {
+          "category": "SpritePreview",
+          "modelId": "eleven_v4"
+        },
+        {
+          "category": "MatchVictory",
+          "modelId": "eleven_v4"
+        }
+      ],
+      "settings": {
+        "stability": 0.74,
+        "similarity_boost": 0.75,
+        "speed": 0.97
+      },
+      "deliveryStyle": "Cold, sophisticated, patient and calculating. Smooth controlled medium-low male; elegant diction, subtle sarcasm, little shouting.",
+      "pronunciationDictionaries": [],
+      "approvalStatus": "approved",
+      "version": 2,
+      "configuredAt": "2026-10-25",
+      "notes": "User waived additional approval after V20 auditions; accepted technically validated audition FROST_SELECT_02.",
+      "defaultVolume": 1.0,
+      "accentHex": "#83DBF1",
+      "combatFrequency": 0.3,
+      "processing": "none",
+      "categorySettings": [
+        {
+          "category": "HeavyAttack",
+          "settings": {
+            "stability": 0.55
+          }
+        },
+        {
+          "category": "Grapple",
+          "settings": {
+            "stability": 0.55
+          }
+        },
+        {
+          "category": "SpecialActivation",
+          "settings": {
+            "stability": 0.55
+          }
+        },
+        {
+          "category": "SpecialImpact",
+          "settings": {
+            "stability": 0.55
+          }
+        },
+        {
+          "category": "UltimateActivation",
+          "settings": {
+            "stability": 0.55
+          }
+        },
+        {
+          "category": "Hurt",
+          "settings": {
+            "speed": 0.912
+          }
+        },
+        {
+          "category": "LowHealth",
+          "settings": {
+            "speed": 0.912
+          }
+        },
+        {
+          "category": "Knockout",
+          "settings": {
+            "speed": 0.912
+          }
+        }
+      ],
+      "previousVoiceId": "JBFqnCBsd6RMkjVDRZzb"
+    },
+    {
+      "characterId": "senji",
+      "displayName": "Senji",
+      "title": "The Last Grandmaster",
+      "fightingStyle": "Veteran Master",
+      "specialMove": "Empty Palm",
+      "voiceId": "pqHfZKP75CvOlQylNhV4",
+      "voiceName": "Bill - Wise, Mature, Balanced",
+      "source": "premade",
+      "description": "Warm, observant, humble and dryly humorous. Elderly male with natural gravel; deliberate speech and unexpectedly forceful focus, never senile.",
+      "backstory": "An experienced grandmaster who enjoys tea and gardening. Senji has taught generations of students and enters the tournament after sensing a greater approaching threat.",
+      "modelId": "eleven_flash_v2_5",
+      "categoryModels": [
+        {
+          "category": "Selection",
+          "modelId": "eleven_v4"
+        },
+        {
+          "category": "RosterPreview",
+          "modelId": "eleven_v4"
+        },
+        {
+          "category": "SpritePreview",
+          "modelId": "eleven_v4"
+        },
+        {
+          "category": "MatchVictory",
+          "modelId": "eleven_v4"
+        }
+      ],
+      "settings": {
+        "stability": 0.65,
+        "similarity_boost": 0.75,
+        "speed": 0.93
+      },
+      "deliveryStyle": "Warm, observant, humble and dryly humorous. Elderly male with natural gravel; deliberate speech and unexpectedly forceful focus, never senile.",
+      "pronunciationDictionaries": [],
+      "approvalStatus": "approved",
+      "version": 2,
+      "configuredAt": "2026-10-25",
+      "notes": "User accepted the eight auditions and requested full production. Preserve this Voice ID.",
+      "defaultVolume": 1.0,
+      "accentHex": "#EEE0BF",
+      "combatFrequency": 0.38,
+      "processing": "none",
+      "categorySettings": [
+        {
+          "category": "HeavyAttack",
+          "settings": {
+            "stability": 0.55
+          }
+        },
+        {
+          "category": "Grapple",
+          "settings": {
+            "stability": 0.55
+          }
+        },
+        {
+          "category": "SpecialActivation",
+          "settings": {
+            "stability": 0.55
+          }
+        },
+        {
+          "category": "SpecialImpact",
+          "settings": {
+            "stability": 0.55
+          }
+        },
+        {
+          "category": "UltimateActivation",
+          "settings": {
+            "stability": 0.55
+          }
+        },
+        {
+          "category": "Hurt",
+          "settings": {
+            "speed": 0.874
+          }
+        },
+        {
+          "category": "LowHealth",
+          "settings": {
+            "speed": 0.874
+          }
+        },
+        {
+          "category": "Knockout",
+          "settings": {
+            "speed": 0.874
+          }
+        }
+      ]
+    }
+  ]
+}
