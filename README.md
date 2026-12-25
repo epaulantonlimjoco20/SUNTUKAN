@@ -1,13 +1,21 @@
 # SUNTUKAN
 
-SUNTUKAN is a pixel-art arcade fighting game featuring eight figures from Philippine history. Pick a fighter such as Gabriela Silang, Jose Rizal or Andres Bonifacio, then challenge the computer or a second player. Classic matches pit individual fighters against each other. Tag Team lets players bring a teammate into the fight.
+![Unity](https://img.shields.io/badge/Unity-100000?style=flat-square&logo=unity&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square) ![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square)
 
-## Play on Windows
+What if Gabriela Silang faced José Rizal in a pixel-art fighting game? Take on the computer or a friend in a one-on-one Classic match. In Tag Team, pick two fighters and switch between them mid-fight.
 
-[Download the standalone Windows build](https://github.com/epaulantonlimjoco20/SUNTUKAN/releases/download/windows-standalone/SUNTUKAN.exe). Run **SUNTUKAN.exe** on 64-bit Windows. The launcher unpacks its game files automatically. Unity Editor is not required.
+**[Play on Windows](https://github.com/epaulantonlimjoco20/SUNTUKAN/releases/download/windows-standalone/SUNTUKAN.exe)** · 64-bit · The launcher unpacks the game automatically.
 
-## Play in Unity
+## Keyboard controls
 
-Open the project in Unity Hub, load `Assets/SUNTUKAN/Scenes/SUNTUKAN.unity` and press **Play**. Choose an opponent and match mode from the main menu. On the sunset plaza stage, watch your footing around the open manholes.
+| Action | Player 1 | Player 2 |
+| --- | --- | --- |
+| Move | A / D | ← / → |
+| Jump / crouch | W / S | ↑ / ↓ |
+| Light / heavy / kick | F / G / H | Numpad 1 / 2 / 3 |
+| Block / special | Left Shift / T | Numpad 4 / 0 |
+| Tag / assist | Q / E | Numpad 5 / 6 |
 
-The C# combat rules, fighter controls and tag-team logic live in `Assets/SUNTUKAN/Scripts`.
+## Run in Unity
+
+Open the project in **Unity 6000.6.4f1**, load [SUNTUKAN.unity](Assets/SUNTUKAN/Scenes/SUNTUKAN.unity) and press **Play**.
